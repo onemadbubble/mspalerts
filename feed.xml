@@ -5,20 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 22:53:28 +0000</lastBuildDate>
-<item>
-<title>TEST ALERT 3: MSP Alerts email and Teams test (d7a41c9f)</title>
-<link>https://msp.justinbuckley.co.uk/</link>
-<guid isPermaLink="false">TEST:d7a41c9f</guid>
-<pubDate>Tue, 29 Dec 2026 22:53:28 +0000</pubDate>
-<category>Test</category>
-<description>Third test alert to confirm the email and Teams steps work. It can be ignored.</description>
-</item>
+<lastBuildDate>Tue, 29 Dec 2026 22:55:29 +0000</lastBuildDate>
+
 <item>
 <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
 <guid isPermaLink="false">BleepingComputer:d93ab8ba10c8b081</guid>
-<pubDate>Tue, 29 Dec 2026 20:36:45 +0000</pubDate>
+<pubDate>Tue, 29 Dec 2026 22:55:29 +0000</pubDate>
 <category>BleepingComputer</category>
 <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...] [Matched: PaperCut]</description>
 </item>
