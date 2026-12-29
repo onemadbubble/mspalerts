@@ -39,6 +39,7 @@ h2{font-size:1.35rem;margin:0 0 4px}.note{color:var(--muted);font-size:.9rem;mar
 .state.active{background:var(--active)}.state.crit{background:var(--crit)}.state.earlier{background:var(--earlier)}.state.clear{background:var(--ok)}
 h3.sub{font-size:.95rem;color:var(--muted);margin:20px 0 8px;text-transform:uppercase;letter-spacing:.05em}
 .board li:not(.hit) a{opacity:.8}
+.clear-all{margin-top:24px}.clear-all summary{cursor:pointer;color:var(--muted);padding:8px 0}
 .inc{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;margin:12px 0}
 .inc.active{border-left:4px solid var(--active)}.inc.crit{border-left:4px solid var(--crit)}.inc.earlier{border-left:4px solid var(--earlier)}
 .side{flex:none;width:84px;text-align:center;font-size:.8rem;color:var(--muted)}
@@ -156,12 +157,16 @@ function renderBoard(groups){
     return`<li class="${r?"hit":""}"><a href="#incidents" data-v="${esc(name)}"><span class="lg">${esc(name[0].toUpperCase())}</span><span><b>${esc(name)}</b><br>${st}</span></a></li>`;
   };
   const rank=n=>{const r=hit.get(n.toLowerCase());return r?r.rank:9};
-  let html="";
+  const flagged=[...hit.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name)).map(r=>r.name);
+  let html=flagged.length?`<ul class="board">${flagged.map(tile).join("")}</ul>`:'<div class="empty">No vendors flagged right now.</div>';
+  const clear=[];
   for(const[g,names]of Object.entries(groups)){
-    html+=`<h3 class="sub">${esc(g)}</h3><ul class="board">${[...names].sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b)).map(tile).join("")}</ul>`;
+    const quiet=names.filter(n=>!hit.has(n.toLowerCase()));
+    quiet.forEach(n=>seen.add(n.toLowerCase()));
+    if(quiet.length)clear.push(`<h3 class="sub">${esc(g)}</h3><ul class="board">${quiet.sort((a,b)=>a.localeCompare(b)).map(tile).join("")}</ul>`);
   }
-  const extra=[...hit.values()].filter(r=>!seen.has(r.name.toLowerCase())).map(r=>r.name);
-  if(extra.length)html+=`<h3 class="sub">Other</h3><ul class="board">${extra.map(tile).join("")}</ul>`;
+  const total=Object.values(groups).flat().filter(n=>!hit.has(n.toLowerCase())).length;
+  if(total)html+=`<details class="clear-all"><summary>All clear: ${total} other tracked vendors with no alerts in the last 30 days</summary>${clear.join("")}</details>`;
   $("board").innerHTML=html;
   $("board").querySelectorAll("a").forEach(a=>a.onclick=()=>setFilter(a.dataset.v));
 }
