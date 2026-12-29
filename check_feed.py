@@ -199,7 +199,6 @@ def diversify(items, per_source, exempt=(), per_vendor=4):
         if tk in titles or capped:
             continue
         vcounts[vkey] = vcounts.get(vkey, 0) + 1
-            continue
         titles.add(tk)
         counts[i["source"]] = counts.get(i["source"], 0) + 1
         out.append(i)
