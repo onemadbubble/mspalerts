@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:01:46Z",
+  "updated": "2026-12-29T22:05:05Z",
   "items": [
     {
       "id": "BleepingComputer:d93ab8ba10c8b081",
@@ -86,54 +86,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:2283c6645ad6975f",
-      "title": "Citrix Endpoint Management Cloud Breach: What to Rotate - SOCRadar",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lT0ZhenJWb2JBWE9BZmItMS12Nk80ZWVVMXZlOURlQ2VzNGNCOXNxYU5NZEQzVUF5NEdRTWc0Z2JjRHZWa0ZBUVQtcklZT05HaHdPdmhnQlJ3OG9ZM0YzVEIwM3ItSEFwWnJmaUlNQ0RNdkk?oc=5",
-      "summary": "Citrix Endpoint Management Cloud Breach: What to Rotate SOCRadar",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:16:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:aab195ca9020f69a",
-      "title": "Citrix reports data breach in endpoint management cloud service - SC Media",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlZ4cldYUDZ1RXhLMzRmSm4tOFc0ZGlWdXJOOENVa1dxUDVkU0dabEc2QVJidkthelIyTzBDVWNUU0JHSURsODFwQzVJeWhMNm81RlBDSHNYUG1VVXRhTW1XVnpGQ3RKel9ZQmpndHkwbC1mdWpJTVZkQ21QTkwwY0NETjdoNmNLUDVZT3F5ejFEN0YySVlHZw?oc=5",
-      "summary": "Citrix reports data breach in endpoint management cloud service SC Media",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:12:55Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:51e716b80a8db90a",
-      "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials - GBHackers News",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBLUNhbFllWkphTklVT05IUmxlajE5cV9FenYxZ2dqaktBdFpBLVcwb0JiSm9POENQbThvc0lHRTZIR1I3N25YQ2U2dFF6WXlJUVBLSng2NWRVSnPSAWBBVV95cUxQTnhmQ2VjbkN4N0hXQjZVdU5tbGNrdmwxbFJvbFZHZ0loRnBqNzFhclFwLTAtNmI5cGtIOUpQWF9OampXQUlaVDczWGN6Ym1pMGthbzJQb1hNOUZBb1NyTTc?oc=5",
-      "summary": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials GBHackers News",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:11:34Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: N-able:d37282da09470ff4",
-      "title": "Cybercriminals hack cloud platform Citrix, resulting in customer data breach - Neowin",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbklFYlBTSVJhVU9nLVNJenR2MkhBaHNZbmJJNngyYjZ2ekI2MHFraWxacmtqVDZfMGI2ZTNPelB5a2tvWkpfVEp4cjVKZmp2X1N6M2NsYVZ0dHd6MGpEYXdvbGhjRDdZcmFXajhDMUlwd1NteTJ6RnhfYm5IS2VhOG1LUHlhVW54ZEhBdnJWbjVCd29SY1lyeENUSkxPaVBtVzlkNWJROA?oc=5",
-      "summary": "Cybercriminals hack cloud platform Citrix, resulting in customer data breach Neowin",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T12:36:02Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "The Hacker News:5c20871dabb9180a",
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
@@ -182,18 +134,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:45fbf46aa45a419e",
-      "title": "Citrix cloud breach exposes customer data and API keys - KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDl4QU5SbjZ3MENDS3I2SGlLWlVuWXc0MWtaQ3FXcHV1TXN4Y2VvMHhfYkdlY1JVaEl3RG1ySzRQWEhwVEpjY1dIYmxiZC1vLThjcTh6YU1yNHlZRVhaWk5ReDhBdlNkS2JBTXZpaUpBUmh1bE1kTWlrdEdqbXJVUDdqVmZvTlNTLVd3WUw4bDlDZVpiU3pBUWlRWGdHSkdPUWxOVlpPQi11Z0lxVjY5bkJITGFyTklOUFFXVTFB?oc=5",
-      "summary": "Citrix cloud breach exposes customer data and API keys KarloBag.eu",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T09:25:43Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: PSA and docs:934afa3a985e45c0",
       "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access - Cyber Press",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnY0QWk4a1B4VDZuTmVtRVlTRy01WGhrTC1NMTFEZ3g3aTh6SUFQclFncVBVelZGZjd3RmZpZzZFT3lwVWNzSWlGNDJDRzI1a1ItZ0JHeE1VU1FtRWZkTjhScTTSAWRBVV95cUxOZ1J2NEFpOGtQeFQ2bk5lbUVZU0ctNVhoa0wtTTExRGd4N2k4eklBUHJRZ3FQVXpWRmY3d0ZmaWc2RU95cFVjc0lpRjQyQ0cyNWtSLWdCR3hNVVNRbUVmZE44UnE0?oc=5",
@@ -203,18 +143,6 @@
         "HaloPSA"
       ],
       "published": "2026-12-29T09:18:26Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: N-able:ada4fd42b1b1957b",
-      "title": "Citrix Endpoint Management: Cloud Breach with Data Theft - SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0pJUlZJcndFMUZPR0p0S09nYWd3OEFONU9TUjA1dDNEUHo0WmNFRnh5NzBtRUFObmgxV2ttZGpJUlBnYVVwdXBzNERrOGsxZ3NjdHN1NUNubFpyZUowZWVWaVVnUVBJaE9sYmtYRHB3eWZac21PYmQycEdrb3Z3N0l3?oc=5",
-      "summary": "Citrix Endpoint Management: Cloud Breach with Data Theft SecNews.gr",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T09:09:27Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
@@ -242,54 +170,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:62536d561cb338f0",
-      "title": "Citrix Endpoint Management Breach: Rotate Cloud Secrets and Patch XenMobile - Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV011RlQwdnhMZS0tODRKVTgtSnV0NGY3NFhrZkpjWFZ6VU9iM3U5UFhZcjRUV3FTTWhHeTdlRTVXaWpxTkFaSzdMNFJrQ0E3R3dGalN2cWxIWno4NW0wb0ZUY0lXUERheWtKdzhLTUdvQVAySEduWmx0M21UYWFPTWI4QnowbEFaSF9Pc2NjVWFONzJfRkZSc2FvRXZvMnphdWJ3a0drdGtUaVRmbFg5RExGYlhBYmQwa2c?oc=5",
-      "summary": "Citrix Endpoint Management Breach: Rotate Cloud Secrets and Patch XenMobile Windows Forum",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:39:41Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: N-able:4211d4798abadef0",
-      "title": "Citrix breached, CVE-2026-90436. Credentials to rotate now - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1dJTTJaVHNWVmZPOFRDakNzZGFPb2hOZ2F0SXJHUUlLMjRTaWZ5V2dpTGJIaWp5a25WUWY5bDBaSkh3ZVhibDBGLWxZMkgxVFpVOFQtRzZmdlRDVEc0Tk0zMW9KaXY5S0dpRDZELVNJV0kxTVZUbXZZNUl0WTBYd0Z2VkF2VFdBRHZzeUtVZHFLUEF1aE5kXzE4QjEtcWM?oc=5",
-      "summary": "Citrix breached, CVE-2026-90436. Credentials to rotate now Meteora Web",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:25:14Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: N-able:2e923a7557fd5016",
-      "title": "Citrix discloses breach, urges customers to rotate credentials - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGZ3VXZXS3pTVnhkWnpIY2tuc2h3MXVSamJzRDFzeXNCU09meEttTzVfNjR4SDdNelB2WjFubDEwOFI0Q0VJNXpwLXNzekJyc2MyNmQ1ZVBLWEhwNGktNzNld05Fc3MtVEdCZnFOOHEtVy1MMGdGVXNvTzJnSld3OUg3bFdVMlNhYTd0MWc0bjlTOE9hUVRTaHlERGFEdUJvbHdjY3kxd2tjaU9oN2lZNU9BWngzSkFvR1A3QWxza9IBxAFBVV95cUxQblE3YWFXUTlJcnFDTGU2QXNFUjZqTEVMLXM5a3B6Y2dYc1FucnlsTGhjMldGNTZmUlRqd1AtTlhLaU9TTUFHLWVwRjBZbHg3ajdvemtPWDliLURGRjNIbTJyUlFSdEhRTjNXWEdqWVQ5d2FualZPVDI5RTV3cVA2UFJDVi1ueUhkNTZJM1BBNmpaaGJ4SUVvQVpQZ1hHdmJlRUprRGtqM1lJVUJkVnluQk1FWkJqLUpEbGFhVDRoUVZNTzlJ?oc=5",
-      "summary": "Citrix discloses breach, urges customers to rotate credentials BleepingComputer",
-      "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:14:58Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "The Hacker News:e81137fbc70d5432",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "source": "The Hacker News",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-29T04:18:04Z",
-      "first_seen": "2026-12-29T21:17:44Z"
-    },
-    {
       "id": "The Hacker News:fe77d07c53a15e49",
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
@@ -314,30 +194,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: PSA and docs:a023beac5ebafce3",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUo5aEpvUTFvVDcyOXl6cURqaHhwdUNmOHk3OFRrT3RrcGcyR19zYXJ6TzJSTzZ6V2RMTHhXQmZxWS1LTkpMYmhQWXdtNWJDQ3F3WldfSzBsckFxRjUzdU91cUYzajdfcVVFUTlLak9qYlZYZjlWZzdUSXR2Q25ZUEdDajJnZk0xSFJnWG9FRVE0QlFRTkt2UWdnT1k2c1hlTWEtUXdMSVc3YjB4SEx2SHR4dlVUZw?oc=5",
-      "summary": "HaloPSA urges self-hosted users to go offline amid zero-day attacks BleepingComputer",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T19:59:35Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: PSA and docs:11c58e45243a3382",
-      "title": "HaloPSA and MSPbots Security Incidents: What MSPs Must Do - Channel Insider",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDN6Yzdfd3piaXEtSXB3RnRiOGFGQzNDQnNsZ3RSUjBmS1J1ZWlJcUpjZzZubHNBdlVQdUJvYmtFX05jX3FzZjFWdUJyMkNoMkpWNm8tUGxXTjBPLUthc1k4UXBlaDFZNHY3VUNqNUxGRHZzalRrRk9OSG5qXzBqUmVoVjdmZV9tYWctYXNKMTExQQ?oc=5",
-      "summary": "HaloPSA and MSPbots Security Incidents: What MSPs Must Do Channel Insider",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T19:14:03Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: TeamViewer:6d26e1d526335983",
       "title": "NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices - Innovation Village",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFNlSWxqQ3BsVlMtd3BTYkNJbmdFbFloa085YVhZTTAwVENrcXNQUmprV18yb1ZHRV93a0ozZHlzY3lkVDZWR1hmRTJNQ0dyZmNWTmhFNGxMQjdheWlwVjI2bVNmYUxBb3BnSlBTUjVZWDBhSXdOc0hzLUZxaDZTZm1BaGo2NjMxRWU4d3R3am5GNkpFUGxYOFcwYTRIYUpjbEdMZnd5U3lkbTJjS0M3SWJjZW1lTXlYMEFkVklfVDZodmlJX3hKVQ?oc=5",
@@ -347,54 +203,6 @@
         "TeamViewer"
       ],
       "published": "2026-12-28T18:57:05Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: PSA and docs:390c77aca99b62a1",
-      "title": "Critical vulnerability discovered in HaloPSA platform - SC Media",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGwzdkFRWEo3LXNzNVZmSnB5a1BYeHI3M2F2ZjAxdlgzdnBicE1uV1JKdjNJVE5EZy1HV3h1TjVYS2tsTzhHYlZDWFhoRXBTVHloUy1hMG13MllxUlpRLW1RMjVXZDZpLUdvWDcxdzdOMTNfZ21abjBMMnZpNVlRR0p6ZmYzMkh5YVJn?oc=5",
-      "summary": "Critical vulnerability discovered in HaloPSA platform SC Media",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T13:13:33Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "CISA Advisories:91461e59d691bbc7",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector fo",
-      "source": "CISA Advisories",
-      "matched": [
-        "SonicWall"
-      ],
-      "published": "2026-12-28T12:00:00Z",
-      "first_seen": "2026-12-29T21:17:44Z"
-    },
-    {
-      "id": "News: PSA and docs:e3d5d8d7a14ca6f8",
-      "title": "Halo2Shell: Critical Exploit for HaloPSA – Offline services - SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Y3JUYmRiOWxYN3hWSFZRdElMMzZHd3NENDd6ZFJWSDRtNVpUVkktanVKMXRFY0o5REZ5bzNmdnlvLUhCcDNoSHhuNTFoNnpYbEY3RGJtQ2l5dzlBUzFqeW5KR05HZjIxamxiY3dzbFMzWGpqbmZn?oc=5",
-      "summary": "Halo2Shell: Critical Exploit for HaloPSA – Offline services SecNews.gr",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T10:25:00Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: PSA and docs:daa7163f10f475dc",
-      "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5",
-      "summary": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers CyberSecurityNews",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T07:55:44Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
@@ -434,18 +242,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Microsoft:74d63a8eb2284487",
-      "title": "PaperCut warns AI zero-day attacks hit print servers - OpenTools",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnB0V2hyVkRaQ0dtdnIwdkFldkFtN0xUOG5HSTgwTC1vR3BvaE5RTEt4Ti1uYUVRTkd5R3dIU05DbjE2UUNwQjBZZ1p3Zl9Vb09yZHpYVnBNYXJWNS1lcXhnNlNleVNDSURKTEt3el96WUV6X2NkeS1pRDg2bWtISjRoc19kMExKdkZkQzBMRkJwZ3FiMHFN?oc=5",
-      "summary": "PaperCut warns AI zero-day attacks hit print servers OpenTools",
-      "source": "News: Microsoft",
-      "matched": [
-        "PaperCut"
-      ],
-      "published": "2026-12-25T12:22:12Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: Identity and passwords:c8c86c6536c9ec86",
       "title": "1Password Security Incident: Malicious Code Exposed for 24 Minutes Led to Source Code & Customer Data Theft - Company Plans to Phase Out All Linux Computers Over Interview Question-Related Breach - 36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52Y0xIUXdCcDJQczFCNlJmX0NMUXViU2s0N2xWR0xscnVhMkxuZUdBOWpfVUxFVnFIWlNCbVpwODFGS3VYLWx5OXdWWC1iZGsxS3JF?oc=5",
@@ -456,18 +252,6 @@
       ],
       "published": "2026-12-25T11:23:51Z",
       "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "The Hacker News:c56c5ab286a00876",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "source": "The Hacker News",
-      "matched": [
-        "PaperCut"
-      ],
-      "published": "2026-12-24T16:02:30Z",
-      "first_seen": "2026-12-29T21:17:44Z"
     },
     {
       "id": "News: Identity and passwords:7b238f663f54fa4b",
@@ -491,18 +275,6 @@
         "1Password"
       ],
       "published": "2026-12-24T08:18:08Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Identity and passwords:61e6031b28ec943c",
-      "title": "Fake coding challenge breached a 1Password Linux workstation - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdUc5LU5ibHZkaV9ITUFUUTRhS0UxXzBIUDQ2NmVKSFNVNlZYTWc1YkVZcDFZOU83djVjQkNQYjFFSF9BRVBxUFgxRk1DT1dibFRia1J2bFFqOHdiUW1pclVmWDh6OG1QNm5DRElOZGIzbGZYdTBWWkdPdHNrYnh0YXNnOEw5LXgzMk8yU08ycUdwOEJzcVEyLThOaElhX2pVRHlVQTgxN0FCVW14TDNxdWdHdGRmZkhheC05T29JaHFuTXc4SDk2WTRkdWpNUnNKOGRhWWhPVTdDSG8wSVdrMlFYQ2J0aUNILWNBbEVzUmplT2hqUFEwUXFfR1ZYWncxZ1Z0Sjlnd04xMGVBbTdxdA?oc=5",
-      "summary": "Fake coding challenge breached a 1Password Linux workstation TechRadar",
-      "source": "News: Identity and passwords",
-      "matched": [
-        "1Password"
-      ],
-      "published": "2026-12-24T01:17:24Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
