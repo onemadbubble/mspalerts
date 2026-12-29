@@ -37,7 +37,11 @@
     {"name": "News: EDR and email security", "type": "rss", "url": "https://news.google.com/rss/search?q=%28SentinelOne+OR+CrowdStrike+OR+Sophos+OR+Huntress+OR+Proofpoint+OR+Mimecast+OR+Barracuda%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
     {"name": "News: Firewalls and VPN", "type": "rss", "url": "https://news.google.com/rss/search?q=%28SonicWall+OR+Fortinet+OR+WatchGuard+OR+Citrix+OR+Ivanti+OR+Ubiquiti%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
     {"name": "News: Backup", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Veeam+OR+Acronis+OR+Commvault+OR+Cohesity+OR+Synology+OR+QNAP%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
-    {"name": "News: Identity and passwords", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Okta+OR+Duo+OR+LastPass+OR+1Password+OR+Bitwarden%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"}
+    {"name": "News: Identity and passwords", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Okta+OR+Duo+OR+LastPass+OR+1Password+OR+Bitwarden+OR+Vaultwarden%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Security awareness and DMARC", "type": "rss", "url": "https://news.google.com/rss/search?q=%28KnowBe4+OR+dmarcian%29+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Distributors", "type": "rss", "url": "https://news.google.com/rss/search?q=%28%22TD+Synnex%22+OR+%22Arrow+CSP%22+OR+%22Arrow+Electronics%22%29+%28breach+OR+%22security+incident%22+OR+ransomware+OR+vulnerability%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: ScalePad and Backup Radar", "type": "rss", "url": "https://news.google.com/rss/search?q=%28ScalePad+OR+%22Backup+Radar%22%29+%28vulnerability+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Business apps", "type": "rss", "url": "https://news.google.com/rss/search?q=%28%22Factorial+HR%22+OR+%22Sage+Intacct%22+OR+%22Sage+Group%22+OR+%22Sage+50%22%29+%28vulnerability+OR+breach+OR+%22security+incident%22+OR+ransomware%29+when:30d&hl=en-US&gl=US&ceid=US:en"}
   ],
   "vendor_domains": {
     "Microsoft": "microsoft.com", "N-able": "n-able.com", "NinjaOne": "ninjaone.com", "Kaseya": "kaseya.com",
@@ -62,17 +66,21 @@
     "SonicWall": "sonicwall.com", "Fortinet": "fortinet.com", "Cisco": "cisco.com", "Meraki": "meraki.com",
     "Palo Alto": "paloaltonetworks.com", "WatchGuard": "watchguard.com", "Ubiquiti": "ui.com",
     "Check Point": "checkpoint.com", "Juniper": "juniper.net", "Zyxel": "zyxel.com", "Citrix": "citrix.com",
-    "VMware": "vmware.com", "Ivanti": "ivanti.com", "PaperCut": "papercut.com", "Cacti": "cacti.net", "Atlassian": "atlassian.com"
+    "VMware": "vmware.com", "Ivanti": "ivanti.com", "PaperCut": "papercut.com", "Cacti": "cacti.net", "Atlassian": "atlassian.com",
+    "KnowBe4": "knowbe4.com", "dmarcian": "dmarcian.com", "TD Synnex": "tdsynnex.com", "Arrow CSP": "arrow.com",
+    "Vaultwarden": "github.com", "Factorial HR": "factorialhr.com", "Sage": "sage.com", "ScalePad": "scalepad.com",
+    "Backup Radar": "backupradar.com"
   },
   "vendor_groups": {
     "Microsoft": ["Microsoft"],
     "RMM and remote support": ["N-able", "NinjaOne", "Kaseya", "Datto", "ConnectWise", "ScreenConnect", "TeamViewer", "AnyDesk", "Splashtop", "RustDesk", "GoTo Resolve", "LogMeIn", "BeyondTrust", "Bomgar", "SimpleHelp", "DWService", "TightVNC", "UltraVNC", "RealVNC", "DameWare", "ISL Online", "Zoho Assist", "Atera", "Syncro", "Pulseway", "Action1", "ZeroTier", "Tailscale"],
-    "PSA, documentation and monitoring": ["HaloPSA", "Autotask", "IT Glue", "Liongard", "Hudu", "Rewst", "CloudRadial", "Pax8", "Zendesk", "Freshworks", "ServiceNow", "Auvik", "SolarWinds", "LogicMonitor", "Paessler", "Zabbix"],
-    "Endpoint and email security": ["SentinelOne", "CrowdStrike", "Huntress", "Sophos", "Bitdefender", "ESET", "Trend Micro", "Malwarebytes", "Webroot", "Proofpoint", "Hornetsecurity", "Mimecast", "Barracuda", "Zscaler", "Cloudflare"],
-    "Identity and passwords": ["Duo", "Okta", "1Password", "LastPass", "Bitwarden"],
-    "Backup and storage": ["Veeam", "Acronis", "Commvault", "Cohesity", "Backblaze", "Synology", "QNAP", "Dropbox"],
+    "PSA, documentation and monitoring": ["HaloPSA", "Autotask", "IT Glue", "Liongard", "Hudu", "Rewst", "CloudRadial", "Pax8", "ScalePad", "Zendesk", "Freshworks", "ServiceNow", "Auvik", "SolarWinds", "LogicMonitor", "Paessler", "Zabbix"],
+    "Endpoint and email security": ["SentinelOne", "CrowdStrike", "Huntress", "Sophos", "Bitdefender", "ESET", "Trend Micro", "Malwarebytes", "Webroot", "Proofpoint", "Hornetsecurity", "Mimecast", "Barracuda", "Zscaler", "Cloudflare", "KnowBe4", "dmarcian"],
+    "Identity and passwords": ["Duo", "Okta", "1Password", "LastPass", "Bitwarden", "Vaultwarden"],
+    "Backup and storage": ["Veeam", "Acronis", "Commvault", "Cohesity", "Backblaze", "Backup Radar", "Synology", "QNAP", "Dropbox"],
     "Network and firewall": ["SonicWall", "Fortinet", "Cisco", "Meraki", "Palo Alto", "WatchGuard", "Ubiquiti", "Check Point", "Juniper", "Zyxel", "Citrix", "VMware", "Ivanti"],
-    "Other": ["PaperCut", "Cacti", "Atlassian"]
+    "Distributors and licensing": ["TD Synnex", "Arrow CSP"],
+    "Other": ["PaperCut", "Cacti", "Atlassian", "Factorial HR", "Sage"]
   },
   "keywords": [
     "NinjaOne", "N-able", "SentinelOne", "CrowdStrike", "Microsoft", "Kaseya", "ConnectWise",
@@ -86,7 +94,9 @@
     "Paessler", "Zabbix", "Bitdefender", "ESET", "Trend Micro", "Malwarebytes", "Webroot", "Mimecast",
     "Zscaler", "Cloudflare", "Okta", "1Password", "LastPass", "Bitwarden", "Commvault", "Cohesity",
     "Backblaze", "Synology", "QNAP", "Dropbox", "Cisco", "Meraki", "Palo Alto", "WatchGuard",
-    "Ubiquiti", "Check Point", "Juniper", "Zyxel", "VMware", "Cacti", "Atlassian"
+    "Ubiquiti", "Check Point", "Juniper", "Zyxel", "VMware", "Cacti", "Atlassian",
+    "KnowBe4", "dmarcian", "TD Synnex", "Arrow CSP", "Vaultwarden", "Factorial HR", "Sage",
+    "ScalePad", "Backup Radar"
   ],
   "security_terms": [
     "vulnerability", "vulnerabilities", "cve-", "exploit", "exploited", "zero-day", "0-day",

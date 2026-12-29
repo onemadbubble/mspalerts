@@ -303,7 +303,9 @@ def main():
     save_json("seen.json", seen)
     if matched_new or merged != incidents or updated is None:
         save_json("incidents.json", {"updated": iso(now), "items": merged})
-    if matched_new or not os.path.exists(path("feed.xml")) or not os.path.exists(path("feeds/exploited.xml")):
+    missing_feeds = not all(os.path.exists(path(f"feeds/{slug(n)}.xml"))
+                            for names in cfg.get("vendor_groups", {}).values() for n in names)
+    if matched_new or not os.path.exists(path("feed.xml")) or missing_feeds:
         write_feed(merged, cfg)
         n = write_filtered_feeds(merged, cfg)
         print(f"feed.xml written ({len(merged)} items) plus {n} filtered feeds")
