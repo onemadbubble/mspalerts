@@ -4,6 +4,7 @@
   "always_alert_sources": ["Known exploited"],
   "max_web_items": 80,
   "max_per_source": 8,
+  "max_per_vendor": 4,
   "max_age_days": 30,
   "max_seen": 8000,
   "request_timeout": 30,

@@ -187,13 +187,18 @@ def title_key(title):
     return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
 
-def diversify(items, per_source, exempt=()):
-    """Newest-first list with duplicate stories removed and each source capped."""
-    out, titles, counts = [], set(), {}
+def diversify(items, per_source, exempt=(), per_vendor=4):
+    """Newest-first list with duplicate stories removed; sources and vendors are capped."""
+    out, titles, counts, vcounts = [], set(), {}, {}
     for i in items:
         tk = title_key(i["title"])
-        capped = i["source"] not in exempt and counts.get(i["source"], 0) >= per_source
+        vkey = (i.get("matched") or [""])[0].lower()
+        capped = i["source"] not in exempt and (
+            counts.get(i["source"], 0) >= per_source
+            or (vkey and vcounts.get(vkey, 0) >= per_vendor))
         if tk in titles or capped:
+            continue
+        vcounts[vkey] = vcounts.get(vkey, 0) + 1
             continue
         titles.add(tk)
         counts[i["source"]] = counts.get(i["source"], 0) + 1
@@ -263,7 +268,7 @@ def main():
 
     merged = [i for i in incidents + matched_new if age_ok(i)]
     merged.sort(key=sort_key, reverse=True)
-    merged = diversify(merged, cfg.get("max_per_source", 8), cfg.get("always_alert_sources", []))
+    merged = diversify(merged, cfg.get("max_per_source", 8), cfg.get("always_alert_sources", []), cfg.get("max_per_vendor", 4))
     merged = merged[: cfg.get("max_web_items", 50)]
 
     seen = seen[-cfg.get("max_seen", 5000):]
