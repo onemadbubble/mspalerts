@@ -36,7 +36,9 @@ h2{font-size:1.35rem;margin:0 0 4px}.note{color:var(--muted);font-size:.9rem;mar
 .lg{flex:none;width:44px;height:44px;border-radius:10px;background:var(--border);display:grid;place-items:center;font-weight:700;font-size:1.2rem}
 .board small{display:block;color:var(--muted);font-size:.8rem;line-height:1.35}
 .state{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 8px;border-radius:20px;margin:2px 0;color:#fff}
-.state.active{background:var(--active)}.state.crit{background:var(--crit)}.state.earlier{background:var(--earlier)}
+.state.active{background:var(--active)}.state.crit{background:var(--crit)}.state.earlier{background:var(--earlier)}.state.clear{background:var(--ok)}
+h3.sub{font-size:.95rem;color:var(--muted);margin:20px 0 8px;text-transform:uppercase;letter-spacing:.05em}
+.board li:not(.hit) a{opacity:.8}
 .inc{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;margin:12px 0}
 .inc.active{border-left:4px solid var(--active)}.inc.crit{border-left:4px solid var(--crit)}.inc.earlier{border-left:4px solid var(--earlier)}
 .side{flex:none;width:84px;text-align:center;font-size:.8rem;color:var(--muted)}
@@ -73,9 +75,9 @@ footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
   <main>
   <section id="vendors">
     <h2>Vendors Flagged</h2>
-    <p class="note">Listed vendors have a critical or exploited vulnerability in the last 30 days. It does not mean your tenant was affected. Select a vendor to filter the alerts.</p>
+    <p class="note">Every tracked vendor is listed, with any critical or exploited vulnerability or breach from the last 30 days. It does not mean your tenant was affected. Select a vendor to filter the alerts.</p>
     <div class="join"><div><h3>Get alerts in Teams, Discord or Slack</h3><p>Free RSS feed. No account needed.</p></div><a class="btn primary" href="#subscribe">Get Alerts</a></div>
-    <ul class="board" id="board"></ul>
+    <div id="board"></div>
   </section>
 
   <section id="incidents">
@@ -144,11 +146,23 @@ function vendors(){
   }
   return[...m.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name));
 }
-function renderBoard(){
-  const v=vendors(),L=["active","crit","earlier"],T=["Exploited","Critical","Earlier"];
-  $("board").innerHTML=v.length?v.map(r=>`<li><a href="#incidents" data-v="${esc(r.name)}"><span class="lg">${esc(r.name[0].toUpperCase())}</span>
-    <span><b>${esc(r.name)}</b><br><span class="state ${L[r.rank]}">${T[r.rank]}</span><small>${r.count} alert${r.count>1?"s":""} in the last 30 days</small></span></a></li>`).join("")
-    :'<li class="empty">No vendors flagged right now.</li>';
+function renderBoard(groups){
+  const hit=new Map(vendors().map(r=>[r.name.toLowerCase(),r])),L=["active","crit","earlier"],T=["Exploited","Critical","Earlier"];
+  const seen=new Set();
+  const tile=name=>{
+    const r=hit.get(name.toLowerCase());seen.add(name.toLowerCase());
+    const st=r?`<span class="state ${L[r.rank]}">${T[r.rank]}</span><small>${r.count} alert${r.count>1?"s":""} in the last 30 days</small>`
+      :`<span class="state clear">All clear</span><small>No critical alerts in the last 30 days</small>`;
+    return`<li class="${r?"hit":""}"><a href="#incidents" data-v="${esc(name)}"><span class="lg">${esc(name[0].toUpperCase())}</span><span><b>${esc(name)}</b><br>${st}</span></a></li>`;
+  };
+  const rank=n=>{const r=hit.get(n.toLowerCase());return r?r.rank:9};
+  let html="";
+  for(const[g,names]of Object.entries(groups)){
+    html+=`<h3 class="sub">${esc(g)}</h3><ul class="board">${[...names].sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b)).map(tile).join("")}</ul>`;
+  }
+  const extra=[...hit.values()].filter(r=>!seen.has(r.name.toLowerCase())).map(r=>r.name);
+  if(extra.length)html+=`<h3 class="sub">Other</h3><ul class="board">${extra.map(tile).join("")}</ul>`;
+  $("board").innerHTML=html;
   $("board").querySelectorAll("a").forEach(a=>a.onclick=()=>setFilter(a.dataset.v));
 }
 function renderList(){
@@ -170,11 +184,12 @@ function renderList(){
 function setFilter(v){vendorFilter=v;renderList();if(v)$("incidents").scrollIntoView()}
 $("check").onsubmit=e=>{e.preventDefault();setFilter($("q").value.trim());$("incidents").scrollIntoView()};
 
-fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+const cfgP=fetch("config.json",{cache:"no-cache"}).then(r=>r.json()).then(c=>c.vendor_groups||{}).catch(()=>({}));
+Promise.all([fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()),cfgP]).then(([d,groups])=>{
   items=Array.isArray(d)?d:(d.items||[]);
   const u=Array.isArray(d)?null:d.updated;
   $("fresh").innerHTML=u?`Last new alert <time datetime="${esc(u)}">${new Date(u).toUTCString().replace(" GMT"," UTC")}</time>. Sources polled every 15 minutes.`:"Sources polled every 15 minutes.";
-  renderBoard();renderList();
+  renderBoard(groups);renderList();
 }).catch(()=>{$("fresh").textContent="Sources polled every 15 minutes.";$("list").innerHTML='<div class="empty">No incidents published yet.</div>';$("board").innerHTML=""});
 </script>
 </body>

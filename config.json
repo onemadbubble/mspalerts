@@ -2,35 +2,75 @@
   "site_url": "https://msp.justinbuckley.co.uk/",
   "alert_all_vendors": false,
   "always_alert_sources": ["Known exploited"],
-  "max_web_items": 50,
+  "max_web_items": 80,
   "max_age_days": 30,
-  "max_seen": 5000,
+  "max_seen": 8000,
   "request_timeout": 30,
   "feeds": [
     {"name": "Known exploited", "type": "kev", "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"},
     {"name": "CISA Advisories", "type": "rss", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"},
     {"name": "Microsoft MSRC", "type": "rss", "url": "https://api.msrc.microsoft.com/update-guide/rss"},
     {"name": "Fortinet PSIRT", "type": "rss", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml"},
+    {"name": "Cisco PSIRT", "type": "rss", "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"},
+    {"name": "Palo Alto PSIRT", "type": "rss", "url": "https://security.paloaltonetworks.com/rss.xml"},
+    {"name": "Veeam KB", "type": "rss", "url": "https://www.veeam.com/kb_rss.xml"},
+    {"name": "SentinelLabs", "type": "rss", "url": "https://www.sentinelone.com/labs/feed/"},
     {"name": "Huntress", "type": "rss", "url": "https://www.huntress.com/blog/rss.xml"},
+    {"name": "Rapid7", "type": "rss", "url": "https://www.rapid7.com/blog/rss/"},
+    {"name": "Cisco Talos", "type": "rss", "url": "https://blog.talosintelligence.com/rss/"},
     {"name": "BleepingComputer", "type": "rss", "url": "https://www.bleepingcomputer.com/feed/"},
     {"name": "The Hacker News", "type": "rss", "url": "https://feeds.feedburner.com/TheHackersNews"},
-    {"name": "Krebs on Security", "type": "rss", "url": "https://krebsonsecurity.com/feed/"}
+    {"name": "SecurityWeek", "type": "rss", "url": "https://www.securityweek.com/feed/"},
+    {"name": "Help Net Security", "type": "rss", "url": "https://www.helpnetsecurity.com/feed/"},
+    {"name": "Dark Reading", "type": "rss", "url": "https://www.darkreading.com/rss.xml"},
+    {"name": "The Register Security", "type": "rss", "url": "https://www.theregister.com/security/headlines.atom"},
+    {"name": "Krebs on Security", "type": "rss", "url": "https://krebsonsecurity.com/feed/"},
+    {"name": "News: N-able", "type": "rss", "url": "https://news.google.com/rss/search?q=N-able+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: TeamViewer", "type": "rss", "url": "https://news.google.com/rss/search?q=TeamViewer+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: ConnectWise", "type": "rss", "url": "https://news.google.com/rss/search?q=%28ConnectWise+OR+ScreenConnect%29+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Kaseya and Datto", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Kaseya+OR+Datto+OR+NinjaOne%29+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Remote support", "type": "rss", "url": "https://news.google.com/rss/search?q=%28AnyDesk+OR+Splashtop+OR+BeyondTrust+OR+RustDesk+OR+SimpleHelp+OR+%22GoTo+Resolve%22+OR+LogMeIn%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: PSA and docs", "type": "rss", "url": "https://news.google.com/rss/search?q=%28HaloPSA+OR+Autotask+OR+%22IT+Glue%22+OR+Rewst+OR+CloudRadial+OR+Pax8%29+%28vulnerability+OR+exploited+OR+breach+OR+%22security+incident%22%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Microsoft", "type": "rss", "url": "https://news.google.com/rss/search?q=Microsoft+%28%22critical+vulnerability%22+OR+%22zero-day%22+OR+%22actively+exploited%22%29+when:14d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: EDR and email security", "type": "rss", "url": "https://news.google.com/rss/search?q=%28SentinelOne+OR+CrowdStrike+OR+Sophos+OR+Huntress+OR+Proofpoint+OR+Mimecast+OR+Barracuda%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Firewalls and VPN", "type": "rss", "url": "https://news.google.com/rss/search?q=%28SonicWall+OR+Fortinet+OR+WatchGuard+OR+Citrix+OR+Ivanti+OR+Ubiquiti%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Backup", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Veeam+OR+Acronis+OR+Commvault+OR+Cohesity+OR+Synology+OR+QNAP%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"},
+    {"name": "News: Identity and passwords", "type": "rss", "url": "https://news.google.com/rss/search?q=%28Okta+OR+Duo+OR+LastPass+OR+1Password+OR+Bitwarden%29+%28vulnerability+OR+exploited+OR+breach%29+when:30d&hl=en-US&gl=US&ceid=US:en"}
   ],
+  "vendor_groups": {
+    "Microsoft": ["Microsoft"],
+    "RMM and remote support": ["N-able", "NinjaOne", "Kaseya", "Datto", "ConnectWise", "ScreenConnect", "TeamViewer", "AnyDesk", "Splashtop", "RustDesk", "GoTo Resolve", "LogMeIn", "BeyondTrust", "Bomgar", "SimpleHelp", "DWService", "TightVNC", "UltraVNC", "RealVNC", "DameWare", "ISL Online", "Zoho Assist", "Atera", "Syncro", "Pulseway", "Action1", "ZeroTier", "Tailscale"],
+    "PSA, documentation and monitoring": ["HaloPSA", "Autotask", "IT Glue", "Liongard", "Hudu", "Rewst", "CloudRadial", "Pax8", "Zendesk", "Freshworks", "ServiceNow", "Auvik", "SolarWinds", "LogicMonitor", "Paessler", "Zabbix"],
+    "Endpoint and email security": ["SentinelOne", "CrowdStrike", "Huntress", "Sophos", "Bitdefender", "ESET", "Trend Micro", "Malwarebytes", "Webroot", "Proofpoint", "Hornetsecurity", "Mimecast", "Barracuda", "Zscaler", "Cloudflare"],
+    "Identity and passwords": ["Duo", "Okta", "1Password", "LastPass", "Bitwarden"],
+    "Backup and storage": ["Veeam", "Acronis", "Commvault", "Cohesity", "Backblaze", "Synology", "QNAP", "Dropbox"],
+    "Network and firewall": ["SonicWall", "Fortinet", "Cisco", "Meraki", "Palo Alto", "WatchGuard", "Ubiquiti", "Check Point", "Juniper", "Zyxel", "Citrix", "VMware", "Ivanti"],
+    "Other": ["PaperCut", "Cacti", "Atlassian"]
+  },
   "keywords": [
     "NinjaOne", "N-able", "SentinelOne", "CrowdStrike", "Microsoft", "Kaseya", "ConnectWise",
     "HaloPSA", "Datto", "Autotask", "Huntress", "Auvik", "SonicWall", "Citrix", "Ivanti",
     "PaperCut", "Acronis", "Barracuda", "Fortinet", "Veeam", "Sophos", "Duo", "Proofpoint",
     "Hornetsecurity", "TeamViewer", "AnyDesk", "ScreenConnect", "ConnectWise Control",
     "Splashtop", "RustDesk", "GoTo Resolve", "LogMeIn", "BeyondTrust", "Bomgar", "SimpleHelp",
-    "DWService", "TightVNC", "UltraVNC", "RealVNC", "DameWare", "ISL Online", "Zoho Assist"
+    "DWService", "TightVNC", "UltraVNC", "RealVNC", "DameWare", "ISL Online", "Zoho Assist",
+    "Atera", "Syncro", "Pulseway", "Action1", "ZeroTier", "Tailscale", "IT Glue", "Liongard", "Hudu",
+    "Rewst", "CloudRadial", "Pax8", "Zendesk", "Freshworks", "ServiceNow", "SolarWinds", "LogicMonitor",
+    "Paessler", "Zabbix", "Bitdefender", "ESET", "Trend Micro", "Malwarebytes", "Webroot", "Mimecast",
+    "Zscaler", "Cloudflare", "Okta", "1Password", "LastPass", "Bitwarden", "Commvault", "Cohesity",
+    "Backblaze", "Synology", "QNAP", "Dropbox", "Cisco", "Meraki", "Palo Alto", "WatchGuard",
+    "Ubiquiti", "Check Point", "Juniper", "Zyxel", "VMware", "Cacti", "Atlassian"
   ],
   "security_terms": [
     "vulnerability", "vulnerabilities", "cve-", "exploit", "exploited", "zero-day", "0-day",
-    "remote code execution", "rce", "authentication bypass", "privilege escalation", "security advisory"
+    "remote code execution", "rce", "authentication bypass", "privilege escalation", "security advisory",
+    "breach", "compromised", "security incident", "ransomware", "supply chain attack", "unauthorized access"
   ],
   "critical_terms": [
     "critical", "actively exploited", "known exploited", "exploited in the wild", "zero-day",
-    "0-day", "cvss 9", "cvss: 9", "cvss 10", "unauthenticated remote", "emergency patch"
+    "0-day", "cvss 9", "cvss: 9", "cvss 10", "unauthenticated remote", "emergency patch",
+    "breach", "breached", "compromised", "security incident", "ransomware", "supply chain attack",
+    "unauthorized access"
   ],
   "noise_terms": [
     "webinar", "podcast", "roundup", "round-up", "buyers guide", "buyer's guide", "buyers' guide",
