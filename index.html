@@ -7,63 +7,13 @@
 <meta name="description" content="Critical and actively exploited vulnerabilities in the MSP and remote-support stack. Free RSS feed for Teams, Discord or Slack.">
 <link rel="canonical" href="https://msp.justinbuckley.co.uk/">
 <link rel="alternate" type="application/rss+xml" title="MSP Vendor Security Tracker" href="feed.xml">
-<style>
-:root{--bg:#0b0f14;--fg:#e6edf3;--muted:#8b949e;--card:#141a22;--border:#2a323d;--link:#58a6ff;
-  --active:#f85149;--crit:#e3a008;--earlier:#6e7681;--ok:#3fb950}
-[data-theme=light]{--bg:#f6f8fa;--fg:#1f2328;--muted:#656d76;--card:#fff;--border:#d0d7de;--link:#0969da;
-  --active:#cf222e;--crit:#9a6700;--earlier:#6e7781;--ok:#1a7f37}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:980px;margin:0 auto;padding:0 16px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
-nav b{font-size:1.05rem}nav span a{margin-left:16px;color:var(--muted)}
-button,.btn{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:7px 14px;cursor:pointer;font:inherit;font-size:.9rem}
-.btn.primary{background:var(--link);color:#fff;border-color:var(--link)}
-header.hero{padding:28px 0 20px;border-bottom:1px solid var(--border)}
-h1{font-size:2rem;margin:0 0 8px;line-height:1.2}
-.lead{color:var(--muted);max-width:640px;margin:0 0 18px}
-.check{display:flex;gap:8px;max-width:520px}
-.check input{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:9px 12px;font:inherit}
-.fresh{color:var(--muted);font-size:.85rem;margin:12px 0 0}
-section{padding:28px 0 4px}
-h2{font-size:1.35rem;margin:0 0 4px}.note{color:var(--muted);font-size:.9rem;margin:0 0 14px}
-.join{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 18px;margin-bottom:16px}
-.join h3{margin:0;font-size:1rem}.join p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
-.board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
-.board a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px;color:var(--fg);height:100%}
-.board a:hover{border-color:var(--link);text-decoration:none}
-.lg{flex:none;width:44px;height:44px;border-radius:10px;background:var(--border);display:grid;place-items:center;font-weight:700;font-size:1.2rem}
-.board small{display:block;color:var(--muted);font-size:.8rem;line-height:1.35}
-.state{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 8px;border-radius:20px;margin:2px 0;color:#fff}
-.state.active{background:var(--active)}.state.crit{background:var(--crit)}.state.earlier{background:var(--earlier)}.state.clear{background:var(--ok)}
-h3.sub{font-size:.95rem;color:var(--muted);margin:20px 0 8px;text-transform:uppercase;letter-spacing:.05em}
-.board li:not(.hit) a{opacity:.8}
-.clear-all{margin-top:24px}.clear-all summary{cursor:pointer;color:var(--muted);padding:8px 0}
-.inc{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;margin:12px 0}
-.inc.active{border-left:4px solid var(--active)}.inc.crit{border-left:4px solid var(--crit)}.inc.earlier{border-left:4px solid var(--earlier)}
-.side{flex:none;width:84px;text-align:center;font-size:.8rem;color:var(--muted)}
-.side .lg{margin:0 auto 6px}
-.inc h3{margin:0 0 4px;font-size:1.05rem}
-.claim{color:var(--ok);font-size:.85rem;font-weight:600;margin:0 0 6px}
-.inc p{margin:6px 0}
-.todo{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:8px 14px;margin:10px 0}
-.todo h4{margin:0 0 4px;font-size:.9rem}.todo ul{margin:0;padding-left:20px;font-size:.9rem}
-.empty{color:var(--muted);text-align:center;padding:36px 0}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.steps div{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 18px}
-.steps h3{margin:0 0 6px;font-size:1rem}.steps ol{margin:0;padding-left:20px;font-size:.9rem}
-.urlbox{display:flex;gap:8px;margin:0 0 16px}
-.urlbox input{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:9px 12px;font-family:ui-monospace,Consolas,monospace}
-footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
-@media(max-width:600px){.inc{flex-direction:column}.side{width:auto;display:flex;gap:10px;align-items:center;text-align:left}.side .lg{margin:0}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="wrap">
   <nav>
-    <b>🛡️ MSP Vendor Security Tracker</b>
-    <span><a href="#vendors">Vendors</a><a href="#incidents">Alerts</a><a href="#subscribe">Subscribe</a>
+    <b><a href="./">🛡️ MSP Vendor Security Tracker</a></b>
+    <span><a class="on" href="./">Alerts</a><a href="vendors.html">Vendors</a><a href="feeds.html">Customise feeds</a>
       <button id="theme" type="button" style="margin-left:16px">Light / Dark</button></span>
   </nav>
   <header class="hero">
@@ -74,11 +24,12 @@ footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
   </header>
 
   <main>
-  <section id="vendors">
+  <section id="flagged">
     <h2>Vendors Flagged</h2>
-    <p class="note">Every tracked vendor is listed, with any critical or exploited vulnerability or breach from the last 30 days. It does not mean your tenant was affected. Select a vendor to filter the alerts.</p>
-    <div class="join"><div><h3>Get alerts in Teams, Discord or Slack</h3><p>Free RSS feed. No account needed.</p></div><a class="btn primary" href="#subscribe">Get Alerts</a></div>
+    <p class="note">Vendors with a critical or exploited vulnerability or breach in the last 30 days. It does not mean your tenant was affected. Select a vendor to filter the alerts.</p>
+    <div class="join"><div><h3>Get alerts in Teams, Discord or Slack</h3><p>Free RSS feed. No account needed. You can pick just the vendors you care about.</p></div><a class="btn primary" href="#subscribe">Get Alerts</a></div>
     <div id="board"></div>
+    <p class="note" id="allclear" style="margin-top:12px"></p>
   </section>
 
   <section id="incidents">
@@ -89,11 +40,11 @@ footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
 
   <section id="subscribe">
     <h2>Subscribe</h2>
-    <p class="note">Everything pulls from one public RSS feed. There are no webhooks or tokens to manage.</p>
-    <div class="urlbox"><input id="url" readonly value="https://msp.justinbuckley.co.uk/feed.xml" aria-label="Feed URL"><button id="copy" type="button">Copy</button></div>
+    <p class="note">Everything pulls from one public RSS feed. There are no webhooks or tokens to manage. Want only certain vendors? <a href="feeds.html">Customise your feed</a>.</p>
+    <div class="urlbox"><input id="url" readonly value="https://msp.justinbuckley.co.uk/feed.xml" aria-label="Feed URL"><button type="button" data-copy="#url">Copy</button></div>
     <div class="steps">
       <div><h3>Microsoft Teams</h3><ol><li>In the channel, open Workflows.</li><li>Choose "Post to a channel when a new RSS feed item is published".</li><li>Paste the feed URL and save.</li></ol></div>
-      <div><h3>Discord</h3><ol><li>Use a free RSS bot such as MonitoRSS.</li><li>Add the feed URL.</li><li>Pick the channel to post to.</li></ol></div>
+      <div><h3>Discord</h3><ol><li>Use a free RSS bot such as MonitoRSS.</li><li>Add the feed URL (use <code>http://</code> if it rejects <code>https://</code>).</li><li>Pick the channel to post to.</li></ol></div>
       <div><h3>Slack</h3><ol><li>Add the built-in RSS app.</li><li>In the channel run <code>/feed subscribe</code> followed by the feed URL.</li></ol></div>
     </div>
   </section>
@@ -101,28 +52,9 @@ footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
   <footer>Automated from CISA Known Exploited Vulnerabilities and vendor, government and security-news feeds. Verify against the vendor advisory before acting. Not affiliated with any vendor.</footer>
 </div>
 
+<script src="assets/site.js"></script>
 <script>
-const $=id=>document.getElementById(id);
-const root=document.documentElement;
-if(localStorage.getItem("theme"))root.dataset.theme=localStorage.getItem("theme");
-$("theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";localStorage.setItem("theme",root.dataset.theme)};
-$("copy").onclick=async e=>{const i=$("url");try{await navigator.clipboard.writeText(i.value)}catch{i.select();document.execCommand("copy")}
-  e.target.textContent="Copied";setTimeout(()=>e.target.textContent="Copy",1500)};
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safe=u=>/^https?:\/\//i.test(u)?u:"#";
-const fmt=d=>d?new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"Undated";
-const DAY=864e5, EARLIER_DAYS=14;
-let items=[], vendorFilter="";
-
-function state(i){
-  const d=i.published||i.first_seen;
-  if(d && Date.now()-new Date(d)>EARLIER_DAYS*DAY)return["earlier","Earlier"];
-  const t=(i.title+" "+i.summary).toLowerCase();
-  if(i.source==="Known exploited"||/exploit|in the wild|zero-day|0-day/.test(t))return["active","Exploited"];
-  return["crit","Critical"];
-}
-const claim=i=>i.source==="Known exploited"?"Confirmed exploited (CISA KEV)":"Reported by "+i.source;
-const cves=i=>[...new Set((i.title+" "+i.summary).match(/CVE-\d{4}-\d{4,7}/gi)||[])].map(c=>c.toUpperCase());
+let items=[], domains={}, vendorFilter="";
 
 function actions(i){
   const c=cves(i),[s]=state(i),v=(i.matched||[]).join(", ")||"the affected product";
@@ -133,42 +65,23 @@ function actions(i){
   list.push("For internet-facing systems, review logs for suspicious activity before and after patching.");
   return list;
 }
+const claim=i=>i.source==="Known exploited"?"Confirmed exploited (CISA KEV)":"Reported by "+i.source;
+const cves=i=>[...new Set((i.title+" "+i.summary).match(/CVE-\d{4}-\d{4,7}/gi)||[])].map(c=>c.toUpperCase());
 function ticket(i){
   const [,label]=state(i);
   return `${i.title}\nStatus: ${label}\nPublished: ${fmt(i.published)}\nSource: ${i.source}\n${i.link}\n\nSUMMARY\n${i.summary}\n\nWHAT TO DO\n`+
     actions(i).map(a=>"[ ] "+a).join("\n");
 }
 
-function vendors(){
-  const m=new Map();
-  for(const i of items)for(const v of(i.matched||[])){
-    const k=v.toLowerCase(),[s]=state(i),r=m.get(k)||{name:v,count:0,rank:3};
-    r.count++;r.rank=Math.min(r.rank,{active:0,crit:1,earlier:2}[s]);m.set(k,r);
-  }
-  return[...m.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name));
-}
 function renderBoard(groups){
-  const hit=new Map(vendors().map(r=>[r.name.toLowerCase(),r])),L=["active","crit","earlier"],T=["Exploited","Critical","Earlier"];
-  const seen=new Set();
-  const tile=name=>{
-    const r=hit.get(name.toLowerCase());seen.add(name.toLowerCase());
-    const st=r?`<span class="state ${L[r.rank]}">${T[r.rank]}</span><small>${r.count} alert${r.count>1?"s":""} in the last 30 days</small>`
-      :`<span class="state clear">All clear</span><small>No critical alerts in the last 30 days</small>`;
-    return`<li class="${r?"hit":""}"><a href="#incidents" data-v="${esc(name)}"><span class="lg">${esc(name[0].toUpperCase())}</span><span><b>${esc(name)}</b><br>${st}</span></a></li>`;
-  };
-  const rank=n=>{const r=hit.get(n.toLowerCase());return r?r.rank:9};
-  const flagged=[...hit.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name)).map(r=>r.name);
-  let html=flagged.length?`<ul class="board">${flagged.map(tile).join("")}</ul>`:'<div class="empty">No vendors flagged right now.</div>';
-  const clear=[];
-  for(const[g,names]of Object.entries(groups)){
-    const quiet=names.filter(n=>!hit.has(n.toLowerCase()));
-    quiet.forEach(n=>seen.add(n.toLowerCase()));
-    if(quiet.length)clear.push(`<h3 class="sub">${esc(g)}</h3><ul class="board">${quiet.sort((a,b)=>a.localeCompare(b)).map(tile).join("")}</ul>`);
-  }
-  const total=Object.values(groups).flat().filter(n=>!hit.has(n.toLowerCase())).length;
-  if(total)html+=`<details class="clear-all"><summary>All clear: ${total} other tracked vendors with no alerts in the last 30 days</summary>${clear.join("")}</details>`;
-  $("board").innerHTML=html;
-  $("board").querySelectorAll("a").forEach(a=>a.onclick=()=>setFilter(a.dataset.v));
+  const hit=vendorStats(items);
+  const flagged=[...hit.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name));
+  $("board").innerHTML=flagged.length?`<ul class="board">${flagged.map(r=>
+    `<li>${logo(r.name,domains)}<a class="vt" href="#incidents" data-v="${esc(r.name)}"><b>${esc(r.name)}</b><br>${statusHtml(r)}</a></li>`).join("")}</ul>`
+    :'<div class="empty">No vendors flagged right now. All tracked vendors are clear.</div>';
+  $("board").querySelectorAll("a.vt").forEach(a=>a.onclick=()=>setFilter(a.dataset.v));
+  const total=Object.values(groups).flat().length,quiet=total-Object.values(groups).flat().filter(n=>hit.has(n.toLowerCase())).length;
+  $("allclear").innerHTML=total?`${quiet} other tracked vendors have no alerts. <a href="vendors.html">See all vendors</a>.`:"";
 }
 function renderList(){
   const f=vendorFilter.toLowerCase();
@@ -176,8 +89,8 @@ function renderList(){
   $("filter-note").innerHTML=f?`Showing alerts for <b>${esc(vendorFilter)}</b> (${shown.length}). <a href="#incidents" id="clr">Show all</a>`:"Each entry names its source and links to it.";
   if($("clr"))$("clr").onclick=e=>{e.preventDefault();setFilter("")};
   if(!shown.length){$("list").innerHTML=`<div class="empty">${f?"No recent critical alerts for that vendor. That is good news, but check the vendor's own status page too.":"No active critical alerts."}</div>`;return}
-  $("list").innerHTML=shown.map((i,n)=>{const[s,l]=state(i);return`<article class="inc ${s}">
-    <div class="side"><span class="lg">${esc((i.matched&&i.matched[0]||i.source)[0].toUpperCase())}</span><span class="state ${s}">${l}</span><div>${fmt(i.published)}</div></div>
+  $("list").innerHTML=shown.map((i,n)=>{const[s,l]=state(i),v=(i.matched&&i.matched[0])||i.source;return`<article class="inc ${s}">
+    <div class="side">${logo(v,domains)}<span class="state ${s}">${l}</span><div>${fmt(i.published)}</div></div>
     <div style="min-width:0"><h3><a href="${esc(safe(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
     <p class="claim">${esc(claim(i))}</p><p>${esc(i.summary)}</p>
     <div class="todo"><h4>What To Do</h4><ul>${actions(i).map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>
@@ -189,13 +102,15 @@ function renderList(){
 function setFilter(v){vendorFilter=v;renderList();if(v)$("incidents").scrollIntoView()}
 $("check").onsubmit=e=>{e.preventDefault();setFilter($("q").value.trim());$("incidents").scrollIntoView()};
 
-const cfgP=fetch("config.json",{cache:"no-cache"}).then(r=>r.json()).then(c=>c.vendor_groups||{}).catch(()=>({}));
-Promise.all([fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()),cfgP]).then(([d,groups])=>{
-  items=Array.isArray(d)?d:(d.items||[]);
-  const u=Array.isArray(d)?null:d.updated;
-  $("fresh").innerHTML=u?`Last new alert <time datetime="${esc(u)}">${new Date(u).toUTCString().replace(" GMT"," UTC")}</time>. Sources polled every 15 minutes.`:"Sources polled every 15 minutes.";
-  renderBoard(groups);renderList();
-}).catch(()=>{$("fresh").textContent="Sources polled every 15 minutes.";$("list").innerHTML='<div class="empty">No incidents published yet.</div>';$("board").innerHTML=""});
+loadData().then(({items:it,updated,cfg})=>{
+  items=it;domains=cfg.vendor_domains||{};
+  $("fresh").innerHTML=updated?`Last new alert <time datetime="${esc(updated)}">${new Date(updated).toUTCString().replace(" GMT"," UTC")}</time>. Sources polled every 15 minutes.`:"Sources polled every 15 minutes.";
+  renderBoard(cfg.vendor_groups||{});
+  const v=new URLSearchParams(location.search).get("v");
+  if(v){vendorFilter=v;$("q").value=v}
+  renderList();
+  if(v)$("incidents").scrollIntoView();
+});
 </script>
 </body>
 </html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customise your feed | MSP Vendor Security Tracker</title>
+<meta name="description" content="Choose exactly which vendors or categories send you security alerts by picking the matching RSS feed URL.">
+<link rel="canonical" href="https://msp.justinbuckley.co.uk/feeds.html">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <b><a href="./">🛡️ MSP Vendor Security Tracker</a></b>
+    <span><a href="./">Alerts</a><a href="vendors.html">Vendors</a><a class="on" href="feeds.html">Customise feeds</a>
+      <button id="theme" type="button" style="margin-left:16px">Light / Dark</button></span>
+  </nav>
+  <header class="hero">
+    <h1>Customise Your Alerts</h1>
+    <p class="lead">Only want ConnectWise and TeamViewer alerts in your channel? Pick the feed that matches. Every feed is a plain public RSS URL, so there are no accounts or tokens.</p>
+  </header>
+  <main>
+  <section>
+    <h2>Pick A Feed</h2>
+    <p class="note">Choose a feed, copy the URL, and paste it into Teams, Discord or Slack.</p>
+    <div class="picker"><select id="pick" aria-label="Choose a feed"></select></div>
+    <div class="urlbox"><input id="url" readonly aria-label="Feed URL"><button type="button" data-copy="#url">Copy</button></div>
+    <p class="note">If a tool rejects <code>https://</code>, use the same URL starting with <code>http://</code>.</p>
+  </section>
+
+  <section class="prose">
+    <h2>How It Works</h2>
+    <p>The tracker is a static site, so it cannot filter on request. Instead it publishes a ready-made feed for every vendor and category, refreshed every 15 minutes whenever something new is found.</p>
+    <h3>Feed URL patterns</h3>
+    <ul>
+      <li><b>Everything:</b> <code>/feed.xml</code></li>
+      <li><b>Actively exploited only (quietest):</b> <code>/feeds/exploited.xml</code></li>
+      <li><b>One vendor:</b> <code>/feeds/&lt;vendor&gt;.xml</code>, for example <code>/feeds/teamviewer.xml</code> or <code>/feeds/n-able.xml</code></li>
+      <li><b>One category:</b> <code>/feeds/group-&lt;category&gt;.xml</code>, for example <code>/feeds/group-rmm-and-remote-support.xml</code></li>
+    </ul>
+    <p>The vendor name is lower case with spaces and punctuation turned into hyphens: Palo Alto becomes <code>palo-alto</code>, Zoho Assist becomes <code>zoho-assist</code>.</p>
+    <h3>Want several vendors?</h3>
+    <p>A feed holds one vendor or category. To follow a handful of vendors, add each feed as its own subscription. In Teams that means one workflow per feed, in Discord one MonitoRSS feed per URL. Or choose a category feed such as "RMM and remote support" to cover many at once.</p>
+    <h3>Tip</h3>
+    <p>Start with <code>/feeds/exploited.xml</code> for a low-noise channel, and add vendor feeds for the tools you actually run.</p>
+  </section>
+
+  <section>
+    <h2>All Feeds</h2>
+    <div class="check" style="margin:8px 0 12px"><input id="q" type="search" class="field" placeholder="Filter feeds…" aria-label="Filter feeds" autocomplete="off"></div>
+    <div id="all"><div class="empty">Loading…</div></div>
+  </section>
+  </main>
+  <footer>Feeds only contain alerts from the last 30 days. A vendor feed can be empty until something new is reported, which is normal.</footer>
+</div>
+<script src="assets/site.js"></script>
+<script>
+let feeds=[],domains={};
+function build(cfg){
+  domains=cfg.vendor_domains||{};
+  feeds=[{label:"Everything (all vendors)",file:"feed.xml",group:"General"},
+         {label:"Actively exploited only",file:"feeds/exploited.xml",group:"General"}];
+  for(const[g,names]of Object.entries(cfg.vendor_groups||{})){
+    feeds.push({label:g+" (whole category)",file:groupFeed(g),group:"Categories"});
+    for(const n of names)feeds.push({label:n,file:vendorFeed(n),group:g,vendor:n});
+  }
+}
+function fill(){
+  const sel=$("pick"),byGroup={};
+  feeds.forEach((f,i)=>(byGroup[f.group]=byGroup[f.group]||[]).push([f,i]));
+  sel.innerHTML=Object.entries(byGroup).map(([g,l])=>`<optgroup label="${esc(g)}">${l.map(([f,i])=>`<option value="${i}">${esc(f.label)}</option>`).join("")}</optgroup>`).join("");
+  const want=new URLSearchParams(location.search).get("v");
+  const idx=want?feeds.findIndex(f=>f.vendor&&f.vendor.toLowerCase()===want.toLowerCase()):0;
+  sel.value=Math.max(idx,0);show();
+}
+const show=()=>{$("url").value=feedUrl(feeds[$("pick").value].file)};
+function list(){
+  const f=$("q").value.trim().toLowerCase();
+  const rows=feeds.filter(x=>!f||x.label.toLowerCase().includes(f)||x.group.toLowerCase().includes(f));
+  $("all").innerHTML=rows.length?`<ul class="feedlist">${rows.map(x=>`<li>${x.vendor?logo(x.vendor,domains):'<span class="lg">★</span>'}<span><b>${esc(x.label)}</b><small>${esc(feedUrl(x.file))}</small></span><button type="button" data-copy="${esc(feedUrl(x.file))}">Copy</button></li>`).join("")}</ul>`:'<div class="empty">No feeds match.</div>';
+}
+$("pick").onchange=show;$("q").oninput=list;
+loadData().then(({cfg})=>{build(cfg);fill();list()});
+</script>
+</body>
+</html>

@@ -154,15 +154,20 @@ def passes(item, cfg, kw_re, sec, crit, noise):
 
 
 # ---------- output ----------
-def write_feed(incidents, cfg):
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def write_feed(incidents, cfg, filename="feed.xml", title="MSP Vendor Security Alerts",
+               description="Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack."):
     site = cfg["site_url"]
     now = format_datetime(datetime.now(timezone.utc))
     parts = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
-             "<title>MSP Vendor Security Alerts</title>",
+             f"<title>{html.escape(title)}</title>",
              f"<link>{html.escape(site)}</link>",
-             f'<atom:link href="{html.escape(site)}feed.xml" rel="self" type="application/rss+xml"/>',
-             "<description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>",
+             f'<atom:link href="{html.escape(site + filename)}" rel="self" type="application/rss+xml"/>',
+             f"<description>{html.escape(description)}</description>",
              "<language>en</language>",
              f"<lastBuildDate>{now}</lastBuildDate>"]
     for i in incidents:
@@ -178,9 +183,33 @@ def write_feed(incidents, cfg):
         parts.append(f"<description>{html.escape(desc)}</description>")
         parts.append("</item>")
     parts.append("</channel></rss>")
-    with open(path("feed.xml"), "w", encoding="utf-8", newline="\n") as f:
+    out = path(filename)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(parts) + "\n")
 
+
+def write_filtered_feeds(incidents, cfg):
+    """Static per-vendor, per-category and exploited-only feeds so subscribers can pick what they receive."""
+    def has(item, names):
+        wanted = {n.lower() for n in names}
+        return any(m.lower() in wanted for m in item.get("matched", []))
+
+    exploit_re = re.compile(r"exploit|in the wild|zero-day|0-day", re.I)
+    write_feed([i for i in incidents if i["source"] in cfg.get("always_alert_sources", [])
+                or exploit_re.search(f"{i['title']} {i['summary']}")],
+               cfg, "feeds/exploited.xml", "MSP Alerts: actively exploited only",
+               "Only actively exploited vulnerabilities affecting the MSP stack.")
+    count = 2
+    for group, names in cfg.get("vendor_groups", {}).items():
+        write_feed([i for i in incidents if has(i, names)], cfg, f"feeds/group-{slug(group)}.xml",
+                   f"MSP Alerts: {group}", f"Critical and exploited vulnerabilities for: {group}.")
+        count += 1
+        for n in names:
+            write_feed([i for i in incidents if has(i, [n])], cfg, f"feeds/{slug(n)}.xml",
+                       f"MSP Alerts: {n}", f"Critical and exploited vulnerabilities and breaches affecting {n}.")
+            count += 1
+    return count
 
 def title_key(title):
     t = re.sub(r"\s+[-|–]\s+[^-|–]{2,60}$", "", title)  # drop trailing " - Publisher"
@@ -274,9 +303,10 @@ def main():
     save_json("seen.json", seen)
     if matched_new or merged != incidents or updated is None:
         save_json("incidents.json", {"updated": iso(now), "items": merged})
-    if matched_new or not os.path.exists(path("feed.xml")):
+    if matched_new or not os.path.exists(path("feed.xml")) or not os.path.exists(path("feeds/exploited.xml")):
         write_feed(merged, cfg)
-        print(f"feed.xml written ({len(merged)} items)")
+        n = write_filtered_feeds(merged, cfg)
+        print(f"feed.xml written ({len(merged)} items) plus {n} filtered feeds")
     else:
         print("Quiet run: no new matches, feed.xml unchanged")
     print(f"Total new matched: {len(matched_new)}")

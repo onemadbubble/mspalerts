@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vendors | MSP Vendor Security Tracker</title>
+<meta name="description" content="Every MSP vendor we track, with current security status and a dedicated RSS feed for each.">
+<link rel="canonical" href="https://msp.justinbuckley.co.uk/vendors.html">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <b><a href="./">🛡️ MSP Vendor Security Tracker</a></b>
+    <span><a href="./">Alerts</a><a class="on" href="vendors.html">Vendors</a><a href="feeds.html">Customise feeds</a>
+      <button id="theme" type="button" style="margin-left:16px">Light / Dark</button></span>
+  </nav>
+  <header class="hero">
+    <h1>All Tracked Vendors</h1>
+    <p class="lead">Every vendor we watch, grouped by category. Select a vendor to see its alerts, or use the RSS link for a vendor-only feed.</p>
+    <form class="check" onsubmit="return false"><input id="q" type="search" placeholder="Filter vendors…" aria-label="Filter vendors" autocomplete="off"></form>
+  </header>
+  <main><section><div id="groups"><div class="empty">Loading…</div></div></section></main>
+  <footer>Status covers the last 30 days. "All clear" means no critical alert was found in our sources, so also check the vendor's own status page.</footer>
+</div>
+<script src="assets/site.js"></script>
+<script>
+let data=null;
+function render(){
+  const f=$("q").value.trim().toLowerCase(),hit=vendorStats(data.items),domains=data.cfg.vendor_domains||{};
+  const html=Object.entries(data.cfg.vendor_groups||{}).map(([g,names])=>{
+    const list=names.filter(n=>!f||n.toLowerCase().includes(f)||g.toLowerCase().includes(f))
+      .sort((a,b)=>((hit.get(a.toLowerCase())||{rank:9}).rank-(hit.get(b.toLowerCase())||{rank:9}).rank)||a.localeCompare(b));
+    if(!list.length)return"";
+    return`<h3 class="sub">${esc(g)}</h3><ul class="board">${list.map(n=>
+      `<li>${logo(n,domains)}<a class="vt" href="index.html?v=${encodeURIComponent(n)}"><b>${esc(n)}</b><br>${statusHtml(hit.get(n.toLowerCase()))}</a><a class="rss" href="${vendorFeed(n)}" title="RSS feed for ${esc(n)}">RSS</a></li>`).join("")}</ul>`;
+  }).join("");
+  $("groups").innerHTML=html||'<div class="empty">No vendors match.</div>';
+}
+$("q").oninput=()=>data&&render();
+loadData().then(d=>{data=d;render()});
+</script>
+</body>
+</html>
