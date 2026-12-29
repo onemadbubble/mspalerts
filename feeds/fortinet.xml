@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/fortinet.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Fortinet.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:39:06 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
+<item>
+<title>Fortinet confirms critical FortiManager auth bypass is being exploited - MLQ.ai</title>
+<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOWHJ1YUJkdGk2VHh6bEpZMU1JOXBpSGRfU3NsWHRsR0Y3SlBIclNzRlBRREFwSzBoUkpERUs5endGeVowTmxnbU84dlhqcE51SE93ZE5PNG5FRDZjQ3lPMHV1ay0zMWpBaXlIRGk0U29GUWI3MEZyc3NrbWYyOFRSVnBpQ1cyUFlwU2lkY0hwbkxsN2I1Y2tQY05SUjN5LXB3TmhPc01TWnFFUngwajBR?oc=5</link>
+<guid isPermaLink="false">News: Firewalls and VPN:4d11f754bc3af404</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<category>News: Firewalls and VPN</category>
+<description>Fortinet confirms critical FortiManager auth bypass is being exploited MLQ.ai [Matched: Fortinet]</description>
+</item>
 </channel></rss>

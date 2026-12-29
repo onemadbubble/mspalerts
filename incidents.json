@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:38:53Z",
+  "updated": "2026-12-29T23:40:43Z",
   "items": [
     {
       "id": "BleepingComputer:d93ab8ba10c8b081",
@@ -324,6 +324,18 @@
       ],
       "published": "2026-12-23T01:57:26Z",
       "first_seen": "2026-12-29T22:19:53Z"
+    },
+    {
+      "id": "News: Firewalls and VPN:4d11f754bc3af404",
+      "title": "Fortinet confirms critical FortiManager auth bypass is being exploited - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWHJ1YUJkdGk2VHh6bEpZMU1JOXBpSGRfU3NsWHRsR0Y3SlBIclNzRlBRREFwSzBoUkpERUs5endGeVowTmxnbU84dlhqcE51SE93ZE5PNG5FRDZjQ3lPMHV1ay0zMWpBaXlIRGk0U29GUWI3MEZyc3NrbWYyOFRSVnBpQ1cyUFlwU2lkY0hwbkxsN2I1Y2tQY05SUjN5LXB3TmhPc01TWnFFUngwajBR?oc=5",
+      "summary": "Fortinet confirms critical FortiManager auth bypass is being exploited MLQ.ai",
+      "source": "News: Firewalls and VPN",
+      "matched": [
+        "Fortinet"
+      ],
+      "published": "2026-12-10T08:00:00Z",
+      "first_seen": "2026-12-29T23:40:43Z"
     },
     {
       "id": "News: Security awareness and DMARC:679d037bc369b79f",
