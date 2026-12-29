@@ -5,7 +5,15 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 22:20:02 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 22:24:03 +0000</lastBuildDate>
+<item>
+<title>TEST ALERT: MSP Alerts pipeline test (812ac787)</title>
+<link>https://msp.justinbuckley.co.uk/</link>
+<guid isPermaLink="false">TEST:812ac787</guid>
+<pubDate>Tue, 29 Dec 2026 22:24:03 +0000</pubDate>
+<category>Test</category>
+<description>This is a test alert to confirm the feed reaches Teams. It can be ignored.</description>
+</item>
 <item>
 <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
