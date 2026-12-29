@@ -202,7 +202,11 @@ def main():
 
     seen = load_json("seen.json", [])
     seen_set = set(seen)
-    incidents = load_json("incidents.json", [])
+    stored = load_json("incidents.json", [])
+    if isinstance(stored, dict):
+        incidents, updated = stored.get("items", []), stored.get("updated")
+    else:
+        incidents, updated = stored, None
     known = {i["id"] for i in incidents}
     matched_new = []
 
@@ -244,7 +248,8 @@ def main():
 
     seen = seen[-cfg.get("max_seen", 5000):]
     save_json("seen.json", seen)
-    save_json("incidents.json", merged)
+    if matched_new or merged != incidents or updated is None:
+        save_json("incidents.json", {"updated": iso(now), "items": merged})
     if matched_new or not os.path.exists(path("feed.xml")):
         write_feed(merged, cfg)
         print(f"feed.xml written ({len(merged)} items)")

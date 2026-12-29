@@ -3,60 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MSP Vendor Security Alerts</title>
-<link rel="alternate" type="application/rss+xml" title="MSP Vendor Security Alerts" href="feed.xml">
+<title>MSP Vendor Security Tracker</title>
+<meta name="description" content="Critical and actively exploited vulnerabilities in the MSP and remote-support stack. Free RSS feed for Teams, Discord or Slack.">
+<link rel="canonical" href="https://msp.justinbuckley.co.uk/">
+<link rel="alternate" type="application/rss+xml" title="MSP Vendor Security Tracker" href="feed.xml">
 <style>
-  :root{--bg:#0d1117;--fg:#e6edf3;--muted:#8b949e;--card:#161b22;--border:#30363d;--accent:#f85149;--link:#58a6ff}
-  [data-theme=light]{--bg:#fff;--fg:#1f2328;--muted:#656d76;--card:#f6f8fa;--border:#d0d7de;--accent:#cf222e;--link:#0969da}
-  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
-  main{max-width:860px;margin:0 auto;padding:24px 16px}
-  header{display:flex;justify-content:space-between;align-items:center;gap:12px}
-  h1{font-size:1.5rem;margin:0}
-  button{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:6px 12px;cursor:pointer}
-  .feed{display:flex;gap:8px;margin:20px 0}
-  .feed input{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:8px;font-family:monospace}
-  .inc{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
-  .inc h2{font-size:1rem;margin:0 0 4px}
-  .inc a{color:var(--link);text-decoration:none}
-  .meta{color:var(--muted);font-size:.85rem}
-  .empty{color:var(--muted);text-align:center;padding:40px 0}
+:root{--bg:#0b0f14;--fg:#e6edf3;--muted:#8b949e;--card:#141a22;--border:#2a323d;--link:#58a6ff;
+  --active:#f85149;--crit:#e3a008;--earlier:#6e7681;--ok:#3fb950}
+[data-theme=light]{--bg:#f6f8fa;--fg:#1f2328;--muted:#656d76;--card:#fff;--border:#d0d7de;--link:#0969da;
+  --active:#cf222e;--crit:#9a6700;--earlier:#6e7781;--ok:#1a7f37}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
+nav b{font-size:1.05rem}nav span a{margin-left:16px;color:var(--muted)}
+button,.btn{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:7px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+.btn.primary{background:var(--link);color:#fff;border-color:var(--link)}
+header.hero{padding:28px 0 20px;border-bottom:1px solid var(--border)}
+h1{font-size:2rem;margin:0 0 8px;line-height:1.2}
+.lead{color:var(--muted);max-width:640px;margin:0 0 18px}
+.check{display:flex;gap:8px;max-width:520px}
+.check input{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:9px 12px;font:inherit}
+.fresh{color:var(--muted);font-size:.85rem;margin:12px 0 0}
+section{padding:28px 0 4px}
+h2{font-size:1.35rem;margin:0 0 4px}.note{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.join{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 18px;margin-bottom:16px}
+.join h3{margin:0;font-size:1rem}.join p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+.board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.board a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px;color:var(--fg);height:100%}
+.board a:hover{border-color:var(--link);text-decoration:none}
+.lg{flex:none;width:44px;height:44px;border-radius:10px;background:var(--border);display:grid;place-items:center;font-weight:700;font-size:1.2rem}
+.board small{display:block;color:var(--muted);font-size:.8rem;line-height:1.35}
+.state{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 8px;border-radius:20px;margin:2px 0;color:#fff}
+.state.active{background:var(--active)}.state.crit{background:var(--crit)}.state.earlier{background:var(--earlier)}
+.inc{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px;margin:12px 0}
+.inc.active{border-left:4px solid var(--active)}.inc.crit{border-left:4px solid var(--crit)}.inc.earlier{border-left:4px solid var(--earlier)}
+.side{flex:none;width:84px;text-align:center;font-size:.8rem;color:var(--muted)}
+.side .lg{margin:0 auto 6px}
+.inc h3{margin:0 0 4px;font-size:1.05rem}
+.claim{color:var(--ok);font-size:.85rem;font-weight:600;margin:0 0 6px}
+.inc p{margin:6px 0}
+.todo{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:8px 14px;margin:10px 0}
+.todo h4{margin:0 0 4px;font-size:.9rem}.todo ul{margin:0;padding-left:20px;font-size:.9rem}
+.empty{color:var(--muted);text-align:center;padding:36px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.steps div{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 18px}
+.steps h3{margin:0 0 6px;font-size:1rem}.steps ol{margin:0;padding-left:20px;font-size:.9rem}
+.urlbox{display:flex;gap:8px;margin:0 0 16px}
+.urlbox input{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:9px 12px;font-family:ui-monospace,Consolas,monospace}
+footer{color:var(--muted);font-size:.8rem;padding:32px 0 48px}
+@media(max-width:600px){.inc{flex-direction:column}.side{width:auto;display:flex;gap:10px;align-items:center;text-align:left}.side .lg{margin:0}}
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>MSP Vendor Security Alerts</h1>
-    <button id="theme" type="button">Light / Dark</button>
+<div class="wrap">
+  <nav>
+    <b>🛡️ MSP Vendor Security Tracker</b>
+    <span><a href="#vendors">Vendors</a><a href="#incidents">Alerts</a><a href="#subscribe">Subscribe</a>
+      <button id="theme" type="button" style="margin-left:16px">Light / Dark</button></span>
+  </nav>
+  <header class="hero">
+    <h1>Which MSP Vendors Have Critical Vulnerabilities?</h1>
+    <p class="lead">New critical and actively exploited vulnerabilities across the MSP and remote-support stack. Signal only, no noise. Free for every MSP.</p>
+    <form class="check" id="check" role="search"><input id="q" type="search" placeholder="Check a vendor, e.g. ConnectWise" aria-label="Check a vendor" autocomplete="off"><button type="submit">Check</button></form>
+    <p class="fresh" id="fresh">Loading…</p>
   </header>
-  <p class="meta">Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack. Updated every ~15 minutes.</p>
-  <div class="feed">
-    <input id="url" readonly value="https://msp.justinbuckley.co.uk/feed.xml" aria-label="Feed URL">
-    <button id="copy" type="button">Copy</button>
-  </div>
-  <div id="list"><div class="empty">Loading…</div></div>
-</main>
+
+  <main>
+  <section id="vendors">
+    <h2>Vendors Flagged</h2>
+    <p class="note">Listed vendors have a critical or exploited vulnerability in the last 30 days. It does not mean your tenant was affected. Select a vendor to filter the alerts.</p>
+    <div class="join"><div><h3>Get alerts in Teams, Discord or Slack</h3><p>Free RSS feed. No account needed.</p></div><a class="btn primary" href="#subscribe">Get Alerts</a></div>
+    <ul class="board" id="board"></ul>
+  </section>
+
+  <section id="incidents">
+    <h2>What Happened And What To Do</h2>
+    <p class="note" id="filter-note">Each entry names its source and links to it.</p>
+    <div id="list"><div class="empty">Loading…</div></div>
+  </section>
+
+  <section id="subscribe">
+    <h2>Subscribe</h2>
+    <p class="note">Everything pulls from one public RSS feed. There are no webhooks or tokens to manage.</p>
+    <div class="urlbox"><input id="url" readonly value="https://msp.justinbuckley.co.uk/feed.xml" aria-label="Feed URL"><button id="copy" type="button">Copy</button></div>
+    <div class="steps">
+      <div><h3>Microsoft Teams</h3><ol><li>In the channel, open Workflows.</li><li>Choose "Post to a channel when a new RSS feed item is published".</li><li>Paste the feed URL and save.</li></ol></div>
+      <div><h3>Discord</h3><ol><li>Use a free RSS bot such as MonitoRSS.</li><li>Add the feed URL.</li><li>Pick the channel to post to.</li></ol></div>
+      <div><h3>Slack</h3><ol><li>Add the built-in RSS app.</li><li>In the channel run <code>/feed subscribe</code> followed by the feed URL.</li></ol></div>
+    </div>
+  </section>
+  </main>
+  <footer>Automated from CISA Known Exploited Vulnerabilities and vendor, government and security-news feeds. Verify against the vendor advisory before acting. Not affiliated with any vendor.</footer>
+</div>
+
 <script>
+const $=id=>document.getElementById(id);
 const root=document.documentElement;
-const saved=localStorage.getItem("theme");
-if(saved)root.dataset.theme=saved;
-document.getElementById("theme").onclick=()=>{
-  root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";
-  localStorage.setItem("theme",root.dataset.theme);
-};
-document.getElementById("copy").onclick=async e=>{
-  const i=document.getElementById("url");
-  try{await navigator.clipboard.writeText(i.value)}catch{i.select();document.execCommand("copy")}
-  e.target.textContent="Copied";setTimeout(()=>e.target.textContent="Copy",1500);
-};
+if(localStorage.getItem("theme"))root.dataset.theme=localStorage.getItem("theme");
+$("theme").onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";localStorage.setItem("theme",root.dataset.theme)};
+$("copy").onclick=async e=>{const i=$("url");try{await navigator.clipboard.writeText(i.value)}catch{i.select();document.execCommand("copy")}
+  e.target.textContent="Copied";setTimeout(()=>e.target.textContent="Copy",1500)};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>/^https?:\/\//i.test(u)?u:"#";
-fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()).then(items=>{
-  const el=document.getElementById("list");
-  if(!items.length){el.innerHTML='<div class="empty">No active critical alerts.</div>';return}
-  el.innerHTML=items.map(i=>`<div class="inc"><h2><a href="${esc(safe(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a></h2>
-  <div class="meta">${esc(i.source)}${i.published?" · "+esc(i.published.slice(0,10)):""}${i.matched&&i.matched.length?" · "+esc(i.matched.join(", ")):""}</div>
-  <div>${esc(i.summary)}</div></div>`).join("");
-}).catch(()=>{document.getElementById("list").innerHTML='<div class="empty">No incidents published yet.</div>'});
+const fmt=d=>d?new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"Undated";
+const DAY=864e5, EARLIER_DAYS=14;
+let items=[], vendorFilter="";
+
+function state(i){
+  const d=i.published||i.first_seen;
+  if(d && Date.now()-new Date(d)>EARLIER_DAYS*DAY)return["earlier","Earlier"];
+  const t=(i.title+" "+i.summary).toLowerCase();
+  if(i.source==="Known exploited"||/exploit|in the wild|zero-day|0-day/.test(t))return["active","Exploited"];
+  return["crit","Critical"];
+}
+const claim=i=>i.source==="Known exploited"?"Confirmed exploited (CISA KEV)":"Reported by "+i.source;
+const cves=i=>[...new Set((i.title+" "+i.summary).match(/CVE-\d{4}-\d{4,7}/gi)||[])].map(c=>c.toUpperCase());
+
+function actions(i){
+  const c=cves(i),[s]=state(i),v=(i.matched||[]).join(", ")||"the affected product";
+  const list=[];
+  if(s==="active")list.push(`Treat as urgent: check whether ${v} is exposed in your estate and patch or apply the vendor mitigation now.`);
+  else list.push(`Check whether ${v} is in use across your clients and review the vendor advisory.`);
+  if(c.length)list.push(`Search your RMM or vulnerability scanner for ${c.join(", ")}.`);
+  list.push("For internet-facing systems, review logs for suspicious activity before and after patching.");
+  return list;
+}
+function ticket(i){
+  const [,label]=state(i);
+  return `${i.title}\nStatus: ${label}\nPublished: ${fmt(i.published)}\nSource: ${i.source}\n${i.link}\n\nSUMMARY\n${i.summary}\n\nWHAT TO DO\n`+
+    actions(i).map(a=>"[ ] "+a).join("\n");
+}
+
+function vendors(){
+  const m=new Map();
+  for(const i of items)for(const v of(i.matched||[])){
+    const k=v.toLowerCase(),[s]=state(i),r=m.get(k)||{name:v,count:0,rank:3};
+    r.count++;r.rank=Math.min(r.rank,{active:0,crit:1,earlier:2}[s]);m.set(k,r);
+  }
+  return[...m.values()].sort((a,b)=>a.rank-b.rank||b.count-a.count||a.name.localeCompare(b.name));
+}
+function renderBoard(){
+  const v=vendors(),L=["active","crit","earlier"],T=["Exploited","Critical","Earlier"];
+  $("board").innerHTML=v.length?v.map(r=>`<li><a href="#incidents" data-v="${esc(r.name)}"><span class="lg">${esc(r.name[0].toUpperCase())}</span>
+    <span><b>${esc(r.name)}</b><br><span class="state ${L[r.rank]}">${T[r.rank]}</span><small>${r.count} alert${r.count>1?"s":""} in the last 30 days</small></span></a></li>`).join("")
+    :'<li class="empty">No vendors flagged right now.</li>';
+  $("board").querySelectorAll("a").forEach(a=>a.onclick=()=>setFilter(a.dataset.v));
+}
+function renderList(){
+  const f=vendorFilter.toLowerCase();
+  const shown=f?items.filter(i=>(i.matched||[]).some(v=>v.toLowerCase().includes(f))||(i.title+i.summary).toLowerCase().includes(f)):items;
+  $("filter-note").innerHTML=f?`Showing alerts for <b>${esc(vendorFilter)}</b> (${shown.length}). <a href="#incidents" id="clr">Show all</a>`:"Each entry names its source and links to it.";
+  if($("clr"))$("clr").onclick=e=>{e.preventDefault();setFilter("")};
+  if(!shown.length){$("list").innerHTML=`<div class="empty">${f?"No recent critical alerts for that vendor. That is good news, but check the vendor's own status page too.":"No active critical alerts."}</div>`;return}
+  $("list").innerHTML=shown.map((i,n)=>{const[s,l]=state(i);return`<article class="inc ${s}">
+    <div class="side"><span class="lg">${esc((i.matched&&i.matched[0]||i.source)[0].toUpperCase())}</span><span class="state ${s}">${l}</span><div>${fmt(i.published)}</div></div>
+    <div style="min-width:0"><h3><a href="${esc(safe(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+    <p class="claim">${esc(claim(i))}</p><p>${esc(i.summary)}</p>
+    <div class="todo"><h4>What To Do</h4><ul>${actions(i).map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>
+    <button type="button" class="cp" data-n="${n}">Copy For Your Ticket</button></div></article>`}).join("");
+  $("list").querySelectorAll(".cp").forEach(b=>b.onclick=async()=>{
+    try{await navigator.clipboard.writeText(ticket(shown[b.dataset.n]));b.textContent="Copied"}catch{b.textContent="Copy failed"}
+    setTimeout(()=>b.textContent="Copy For Your Ticket",1500)});
+}
+function setFilter(v){vendorFilter=v;renderList();if(v)$("incidents").scrollIntoView()}
+$("check").onsubmit=e=>{e.preventDefault();setFilter($("q").value.trim());$("incidents").scrollIntoView()};
+
+fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+  items=Array.isArray(d)?d:(d.items||[]);
+  const u=Array.isArray(d)?null:d.updated;
+  $("fresh").innerHTML=u?`Last new alert <time datetime="${esc(u)}">${new Date(u).toUTCString().replace(" GMT"," UTC")}</time>. Sources polled every 15 minutes.`:"Sources polled every 15 minutes.";
+  renderBoard();renderList();
+}).catch(()=>{$("fresh").textContent="Sources polled every 15 minutes.";$("list").innerHTML='<div class="empty">No incidents published yet.</div>';$("board").innerHTML=""});
 </script>
 </body>
 </html>
