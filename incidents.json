@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:19:53Z",
+  "updated": "2026-12-29T23:38:53Z",
   "items": [
     {
       "id": "BleepingComputer:d93ab8ba10c8b081",
@@ -326,6 +326,18 @@
       "first_seen": "2026-12-29T22:19:53Z"
     },
     {
+      "id": "News: Security awareness and DMARC:679d037bc369b79f",
+      "title": "Report: Ransomware Attacks Rose by Nearly 40% in Q3 2026 - KnowBe4 Blog",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFlONGVCSWJSMW1BcTZXTUFUbWx2OW9PYjEzM0UtanNHYXJGN2NfYVBDMlh0bUFqWU9rbFNwTWc5ZDlfTmdMQUxrNnRhYmE4ZjZMVjlxQlNOTWtMQmxheV9WM1NVLXdaNFY0T3NEV3VkOFFvVVhmalNfVGVzYjBiUXN4cTJUUQ?oc=5",
+      "summary": "Report: Ransomware Attacks Rose by Nearly 40% in Q3 2026 KnowBe4 Blog",
+      "source": "News: Security awareness and DMARC",
+      "matched": [
+        "KnowBe4"
+      ],
+      "published": "2026-12-09T08:00:00Z",
+      "first_seen": "2026-12-29T23:38:53Z"
+    },
+    {
       "id": "News: Backup:00f4da894d2f88fb",
       "title": "Acronis outlines five defensive layers for MSPs against zero-day attacks - TechGig",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3ZEX01vZTJYcEZoR0hNRmlGTl9kVUFWbDd6cUMxS1VyMEMzd3ZSWXNDeE1fdWhzSklhQ0RRY0t4UkIxRGUwaV9IZkViMmlmZDVUZU1pR2RKRUZDdzQzazFGYnZUSXBtUzRLWnR0b1haVjZ4bjNxVnlzaWVXSk1WNl9DMkxieXd2TW1kbkFQdEJ0OWNNSjFoQm9oZ3M1WEJKeUR2cGdONEQwdGg0VEMyRGlaRmlfSnNaSi1LNzhR0gHDAUFVX3lxTE5DNlJ4RXA1bXFmMHl1UVh5LUk3X1hMVzA1bU1oRENyWllXZGNOcDVHZWtqbDFxM0ZKQnpDWEFkVzJ6VFB1bG9jdFFuajdoQnRMTlc5OHFEWTFycGhQV2pEcmNCTTlfbVpFcG9XWHcxTGhPTllyRkxyVjlDRDBIVm5ac0hGRzZoamhFelI5a3lOeXE2Nk90MGZfN0dLWVBvWl9NUnJ3M0VVSTVmdFNHR1V2VU1fckVlZ3BUUkM4cXVrSEVMVQ?oc=5",
@@ -348,6 +360,18 @@
       ],
       "published": "2026-12-07T08:00:00Z",
       "first_seen": "2026-12-29T22:19:53Z"
+    },
+    {
+      "id": "News: Security awareness and DMARC:7b772ac749c10ca9",
+      "title": "Combatting ransomware? Download the free toolset from KnowBe4 - WINMAG Pro",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWxtNmlESVlsZGhmMF9pUEdPWkFCanI5OVdEVi1sOWR3WloxQ0I4SDFIZEJVelJfTWphZzE3UWhTODMwNnczU0cxeGhsaHp3bkMwb3ljVmU0eUVfSTNRTHBrUHFfTlBnQS0zYVdyRlZ4MFhPRHJQeTZ0V01mTFdGSGROSzZPblJEVG0yQkV6SGF2QQ?oc=5",
+      "summary": "Combatting ransomware? Download the free toolset from KnowBe4 WINMAG Pro",
+      "source": "News: Security awareness and DMARC",
+      "matched": [
+        "KnowBe4"
+      ],
+      "published": "2026-12-01T08:00:00Z",
+      "first_seen": "2026-12-29T23:38:53Z"
     }
   ]
 }
