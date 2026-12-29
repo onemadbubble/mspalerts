@@ -1,0 +1,39 @@
+{
+  "site_url": "https://msp.justinbuckley.co.uk/",
+  "alert_all_vendors": false,
+  "always_alert_sources": ["Known exploited"],
+  "max_web_items": 50,
+  "max_age_days": 30,
+  "max_seen": 5000,
+  "request_timeout": 30,
+  "feeds": [
+    {"name": "Known exploited", "type": "kev", "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"},
+    {"name": "CISA Advisories", "type": "rss", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"},
+    {"name": "Microsoft MSRC", "type": "rss", "url": "https://api.msrc.microsoft.com/update-guide/rss"},
+    {"name": "Fortinet PSIRT", "type": "rss", "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml"},
+    {"name": "Huntress", "type": "rss", "url": "https://www.huntress.com/blog/rss.xml"},
+    {"name": "BleepingComputer", "type": "rss", "url": "https://www.bleepingcomputer.com/feed/"},
+    {"name": "The Hacker News", "type": "rss", "url": "https://feeds.feedburner.com/TheHackersNews"},
+    {"name": "Krebs on Security", "type": "rss", "url": "https://krebsonsecurity.com/feed/"}
+  ],
+  "keywords": [
+    "NinjaOne", "N-able", "SentinelOne", "CrowdStrike", "Microsoft", "Kaseya", "ConnectWise",
+    "HaloPSA", "Datto", "Autotask", "Huntress", "Auvik", "SonicWall", "Citrix", "Ivanti",
+    "PaperCut", "Acronis", "Barracuda", "Fortinet", "Veeam", "Sophos", "Duo", "Proofpoint",
+    "Hornetsecurity", "TeamViewer", "AnyDesk", "ScreenConnect", "ConnectWise Control",
+    "Splashtop", "RustDesk", "GoTo Resolve", "LogMeIn", "BeyondTrust", "Bomgar", "SimpleHelp",
+    "DWService", "TightVNC", "UltraVNC", "RealVNC", "DameWare", "ISL Online", "Zoho Assist"
+  ],
+  "security_terms": [
+    "vulnerability", "vulnerabilities", "cve-", "exploit", "exploited", "zero-day", "0-day",
+    "remote code execution", "rce", "authentication bypass", "privilege escalation", "security advisory"
+  ],
+  "critical_terms": [
+    "critical", "actively exploited", "known exploited", "exploited in the wild", "zero-day",
+    "0-day", "cvss 9", "cvss: 9", "cvss 10", "unauthenticated remote", "emergency patch"
+  ],
+  "noise_terms": [
+    "webinar", "podcast", "roundup", "round-up", "buyers guide", "buyer's guide", "buyers' guide",
+    "sponsored", "patch tuesday", "weekly recap", "week in review", "weekly roundup", "newsletter"
+  ]
+}

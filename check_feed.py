@@ -1,0 +1,258 @@
+#!/usr/bin/env python3
+"""Pull-only MSP vendor security alert tracker (stdlib only, no secrets)."""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime, parsedate_to_datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+UA = "msp-alert-tracker/1.0 (+https://msp.justinbuckley.co.uk/)"
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def path(name):
+    return os.path.join(ROOT, name)
+
+
+def load_json(name, default):
+    try:
+        with open(path(name), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def save_json(name, data):
+    with open(path(name), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def fetch(url, timeout):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", text or ""))).strip()
+
+
+def parse_date(s):
+    """Return an aware UTC datetime or None. Never substitutes 'now'."""
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        d = parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        d = None
+    if d is None:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d.astimezone(timezone.utc)
+
+
+def iso(d):
+    return d.strftime("%Y-%m-%dT%H:%M:%SZ") if d else None
+
+
+def local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def child_text(el, *names):
+    for c in el:
+        if local(c.tag) in names and (c.text or "").strip():
+            return c.text.strip()
+    return ""
+
+
+# ---------- parsers ----------
+def parse_kev(raw, feed):
+    data = json.loads(raw)
+    out = []
+    for v in data.get("vulnerabilities", []):
+        cve = v.get("cveID", "")
+        vendor, product = v.get("vendorProject", ""), v.get("product", "")
+        name = v.get("vulnerabilityName", "")
+        out.append({
+            "id": cve,
+            "title": f"{cve}: {vendor} {product} - {name}".strip(),
+            "link": f"https://nvd.nist.gov/vuln/detail/{cve}",
+            "summary": clean(f"{v.get('shortDescription', '')} Required action: {v.get('requiredAction', '')}"),
+            "published": parse_date(v.get("dateAdded")),
+            "source": feed["name"],
+            "kev": True,
+        })
+    return out
+
+
+def parse_rss_atom(raw, feed):
+    root = ET.fromstring(raw)
+    out = []
+    for el in root.iter():
+        if local(el.tag) not in ("item", "entry"):
+            continue
+        title = clean(child_text(el, "title"))
+        link = child_text(el, "link")
+        if not link:
+            for c in el:
+                if local(c.tag) == "link" and c.get("href"):
+                    link = c.get("href")
+                    break
+        guid = child_text(el, "guid", "id") or link or title
+        summary = clean(child_text(el, "description", "summary", "encoded", "content"))[:600]
+        date = parse_date(child_text(el, "pubDate", "published", "updated", "date"))
+        out.append({"id": guid, "title": title, "link": link, "summary": summary,
+                    "published": date, "source": feed["name"], "kev": False})
+    return out
+
+
+PARSERS = {"kev": parse_kev, "rss": parse_rss_atom, "atom": parse_rss_atom}
+
+
+# ---------- filtering ----------
+def kw_pattern(words):
+    return re.compile(r"(?<![A-Za-z0-9])(" + "|".join(re.escape(w) for w in words) + r")(?![A-Za-z0-9])", re.I)
+
+
+def canonical_id(item):
+    m = CVE_RE.search(item["id"]) or (CVE_RE.search(item["title"]) if item["kev"] else None)
+    if m:
+        return m.group(0).upper()
+    base = item["id"] or item["link"] or item["title"]
+    return f"{item['source']}:{hashlib.sha1(base.encode('utf-8')).hexdigest()[:16]}"
+
+
+def passes(item, cfg, kw_re, sec, crit, noise):
+    text = f"{item['title']} {item['summary']}".lower()
+    if any(n in text for n in noise):
+        return None
+    matched = sorted({m.group(1) for m in kw_re.finditer(f"{item['title']} {item['summary']}")}, key=str.lower)
+    if not matched and not cfg.get("alert_all_vendors", False):
+        return None
+    always = item["source"] in cfg.get("always_alert_sources", [])
+    if always:
+        return matched
+    if not any(s in text for s in sec):
+        return None
+    if not any(c in text for c in crit):
+        return None
+    return matched
+
+
+# ---------- output ----------
+def write_feed(incidents, cfg):
+    site = cfg["site_url"]
+    now = format_datetime(datetime.now(timezone.utc))
+    parts = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+             "<title>MSP Vendor Security Alerts</title>",
+             f"<link>{html.escape(site)}</link>",
+             f'<atom:link href="{html.escape(site)}feed.xml" rel="self" type="application/rss+xml"/>',
+             "<description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>",
+             "<language>en</language>",
+             f"<lastBuildDate>{now}</lastBuildDate>"]
+    for i in incidents:
+        d = parse_date(i.get("published"))
+        desc = i["summary"] + (f" [Matched: {', '.join(i['matched'])}]" if i.get("matched") else "")
+        parts.append("<item>")
+        parts.append(f"<title>{html.escape(i['title'])}</title>")
+        parts.append(f"<link>{html.escape(i['link'] or site)}</link>")
+        parts.append(f'<guid isPermaLink="false">{html.escape(i["id"])}</guid>')
+        if d:
+            parts.append(f"<pubDate>{format_datetime(d)}</pubDate>")
+        parts.append(f"<category>{html.escape(i['source'])}</category>")
+        parts.append(f"<description>{html.escape(desc)}</description>")
+        parts.append("</item>")
+    parts.append("</channel></rss>")
+    with open(path("feed.xml"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(parts) + "\n")
+
+
+def sort_key(i):
+    d = i.get("published")
+    return (d is not None, d or "", i.get("first_seen", ""))
+
+
+def main():
+    cfg = load_json("config.json", None)
+    if not cfg:
+        print("config.json missing or invalid", file=sys.stderr)
+        return 1
+    timeout = cfg.get("request_timeout", 30)
+    kw_re = kw_pattern(cfg["keywords"])
+    sec = [s.lower() for s in cfg["security_terms"]]
+    crit = [s.lower() for s in cfg.get("critical_terms", [])]
+    noise = [s.lower() for s in cfg.get("noise_terms", [])]
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(days=cfg.get("max_age_days", 30))
+
+    seen = load_json("seen.json", [])
+    seen_set = set(seen)
+    incidents = load_json("incidents.json", [])
+    known = {i["id"] for i in incidents}
+    matched_new = []
+
+    for feed in cfg["feeds"]:
+        name = feed["name"]
+        try:
+            items = PARSERS[feed.get("type", "rss")](fetch(feed["url"], timeout), feed)
+        except Exception as e:  # one broken feed must not stop the others
+            print(f"[{name}] Error: {type(e).__name__}: {e}")
+            continue
+        fresh = hits = 0
+        for it in items:
+            if it["published"] and it["published"] < cutoff:
+                continue
+            fresh += 1
+            cid = canonical_id(it)
+            if cid in seen_set or cid in known:
+                continue
+            matched = passes(it, cfg, kw_re, sec, crit, noise)
+            seen_set.add(cid)
+            seen.append(cid)
+            if matched is None:
+                continue
+            hits += 1
+            matched_new.append({
+                "id": cid, "title": it["title"], "link": it["link"], "summary": it["summary"][:500],
+                "source": it["source"], "matched": matched, "published": iso(it["published"]),
+                "first_seen": iso(now),
+            })
+        print(f"[{name}] parsed={len(items)} within_age={fresh} new_matched={hits}")
+
+    def age_ok(i):
+        d = parse_date(i.get("published")) or parse_date(i.get("first_seen"))
+        return d is None or d >= cutoff
+
+    merged = [i for i in incidents + matched_new if age_ok(i)]
+    merged.sort(key=sort_key, reverse=True)
+    merged = merged[: cfg.get("max_web_items", 50)]
+
+    seen = seen[-cfg.get("max_seen", 5000):]
+    save_json("seen.json", seen)
+    save_json("incidents.json", merged)
+    if matched_new or not os.path.exists(path("feed.xml")):
+        write_feed(merged, cfg)
+        print(f"feed.xml written ({len(merged)} items)")
+    else:
+        print("Quiet run: no new matches, feed.xml unchanged")
+    print(f"Total new matched: {len(matched_new)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
