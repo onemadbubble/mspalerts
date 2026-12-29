@@ -8,7 +8,7 @@ a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 code{background:var(--card);border:1px solid var(--border);border-radius:4px;padding:1px 5px;font-size:.85em}
 .wrap{max-width:980px;margin:0 auto;padding:0 16px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:12px;flex-wrap:wrap}
-nav b{font-size:1.05rem}nav b a{color:var(--fg)}nav span a{margin-left:16px;color:var(--muted)}nav span a.on{color:var(--fg);font-weight:600}
+nav b{font-size:1.05rem}nav .brand{vertical-align:middle;margin-right:6px;border-radius:6px}nav b a{color:var(--fg)}nav span a{margin-left:16px;color:var(--muted)}nav span a.on{color:var(--fg);font-weight:600}
 button,.btn{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:7px 14px;cursor:pointer;font:inherit;font-size:.9rem}
 .btn.primary{background:var(--link);color:#fff;border-color:var(--link)}.btn:hover{text-decoration:none}
 header.hero{padding:28px 0 20px;border-bottom:1px solid var(--border)}
