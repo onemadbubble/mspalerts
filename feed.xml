@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>MSP Vendor Security Alerts</title>
+<link>https://msp.justinbuckley.co.uk/</link>
+<atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
+<language>en</language>
+<lastBuildDate>Tue, 29 Dec 2026 21:17:48 +0000</lastBuildDate>
+<item>
+<title>PaperCut patches seven flaws exploited in zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+<guid isPermaLink="false">BleepingComputer:d93ab8ba10c8b081</guid>
+<pubDate>Tue, 29 Dec 2026 20:36:45 +0000</pubDate>
+<category>BleepingComputer</category>
+<description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...] [Matched: PaperCut]</description>
+</item>
+<item>
+<title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
+<link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+<guid isPermaLink="false">The Hacker News:5c20871dabb9180a</guid>
+<pubDate>Tue, 29 Dec 2026 12:03:05 +0000</pubDate>
+<category>The Hacker News</category>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - [Matched: SonicWall]</description>
+</item>
+<item>
+<title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+<link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+<guid isPermaLink="false">The Hacker News:e81137fbc70d5432</guid>
+<pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
+<category>The Hacker News</category>
+<description>Halo has disclosed that it&#x27;s seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. &quot;Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,&quot; the company said in an update. &quot;Hosted instances are all patched and show no evidence of [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
+<link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+<guid isPermaLink="false">The Hacker News:fe77d07c53a15e49</guid>
+<pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
+<category>The Hacker News</category>
+<description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not [Matched: PaperCut]</description>
+</item>
+<item>
+<title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
+<guid isPermaLink="false">BleepingComputer:769f87ec4ab5fc0c</guid>
+<pubDate>Mon, 28 Dec 2026 19:59:35 +0000</pubDate>
+<category>BleepingComputer</category>
+<description>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...] [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">CISA Advisories:91461e59d691bbc7</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<category>CISA Advisories</category>
+<description>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector fo [Matched: SonicWall]</description>
+</item>
+<item>
+<title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+<item>
+<title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
+<link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+<guid isPermaLink="false">The Hacker News:c56c5ab286a00876</guid>
+<pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
+<category>The Hacker News</category>
+<description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic&#x27;s security research lab about [Matched: PaperCut]</description>
+</item>
+<item>
+<title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">CISA Advisories:2a55e915d9d16438</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<category>CISA Advisories</category>
+<description>CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerab [Matched: Acronis]</description>
+</item>
+<item>
+<title>CVE-2026-152070: Acronis Acronis Backup - Acronis Backup Improper Authorization Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-152070</link>
+<guid isPermaLink="false">CVE-2026-152070</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Acronis Backup plugin for cPanel &amp; WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the produ [Matched: Acronis]</description>
+</item>
+<item>
+<title>CVE-2026-152079: Acronis Acronis Backup - Acronis Backup OS Command Injection Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-152079</link>
+<guid isPermaLink="false">CVE-2026-152079</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Acronis Backup plugin for cPanel &amp; WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailab [Matched: Acronis]</description>
+</item>
+<item>
+<title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">CISA Advisories:3758ec7d77f1da1d</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>CISA Advisories</category>
+<description>CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the feder [Matched: Barracuda]</description>
+</item>
+<item>
+<title>CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) - Barracuda Email Security Gateway OS Command Injection Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-151754</link>
+<guid isPermaLink="false">CVE-2026-151754</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics T [Matched: Barracuda]</description>
+</item>
+<item>
+<title>CVE-2024-3157: Google Chromium - Google Chromium Out-of-Bounds Write Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2024-3157</link>
+<guid isPermaLink="false">CVE-2024-3157</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Priorit [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-58072: Veeam Service Provider Console - Veeam Service Provider Console Path Traversal Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-58072</link>
+<guid isPermaLink="false">CVE-2026-58072</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud se [Matched: Veeam]</description>
+</item>
+<item>
+<title>CVE-2026-58073: Veeam Service Provider Console - Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-58073</link>
+<guid isPermaLink="false">CVE-2026-58073</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD [Matched: Veeam]</description>
+</item>
+<item>
+<title>CVE-2026-142383: Fortinet FortiWeb - Fortinet FortiWeb Path Traversal Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-142383</link>
+<guid isPermaLink="false">CVE-2026-142383</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or dis [Matched: Fortinet]</description>
+</item>
+<item>
+<title>CVE-2026-145705: Microsoft Windows - Microsoft Windows Out-of-bounds Read Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-145705</link>
+<guid isPermaLink="false">CVE-2026-145705</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or disc [Matched: Microsoft]</description>
+</item>
+<item>
+<title>Schneider Electric Google Brotli Decoder</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
+<guid isPermaLink="false">CISA Advisories:787400b885a56feb</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<category>CISA Advisories</category>
+<description>View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager - Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-147577</link>
+<guid isPermaLink="false">CVE-2026-147577</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26- [Matched: Fortinet]</description>
+</item>
+<item>
+<title>CVE-2026-105519: Microsoft Windows - Microsoft Windows Improper Resolution of Path Equivalence Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-105519</link>
+<guid isPermaLink="false">CVE-2026-105519</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-142748: Microsoft .NET Framework - Microsoft .NET Framework Code Injection Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+<guid isPermaLink="false">CVE-2026-142748</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in N [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-124242 Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124242</link>
+<guid isPermaLink="false">CVE-2026-124242</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+<category>Microsoft MSRC</category>
+<description>Missing authentication for critical function in SQL Server allows an authorized attacker to elevate privileges over a network. [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-145693: Microsoft Exchange Server - Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-145693</link>
+<guid isPermaLink="false">CVE-2026-145693</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user&#x27;s session, allowing the attacker to read or send mail as that user. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates  [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-139934: Microsoft Azure API Management (APIM) - Microsoft Azure API Management Incorrect Authorization Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-139934</link>
+<guid isPermaLink="false">CVE-2026-139934</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensic [Matched: Microsoft]</description>
+</item>
+<item>
+<title>CVE-2026-87887: Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-87887</link>
+<guid isPermaLink="false">CVE-2026-87887</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Acronis Backup plugin for cPanel &amp; WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue  [Matched: Acronis]</description>
+</item>
+</channel></rss>
