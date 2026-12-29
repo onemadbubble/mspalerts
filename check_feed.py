@@ -6,6 +6,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -265,7 +266,13 @@ def main():
     for feed in cfg["feeds"]:
         name = feed["name"]
         try:
+            gnews = "news.google.com" in feed["url"]
+            if gnews:
+                time.sleep(cfg.get("news_delay_seconds", 3))
             items = PARSERS[feed.get("type", "rss")](fetch(feed["url"], timeout), feed)
+            if gnews and not items:  # Google silently returns empty pages when throttled
+                time.sleep(8)
+                items = PARSERS[feed.get("type", "rss")](fetch(feed["url"], timeout), feed)
         except Exception as e:  # one broken feed must not stop the others
             print(f"[{name}] Error: {type(e).__name__}: {e}")
             continue
