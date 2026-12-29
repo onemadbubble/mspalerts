@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:00:04Z",
+  "updated": "2026-12-29T22:01:46Z",
   "items": [
     {
       "id": "BleepingComputer:d93ab8ba10c8b081",
@@ -86,59 +86,11 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:a15c77620e09df93",
-      "title": "Citrix breach on Christmas Eve used a flaw known since November - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3NzdnVBcmpRdF9TblN0dVZHbmsxR3h3cU8weF9lZVE2Zk1PSU0zVEw3cUxKWEcyYzZSdFFmRUV3djNLQWZYTkZONHA3Y3NyZDh1RUNXTTlWUG43V3V0N1FKakZIRHZvODg5VzJMektjdTZxM0xib2NzUFhmZWw1SHNUVDliQQ?oc=5",
-      "summary": "Citrix breach on Christmas Eve used a flaw known since November The Next Web",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:29:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: N-able:2283c6645ad6975f",
       "title": "Citrix Endpoint Management Cloud Breach: What to Rotate - SOCRadar",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lT0ZhenJWb2JBWE9BZmItMS12Nk80ZWVVMXZlOURlQ2VzNGNCOXNxYU5NZEQzVUF5NEdRTWc0Z2JjRHZWa0ZBUVQtcklZT05HaHdPdmhnQlJ3OG9ZM0YzVEIwM3ItSEFwWnJmaUlNQ0RNdkk?oc=5",
       "summary": "Citrix Endpoint Management Cloud Breach: What to Rotate SOCRadar",
       "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:16:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: ConnectWise:2283c6645ad6975f",
-      "title": "Citrix Endpoint Management Cloud Breach: What to Rotate - SOCRadar",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lT0ZhenJWb2JBWE9BZmItMS12Nk80ZWVVMXZlOURlQ2VzNGNCOXNxYU5NZEQzVUF5NEdRTWc0Z2JjRHZWa0ZBUVQtcklZT05HaHdPdmhnQlJ3OG9ZM0YzVEIwM3ItSEFwWnJmaUlNQ0RNdkk?oc=5",
-      "summary": "Citrix Endpoint Management Cloud Breach: What to Rotate SOCRadar",
-      "source": "News: ConnectWise",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:16:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:2283c6645ad6975f",
-      "title": "Citrix Endpoint Management Cloud Breach: What to Rotate - SOCRadar",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lT0ZhenJWb2JBWE9BZmItMS12Nk80ZWVVMXZlOURlQ2VzNGNCOXNxYU5NZEQzVUF5NEdRTWc0Z2JjRHZWa0ZBUVQtcklZT05HaHdPdmhnQlJ3OG9ZM0YzVEIwM3ItSEFwWnJmaUlNQ0RNdkk?oc=5",
-      "summary": "Citrix Endpoint Management Cloud Breach: What to Rotate SOCRadar",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T13:16:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Identity and passwords:2283c6645ad6975f",
-      "title": "Citrix Endpoint Management Cloud Breach: What to Rotate - SOCRadar",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lT0ZhenJWb2JBWE9BZmItMS12Nk80ZWVVMXZlOURlQ2VzNGNCOXNxYU5NZEQzVUF5NEdRTWc0Z2JjRHZWa0ZBUVQtcklZT05HaHdPdmhnQlJ3OG9ZM0YzVEIwM3ItSEFwWnJmaUlNQ0RNdkk?oc=5",
-      "summary": "Citrix Endpoint Management Cloud Breach: What to Rotate SOCRadar",
-      "source": "News: Identity and passwords",
       "matched": [
         "Citrix"
       ],
@@ -175,18 +127,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbklFYlBTSVJhVU9nLVNJenR2MkhBaHNZbmJJNngyYjZ2ekI2MHFraWxacmtqVDZfMGI2ZTNPelB5a2tvWkpfVEp4cjVKZmp2X1N6M2NsYVZ0dHd6MGpEYXdvbGhjRDdZcmFXajhDMUlwd1NteTJ6RnhfYm5IS2VhOG1LUHlhVW54ZEhBdnJWbjVCd29SY1lyeENUSkxPaVBtVzlkNWJROA?oc=5",
       "summary": "Cybercriminals hack cloud platform Citrix, resulting in customer data breach Neowin",
       "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T12:36:02Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:d37282da09470ff4",
-      "title": "Cybercriminals hack cloud platform Citrix, resulting in customer data breach - Neowin",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbklFYlBTSVJhVU9nLVNJenR2MkhBaHNZbmJJNngyYjZ2ekI2MHFraWxacmtqVDZfMGI2ZTNPelB5a2tvWkpfVEp4cjVKZmp2X1N6M2NsYVZ0dHd6MGpEYXdvbGhjRDdZcmFXajhDMUlwd1NteTJ6RnhfYm5IS2VhOG1LUHlhVW54ZEhBdnJWbjVCd29SY1lyeENUSkxPaVBtVzlkNWJROA?oc=5",
-      "summary": "Cybercriminals hack cloud platform Citrix, resulting in customer data breach Neowin",
-      "source": "News: Firewalls and VPN",
       "matched": [
         "Citrix"
       ],
@@ -242,66 +182,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:aac641517925d8d2",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure - SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHp3M3Fobi1MY3FzOC04ZTdDNTF3dmQ1UE0xQnpZLTZPTjNLYWVhTkp5cllwRjV3VThqakFnZHhnWjN4M2FZbGExWmJoWFhqOTdnT3U4eHRsOTBzekpjRXN1eDdTR1JheDY3YWpvZnRLMzRWQTFGbmlJMnlNU2pYZlNJU3JEZ2FaNWt6enpLeDd5dFFxalhJ0gGcAUFVX3lxTFBqci1FbE1Fc0FCSGJ0V0tqajMwbUdrQVpYYmw1S3Y4cEJYeFB0bFVMVmk4d2QzT3dneGRQMHBqaEFiY3ZVVGhjYl9ZcXpzUW91NlpTcTNELTU1MnI0WlN0ZjVJQ0pFeWRxY0VtMV9XM1p5UTFhX2loNHJqRWVRSWthT2NPWGdNSTlwcVlydVJWNVIxRDluY295SVM1UQ?oc=5",
-      "summary": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure SecurityWeek",
-      "source": "News: N-able",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-29T10:25:43Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: PSA and docs:aac641517925d8d2",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure - SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHp3M3Fobi1MY3FzOC04ZTdDNTF3dmQ1UE0xQnpZLTZPTjNLYWVhTkp5cllwRjV3VThqakFnZHhnWjN4M2FZbGExWmJoWFhqOTdnT3U4eHRsOTBzekpjRXN1eDdTR1JheDY3YWpvZnRLMzRWQTFGbmlJMnlNU2pYZlNJU3JEZ2FaNWt6enpLeDd5dFFxalhJ0gGcAUFVX3lxTFBqci1FbE1Fc0FCSGJ0V0tqajMwbUdrQVpYYmw1S3Y4cEJYeFB0bFVMVmk4d2QzT3dneGRQMHBqaEFiY3ZVVGhjYl9ZcXpzUW91NlpTcTNELTU1MnI0WlN0ZjVJQ0pFeWRxY0VtMV9XM1p5UTFhX2loNHJqRWVRSWthT2NPWGdNSTlwcVlydVJWNVIxRDluY295SVM1UQ?oc=5",
-      "summary": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure SecurityWeek",
-      "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-29T10:25:43Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:c91535eecf1d8cab",
-      "title": "Citrix Breach: Customer Data Copied, 36 Days After a Warning - FourWeekMBA",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUw4eGxaQlJKbWVMWmRkQnhoeXhrWkU4MV9KeFdIWUQ3TkVlUEc0dlFYLTBDWWZYOVpsTXBjSEtyVlZqNmI4YTc1NXAxT2Yzd245T3AxeVRpZWh0Z1dZNTlPTTFqTFNucTNvY2pEUENXeEFiM0xwbEdCT3BxVmNMQ0F4TDBLUURURlVNT0ZtLWF2U21yNUJMQm9oR2d2aXh1ekxIUmtoRWZHajVRVFk0X3A4SkZZNldLU1dQRVNkaWY?oc=5",
-      "summary": "Citrix Breach: Customer Data Copied, 36 Days After a Warning FourWeekMBA",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T10:15:21Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:aa5792e74b10fd27",
-      "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Credentials and Device Data: Rotate Secrets and Patch XenMobile Now - Rescana",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR1BEaDZqM2k1UnU5cEplblVwcE00aFNJbzhLUG1EeE1XT2ljNDd6VmZKU2Y0OGVFMHNQSnhmMFkxaVE3dkZIZEZueEZsYlU1dnJqVER4SXhhd3ZrMDJWOEJLN0RoeGQ1V3BZdHROVjlkc01UTk11ZDQydUZLQ29sWjF4ckt1bFlDakhBdnFmaEVwM2NNOWwwWlF0NVpETk5qWlVpbHRrbldVNUdFNlVjMw?oc=5",
-      "summary": "Citrix Endpoint Management Cloud Breach Exposes Customer Credentials and Device Data: Rotate Secrets and Patch XenMobile Now Rescana",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T10:05:42Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:9f5f9689b0c97c7e",
-      "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PRXN4aVBob0g2c3ZTX29BS2xBWHdlaXpuQ1I3VGZqQWVBNXhoaDU3XzZWa2JZOXZPTVFOR2JSWVduaVE4b2VtS1ZSVVBHTWJ2b3FnbTNid1BJZUFHWVlyaWR30gFnQVVfeXFMT3FONVhpN3FLekFnYjBzNi1DOVZ5RUR3dHpuakJ1RDFfank1ZkpKTkV2UUlHNDZuRGhzdUZYVEV1eDRXMENUOFBnMERCRVBURlprQmxDel83WkVJanY1b1BBYkFFdml5cw?oc=5",
-      "summary": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login CyberSecurityNews",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T09:26:54Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: N-able:45fbf46aa45a419e",
       "title": "Citrix cloud breach exposes customer data and API keys - KarloBag.eu",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDl4QU5SbjZ3MENDS3I2SGlLWlVuWXc0MWtaQ3FXcHV1TXN4Y2VvMHhfYkdlY1JVaEl3RG1ySzRQWEhwVEpjY1dIYmxiZC1vLThjcTh6YU1yNHlZRVhaWk5ReDhBdlNkS2JBTXZpaUpBUmh1bE1kTWlrdEdqbXJVUDdqVmZvTlNTLVd3WUw4bDlDZVpiU3pBUWlRWGdHSkdPUWxOVlpPQi11Z0lxVjY5bkJITGFyTklOUFFXVTFB?oc=5",
@@ -338,35 +218,11 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:d2f35bf567c3ebee",
-      "title": "What to rotate after the Citrix Endpoint Management breach - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWFlKOF9TVmNBTWlKZkh1QzA2ZFpqR1Z6cXJxTWdveEZ5dzBFamdTbE1kajZ0WFZING9vM0o1WXVuNVoxaTlDNUd3eFM0Tk0zamdZdzF6eXFJR2RPY3RYd0hUNkRCNldXS2wzRmZYbXc1OWNESWMtZGwwdFFFY2NGemVZWlNZUQ?oc=5",
-      "summary": "What to rotate after the Citrix Endpoint Management breach Hacked.com",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T09:06:29Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: PSA and docs:05f60707a7ff44c9",
       "title": "Critical vulnerability in HaloPSA puts IT service providers at risk - Techzine Global",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGE5eENpQ0ZyTkJOYmljQjFNaEZaWmJxWUhxSUlfTjBSMDc2SG9CSDhHcTNYdFZJcGszM0QzX0J2T1AyWS12a2ZDLWN2azQ5LXZzaXktRjNGMHVnRlVlQ1pESEljc3p1YXpZdEtBOWZaNFcxZUNSbnkwWlJOTW5JaDg4UXg1enJ4NGNKekJKcGxsVXVMSklXbDNyaWJrUkJLZzhUMWtWbXZRN1hGRjBqWWtxTUs?oc=5",
       "summary": "Critical vulnerability in HaloPSA puts IT service providers at risk Techzine Global",
       "source": "News: PSA and docs",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-29T08:43:40Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Microsoft:05f60707a7ff44c9",
-      "title": "Critical vulnerability in HaloPSA puts IT service providers at risk - Techzine Global",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGE5eENpQ0ZyTkJOYmljQjFNaEZaWmJxWUhxSUlfTjBSMDc2SG9CSDhHcTNYdFZJcGszM0QzX0J2T1AyWS12a2ZDLWN2azQ5LXZzaXktRjNGMHVnRlVlQ1pESEljc3p1YXpZdEtBOWZaNFcxZUNSbnkwWlJOTW5JaDg4UXg1enJ4NGNKekJKcGxsVXVMSklXbDNyaWJrUkJLZzhUMWtWbXZRN1hGRjBqWWtxTUs?oc=5",
-      "summary": "Critical vulnerability in HaloPSA puts IT service providers at risk Techzine Global",
-      "source": "News: Microsoft",
       "matched": [
         "HaloPSA"
       ],
@@ -398,35 +254,11 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:b5cdf80cf4eb99c5",
-      "title": "Citrix Endpoint Management Breach: Rotate Cloud Secrets and Patch XenMobile - Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWktYkg0MlFDT0l0a1ZOeTFQQXRiMjVHRmYxdW0tTUxaVVJvNUViSENmNkpZZVVHZDRwYkYzN2VlcGNDQ0RPU3NyS3g0MFZwd1E2Q2RMWGFpVDVWZkxvVHZweE9SLXRnWkpJbWxkdkhsRzJFc29tczBhM0lQM3hGSjFzSDI2TWxyUGd6N1ZwSHpkQ3FERzBHU1lTR1hoekhtdjFRTllycHMtTG1wSFEzQUF3?oc=5",
-      "summary": "Citrix Endpoint Management Breach: Rotate Cloud Secrets and Patch XenMobile Windows Forum",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:39:41Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: N-able:4211d4798abadef0",
       "title": "Citrix breached, CVE-2026-90436. Credentials to rotate now - Meteora Web",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1dJTTJaVHNWVmZPOFRDakNzZGFPb2hOZ2F0SXJHUUlLMjRTaWZ5V2dpTGJIaWp5a25WUWY5bDBaSkh3ZVhibDBGLWxZMkgxVFpVOFQtRzZmdlRDVEc0Tk0zMW9KaXY5S0dpRDZELVNJV0kxTVZUbXZZNUl0WTBYd0Z2VkF2VFdBRHZzeUtVZHFLUEF1aE5kXzE4QjEtcWM?oc=5",
       "summary": "Citrix breached, CVE-2026-90436. Credentials to rotate now Meteora Web",
       "source": "News: N-able",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:25:14Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:4211d4798abadef0",
-      "title": "Citrix breached, CVE-2026-90436. Credentials to rotate now - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1dJTTJaVHNWVmZPOFRDakNzZGFPb2hOZ2F0SXJHUUlLMjRTaWZ5V2dpTGJIaWp5a25WUWY5bDBaSkh3ZVhibDBGLWxZMkgxVFpVOFQtRzZmdlRDVEc0Tk0zMW9KaXY5S0dpRDZELVNJV0kxTVZUbXZZNUl0WTBYd0Z2VkF2VFdBRHZzeUtVZHFLUEF1aE5kXzE4QjEtcWM?oc=5",
-      "summary": "Citrix breached, CVE-2026-90436. Credentials to rotate now Meteora Web",
-      "source": "News: Firewalls and VPN",
       "matched": [
         "Citrix"
       ],
@@ -446,78 +278,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:2e923a7557fd5016",
-      "title": "Citrix discloses breach, urges customers to rotate credentials - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGZ3VXZXS3pTVnhkWnpIY2tuc2h3MXVSamJzRDFzeXNCU09meEttTzVfNjR4SDdNelB2WjFubDEwOFI0Q0VJNXpwLXNzekJyc2MyNmQ1ZVBLWEhwNGktNzNld05Fc3MtVEdCZnFOOHEtVy1MMGdGVXNvTzJnSld3OUg3bFdVMlNhYTd0MWc0bjlTOE9hUVRTaHlERGFEdUJvbHdjY3kxd2tjaU9oN2lZNU9BWngzSkFvR1A3QWxza9IBxAFBVV95cUxQblE3YWFXUTlJcnFDTGU2QXNFUjZqTEVMLXM5a3B6Y2dYc1FucnlsTGhjMldGNTZmUlRqd1AtTlhLaU9TTUFHLWVwRjBZbHg3ajdvemtPWDliLURGRjNIbTJyUlFSdEhRTjNXWEdqWVQ5d2FualZPVDI5RTV3cVA2UFJDVi1ueUhkNTZJM1BBNmpaaGJ4SUVvQVpQZ1hHdmJlRUprRGtqM1lJVUJkVnluQk1FWkJqLUpEbGFhVDRoUVZNTzlJ?oc=5",
-      "summary": "Citrix discloses breach, urges customers to rotate credentials BleepingComputer",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:14:58Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:145eb772926f31d2",
-      "title": "Citrix Endpoint Management Cloud breach steals data via Axis flaw - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS041OHVtaDJDUUhST191UlZnQnRNTW5CY0pzdlgyQkFKQzhta3lGbTc3enFjS1M0ODNBWGp2dE1QcERqbVJaMVljR1pLbWNmTG1OdXhsQlJYR0pUaTdObHY3SHRQV2R3Z1FYV212d0NlM1pLUnR4dVhwNkdiOWJPMndXbTJWZXpJdTZTbGtubw?oc=5",
-      "summary": "Citrix Endpoint Management Cloud breach steals data via Axis flaw MLQ.ai",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T08:05:46Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:1228afe179fefe54",
-      "title": "Citrix Confirms Customer Data Theft in Cloud Breach - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjNsaURBdlhWX0l4dG9YMlpaMllsQTBXb3Mwd2lyRkRjNG5OcFVMWGN1ZDJoeWVLcFdXTGxqT2FTd0xwOFRnU2U2UmRUMjdBZDFxbXRJRDhWWWtVcUw0dUtpSnFpYnBCbjVwWWthcjEyeFFLSW1kcG12UWRodDVVRGRfUWdJNVA0YUF6ZXBGSG9pM2RYS3NUSw?oc=5",
-      "summary": "Citrix Confirms Customer Data Theft in Cloud Breach The Defiant",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T06:28:26Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:dd1232ef1478c7f6",
-      "title": "Citrix discloses Endpoint Management cloud breach—and a long reset list - Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9maXJGb0c1Y1Bqbjl6V3FHNnhLMG9tOGxHSm5lMkdzYWNIbmdzaVBNR3FaVEdLOXAwZ3pyakJaNmxTbGlq?oc=5",
-      "summary": "Citrix discloses Endpoint Management cloud breach—and a long reset list Digg",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T05:57:11Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:f966829c31babe46",
-      "title": "Citrix cloud breach came 36 days after the flaw hit CISA's exploited list - Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmYtTXQ0dzh6SEdzcVNhM2tJNDBacmlDQmxVclhkTmNfd3Zab2ZVeHFFQm16WnRDWUZ4TzBaZW1VamlVeUEtUFV6enNnNnowWUtJVzZHbmtYY3ByZWc4U0owMUU1WUt1dksxUGJMMFdDRUttcklpUzVoUWV1MHFQUGpSSjVxcDRnaWptaFM5TnZpOHpra2tQU0pncER1Z3NtaWc?oc=5",
-      "summary": "Citrix cloud breach came 36 days after the flaw hit CISA's exploited list Startup Fortune",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T05:35:16Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:9e5bea3adc438af1",
-      "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oLXp5MjhQajRwWFZZRURkVTJvbHZCZkhmQWJVbXlNLUtrUzc0Wk9SZmd5V0FaQ3lfajZlRU9VZmtNVnBocHhJRERWdktocjVUbFpRU2lLWHZET0xicWFv0gFkQVVfeXFMTTg3RUhGcnhrN0tNUGZ1QXp4WlR2M3Y4MF9raVVxTld0YVZWUmlqRTRZRzlzbnNZaE1rWHRpckh6NFF5SE0yRFljMUxyaEJ0Y3A4TTR5d19ZNUZUSjIxQTk5Nk5ITw?oc=5",
-      "summary": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials CyberSecurityNews",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T04:56:45Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "The Hacker News:e81137fbc70d5432",
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
@@ -528,18 +288,6 @@
       ],
       "published": "2026-12-29T04:18:04Z",
       "first_seen": "2026-12-29T21:17:44Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:712bfd8c86766eb9",
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm9TQWhyZ295cmdseEk3OTNRQUhBUHlTT1puMmJjMGJHS3FlaWF0eGZPX0Vxa0N6OHhBTjJISDFsZlEtWnhqRTZpbUxEVm1DZERHUnE4UWdwMGpycENsVFR1SUk1T2MwVTlQdmZFNnNPU003SHdjUkcxcENzVFgwZXFDYw?oc=5",
-      "summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation The Hacker News",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Citrix"
-      ],
-      "published": "2026-12-29T03:48:00Z",
-      "first_seen": "2026-12-29T22:00:04Z"
     },
     {
       "id": "The Hacker News:fe77d07c53a15e49",
@@ -566,18 +314,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:a023beac5ebafce3",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUo5aEpvUTFvVDcyOXl6cURqaHhwdUNmOHk3OFRrT3RrcGcyR19zYXJ6TzJSTzZ6V2RMTHhXQmZxWS1LTkpMYmhQWXdtNWJDQ3F3WldfSzBsckFxRjUzdU91cUYzajdfcVVFUTlLak9qYlZYZjlWZzdUSXR2Q25ZUEdDajJnZk0xSFJnWG9FRVE0QlFRTkt2UWdnT1k2c1hlTWEtUXdMSVc3YjB4SEx2SHR4dlVUZw?oc=5",
-      "summary": "HaloPSA urges self-hosted users to go offline amid zero-day attacks BleepingComputer",
-      "source": "News: N-able",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T19:59:35Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: PSA and docs:a023beac5ebafce3",
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks - BleepingComputer",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUo5aEpvUTFvVDcyOXl6cURqaHhwdUNmOHk3OFRrT3RrcGcyR19zYXJ6TzJSTzZ6V2RMTHhXQmZxWS1LTkpMYmhQWXdtNWJDQ3F3WldfSzBsckFxRjUzdU91cUYzajdfcVVFUTlLak9qYlZYZjlWZzdUSXR2Q25ZUEdDajJnZk0xSFJnWG9FRVE0QlFRTkt2UWdnT1k2c1hlTWEtUXdMSVc3YjB4SEx2SHR4dlVUZw?oc=5",
@@ -588,30 +324,6 @@
       ],
       "published": "2026-12-28T19:59:35Z",
       "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Microsoft:a023beac5ebafce3",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUo5aEpvUTFvVDcyOXl6cURqaHhwdUNmOHk3OFRrT3RrcGcyR19zYXJ6TzJSTzZ6V2RMTHhXQmZxWS1LTkpMYmhQWXdtNWJDQ3F3WldfSzBsckFxRjUzdU91cUYzajdfcVVFUTlLak9qYlZYZjlWZzdUSXR2Q25ZUEdDajJnZk0xSFJnWG9FRVE0QlFRTkt2UWdnT1k2c1hlTWEtUXdMSVc3YjB4SEx2SHR4dlVUZw?oc=5",
-      "summary": "HaloPSA urges self-hosted users to go offline amid zero-day attacks BleepingComputer",
-      "source": "News: Microsoft",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T19:59:35Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "BleepingComputer:769f87ec4ab5fc0c",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "source": "BleepingComputer",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T19:59:35Z",
-      "first_seen": "2026-12-29T21:17:44Z"
     },
     {
       "id": "News: PSA and docs:11c58e45243a3382",
@@ -635,18 +347,6 @@
         "TeamViewer"
       ],
       "published": "2026-12-28T18:57:05Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: TeamViewer:fa826a66d9177238",
-      "title": "NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices - Peoples Gazette Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUdLb1JGRVlna3FVd1J0NXdIb1NVVEdjMUxOLWxkemVrTWhpWXcyUXQ3eGdVa3BKQXkzbjN3UTdZWC0yZDlEaFNYN2dKM3Qxa3VkTjhsNWpJaE5IUFVfZDMtczlvSUs3bHNuN2U3cFh2QlRiYkpPZTBJeF9seG8tWUtrWDdxMEtSTGw3elR6TVU4TlV5Z0p4bVJrakdGcHA2VGRtdDBwZVN6dlFpNEthdTBkdTEyMTZKQWpBZkVR?oc=5",
-      "summary": "NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices Peoples Gazette Nigeria",
-      "source": "News: TeamViewer",
-      "matched": [
-        "TeamViewer"
-      ],
-      "published": "2026-12-28T14:03:57Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
@@ -674,18 +374,6 @@
       "first_seen": "2026-12-29T21:17:44Z"
     },
     {
-      "id": "News: N-able:e3d5d8d7a14ca6f8",
-      "title": "Halo2Shell: Critical Exploit for HaloPSA – Offline services - SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Y3JUYmRiOWxYN3hWSFZRdElMMzZHd3NENDd6ZFJWSDRtNVpUVkktanVKMXRFY0o5REZ5bzNmdnlvLUhCcDNoSHhuNTFoNnpYbEY3RGJtQ2l5dzlBUzFqeW5KR05HZjIxamxiY3dzbFMzWGpqbmZn?oc=5",
-      "summary": "Halo2Shell: Critical Exploit for HaloPSA – Offline services SecNews.gr",
-      "source": "News: N-able",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T10:25:00Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: PSA and docs:e3d5d8d7a14ca6f8",
       "title": "Halo2Shell: Critical Exploit for HaloPSA – Offline services - SecNews.gr",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Y3JUYmRiOWxYN3hWSFZRdElMMzZHd3NENDd6ZFJWSDRtNVpUVkktanVKMXRFY0o5REZ5bzNmdnlvLUhCcDNoSHhuNTFoNnpYbEY3RGJtQ2l5dzlBUzFqeW5KR05HZjIxamxiY3dzbFMzWGpqbmZn?oc=5",
@@ -698,18 +386,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: N-able:daa7163f10f475dc",
-      "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5",
-      "summary": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers CyberSecurityNews",
-      "source": "News: N-able",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T07:55:44Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: PSA and docs:daa7163f10f475dc",
       "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5",
@@ -719,30 +395,6 @@
         "HaloPSA"
       ],
       "published": "2026-12-28T07:55:44Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Microsoft:daa7163f10f475dc",
-      "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5",
-      "summary": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers CyberSecurityNews",
-      "source": "News: Microsoft",
-      "matched": [
-        "HaloPSA"
-      ],
-      "published": "2026-12-28T07:55:44Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: PSA and docs:2f64fce117a8b063",
-      "title": "Rewst Classic US security incident - Field Effect",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmT20wcmx2TUNGUy1nZlBzZXBBR2tlMms0Sm8tSUNVZktJT0NVNlZMMVdHTWlnZ1pQamR5ZkdwWEpmaTdxWlpEaUx5b3NfS003SmtGX2tZMWhpVjNPRE1rN3NvV2dmalRWWVhZakd0X18?oc=5",
-      "summary": "Rewst Classic US security incident Field Effect",
-      "source": "News: PSA and docs",
-      "matched": [
-        "Rewst"
-      ],
-      "published": "2026-12-28T02:37:23Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
@@ -767,18 +419,6 @@
         "PaperCut"
       ],
       "published": "2026-12-27T14:22:53Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:7c642deaa9334ebb",
-      "title": "Fortinet FortiGate 30G FG 30G Security Posture Critical Vulnerability - ServeTheHome",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ1NkaTBnVG5odDA3d3lPU1Rrem14b1ljcWpqbkk0N0ptbVd6OWh5SUpPZ0tlNDludDItQ0V4VWQxM19GNFlaTDVORUxxby03ZmNHMU1uZDZwZXZDcDVWa3BCN1JBcWZpbWFzU0JJTlhtUHAtVGVJYjRkRTRUdGU5bTlPTnNqcWZGWmMxU0h4ZG4zdi1xbEZqeFZoRlFwYWloSDZLWTNDSTNLWVp3bTFBUE1BNWFRUTV1RklJRFEtSDZ0NEFrZjJ5ZzEzWHlaRE5ieXoxYWhJRlIwcUhjbmcwV2RwSGhrSFZ6Qnc?oc=5",
-      "summary": "Fortinet FortiGate 30G FG 30G Security Posture Critical Vulnerability ServeTheHome",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Fortinet"
-      ],
-      "published": "2026-12-26T13:01:28Z",
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
@@ -866,31 +506,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:93641278096b6823",
-      "title": "‼️ Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXFyS3YtZGgteEtOZjBHX1l5SFNjVUNTbGpkNUVQdkdsemhFTGQ0djV1VWRsNXpKaWcwem5rY3VYcldKZ044TWRheW5meko5amhYM3VHNjRvcFdDLUNjUlM5aFotRlBjOGhUajJsS3M0dXRYbDFGUl93eTY3Um5MRFpoXy1zUTd5WXhNUGNOMA?oc=5",
-      "summary": "‼️ Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments LinkedIn",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Ivanti",
-        "Microsoft"
-      ],
-      "published": "2026-12-23T21:30:03Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:0a2cf213a0935836",
-      "title": "Ivanti suspends cloud services following AI-enabled security breach - MSSP Alert",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHBvWHQtYlRCV0I5eUlQbWo2RWNNcktLWDluUHN6TGpsTzNvZUdWLUwzcGViNThwckd6VjNTZG55WDBWNmdTUnJZNW9vVGYzSE1SajVVeWo3MEJCaUVUaWVFcHd1NG9KQkp5N0VCZm52R01mT3ZlaXdNX1JoM1FPU2FMWGRkYmFvQ1doUWRfYV9tLWtSN0RWdkFzN08ta0tk?oc=5",
-      "summary": "Ivanti suspends cloud services following AI-enabled security breach MSSP Alert",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Ivanti"
-      ],
-      "published": "2026-12-23T14:29:01Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: Microsoft:e3332634b5eaa51b",
       "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix - Infosecurity Magazine",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3hnZFc1VDMxN3UyR0RtMkg5c1VwV0w1aF9Mc3N4c21xQnBqR3ZtSEtuVllET2R3TzBsS1I2dmVEd3ljSTNTSmZKU0xuMWdlR28yQUNFX3NlUTNrakRaamhjcmk5V0RTLUpZZVN3Nk01OFY2VGtsN0l6aUJGU3htazNucXo?oc=5",
@@ -915,45 +530,6 @@
       "first_seen": "2026-12-29T22:00:04Z"
     },
     {
-      "id": "News: Firewalls and VPN:8a8bcbcce13702fe",
-      "title": "Storm-3429: Hackers behind Ivanti breach entered Microsoft Tenants - SecNews.gr",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SM2VtWHpvanAtN2VZbERkXzQ0Z3plZkJzRDlWMTlpWEF3WnZUc1dVNkU1ZmVta0w1U1BoOUdCRzh5am9ia0NKM2V1UDBSLUVTVFFMdExLWVQ2Vm93T082RjdqOUtURFktNEtKcFBxNi1rRnI4MGpYZw?oc=5",
-      "summary": "Storm-3429: Hackers behind Ivanti breach entered Microsoft Tenants SecNews.gr",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Ivanti",
-        "Microsoft"
-      ],
-      "published": "2026-12-23T10:53:00Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:c20c4ad8b5584979",
-      "title": "Ivanti breach attackers planted their own secrets in customer Microsoft tenants, Microsoft says - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSEdEeklfQjNKT3BOMFpJbzJKQ2RNTGhkYnBGeVFLLU5kbXh1anBRR015cVhqcWQtMEdtNFR5VjBOWVZKWUE1TV9IUzZDZjBqeDBnQm9PS3BzT0dleWVjdUZKYTE5SHFUdEhyRXFXSVZQX0xKUzFWTVZQLXh6bTNLYWRn?oc=5",
-      "summary": "Ivanti breach attackers planted their own secrets in customer Microsoft tenants, Microsoft says Crypto Briefing",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Ivanti",
-        "Microsoft"
-      ],
-      "published": "2026-12-23T08:29:35Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
-      "id": "News: Firewalls and VPN:f4f43bea1bcbbc8f",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0otaFU3enNkQ3owQm9vdUxHQVpNVm9IUVVBcDAyV3pvUkFJMzBTcTNubUZ4SXdHYnItZ3FtTjMzU1NSQWhJM1hoRXZCWHZsVnpLMFV5SzZKdmhNNGFmNTdNbnZpRnZDLTVnWHBJZmdOUDh3em1jck82Sy1Ld00weGtiTQ?oc=5",
-      "summary": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created The Hacker News",
-      "source": "News: Firewalls and VPN",
-      "matched": [
-        "Ivanti",
-        "Microsoft"
-      ],
-      "published": "2026-12-23T08:06:00Z",
-      "first_seen": "2026-12-29T22:00:04Z"
-    },
-    {
       "id": "News: Microsoft:7bdcd8ba16b3188d",
       "title": "Microsoft Warns: Windows Zero-Day ‘YellowKey’ Can Bypass BitLocker - TechRepublic",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1pDUUxRZmxwVm1TYW5TTW9SRmVjMWNZTzNQZmppU0V2MXpZeG1CUmt4OGdpM1hKdF9FZkNXZmJpcW5hY1JnOUhBLTNuNWpKRHZ4ZTVDdV9QOU80VVlqSHNFZk9neHFrdlBUOG5SRFpBTnRwYm5CVWtuVktIOWY2aU8xcUNtMTIzT1lkbU1hRDlIRUM5UFVTbkczRQ?oc=5",
@@ -964,6 +540,18 @@
       ],
       "published": "2026-12-23T08:00:00Z",
       "first_seen": "2026-12-29T22:00:04Z"
+    },
+    {
+      "id": "News: Backup:00f4da894d2f88fb",
+      "title": "Acronis outlines five defensive layers for MSPs against zero-day attacks - TechGig",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3ZEX01vZTJYcEZoR0hNRmlGTl9kVUFWbDd6cUMxS1VyMEMzd3ZSWXNDeE1fdWhzSklhQ0RRY0t4UkIxRGUwaV9IZkViMmlmZDVUZU1pR2RKRUZDdzQzazFGYnZUSXBtUzRLWnR0b1haVjZ4bjNxVnlzaWVXSk1WNl9DMkxieXd2TW1kbkFQdEJ0OWNNSjFoQm9oZ3M1WEJKeUR2cGdONEQwdGg0VEMyRGlaRmlfSnNaSi1LNzhR0gHDAUFVX3lxTE5DNlJ4RXA1bXFmMHl1UVh5LUk3X1hMVzA1bU1oRENyWllXZGNOcDVHZWtqbDFxM0ZKQnpDWEFkVzJ6VFB1bG9jdFFuajdoQnRMTlc5OHFEWTFycGhQV2pEcmNCTTlfbVpFcG9XWHcxTGhPTllyRkxyVjlDRDBIVm5ac0hGRzZoamhFelI5a3lOeXE2Nk90MGZfN0dLWVBvWl9NUnJ3M0VVSTVmdFNHR1V2VU1fckVlZ3BUUkM4cXVrSEVMVQ?oc=5",
+      "summary": "Acronis outlines five defensive layers for MSPs against zero-day attacks TechGig",
+      "source": "News: Backup",
+      "matched": [
+        "Acronis"
+      ],
+      "published": "2026-12-09T08:00:00Z",
+      "first_seen": "2026-12-29T22:01:46Z"
     }
   ]
 }
