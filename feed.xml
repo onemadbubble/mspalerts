@@ -5,15 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 22:15:10 +0000</lastBuildDate>
-<item>
-<title>TEST ALERT: MSP Alerts pipeline test (56a75abf)</title>
-<link>https://msp.justinbuckley.co.uk/</link>
-<guid isPermaLink="false">TEST:56a75abf</guid>
-<pubDate>Tue, 29 Dec 2026 22:15:10 +0000</pubDate>
-<category>Test</category>
-<description>This is a test alert to confirm the feed reaches Teams. It can be ignored.</description>
-</item>
+<lastBuildDate>Tue, 29 Dec 2026 22:20:02 +0000</lastBuildDate>
 <item>
 <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
@@ -223,11 +215,27 @@
 <description>Microsoft Warns: Windows Zero-Day ‘YellowKey’ Can Bypass BitLocker TechRepublic [Matched: Microsoft]</description>
 </item>
 <item>
+<title>Mission Signal | Ivanti cloud stays offline after credential breach | Dec 22 - Buttondown</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9FYkQ5YXMzel9IUzNzY3BfX0hibjZJR05YS1RIcFEtR2JlM3ppNVd1SExDVnNJZm5fejVsZU4wUVZ1NWFsOG56aU5fNExrZmFodXBpRVZYM2tzN3pjamtLWl8wUmVISFZTb2RINVZLOVlpZjJ2UHJmTHkxOA?oc=5</link>
+<guid isPermaLink="false">News: Firewalls and VPN:ffab9cfdcd1b0dd0</guid>
+<pubDate>Wed, 23 Dec 2026 01:57:26 +0000</pubDate>
+<category>News: Firewalls and VPN</category>
+<description>Mission Signal | Ivanti cloud stays offline after credential breach | Dec 22 Buttondown [Matched: Ivanti]</description>
+</item>
+<item>
 <title>Acronis outlines five defensive layers for MSPs against zero-day attacks - TechGig</title>
 <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3ZEX01vZTJYcEZoR0hNRmlGTl9kVUFWbDd6cUMxS1VyMEMzd3ZSWXNDeE1fdWhzSklhQ0RRY0t4UkIxRGUwaV9IZkViMmlmZDVUZU1pR2RKRUZDdzQzazFGYnZUSXBtUzRLWnR0b1haVjZ4bjNxVnlzaWVXSk1WNl9DMkxieXd2TW1kbkFQdEJ0OWNNSjFoQm9oZ3M1WEJKeUR2cGdONEQwdGg0VEMyRGlaRmlfSnNaSi1LNzhR0gHDAUFVX3lxTE5DNlJ4RXA1bXFmMHl1UVh5LUk3X1hMVzA1bU1oRENyWllXZGNOcDVHZWtqbDFxM0ZKQnpDWEFkVzJ6VFB1bG9jdFFuajdoQnRMTlc5OHFEWTFycGhQV2pEcmNCTTlfbVpFcG9XWHcxTGhPTllyRkxyVjlDRDBIVm5ac0hGRzZoamhFelI5a3lOeXE2Nk90MGZfN0dLWVBvWl9NUnJ3M0VVSTVmdFNHR1V2VU1fckVlZ3BUUkM4cXVrSEVMVQ?oc=5</link>
 <guid isPermaLink="false">News: Backup:00f4da894d2f88fb</guid>
 <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
 <category>News: Backup</category>
 <description>Acronis outlines five defensive layers for MSPs against zero-day attacks TechGig [Matched: Acronis]</description>
+</item>
+<item>
+<title>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 - Meteora Web</title>
+<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmpGNGdYa3JLS01zakN2OVV2Y2tRNjNfNno4TlNOLUdFQTVNS0ROT29ZVk1wTDJidDNTNWhKOVFnTEZ1U2JTYVdEMHBvM3V0MW5meGFuQnRZbzRRbUk5dzhyMjNKV1FDazBZQnBKRmsxSloyN2lSMlZIZ1htTHVDa2dIbWZLRFZoZEpTdlE3MVRQUEJucGVYeQ?oc=5</link>
+<guid isPermaLink="false">News: TeamViewer:ad08d55fdfa38b47</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<category>News: TeamViewer</category>
+<description>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 Meteora Web [Matched: TeamViewer]</description>
 </item>
 </channel></rss>

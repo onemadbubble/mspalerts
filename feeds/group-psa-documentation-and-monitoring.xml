@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>MSP Alerts: PSA, documentation and monitoring</title>
+<link>https://msp.justinbuckley.co.uk/</link>
+<atom:link href="https://msp.justinbuckley.co.uk/feeds/group-psa-documentation-and-monitoring.xml" rel="self" type="application/rss+xml"/>
+<description>Critical and exploited vulnerabilities for: PSA, documentation and monitoring.</description>
+<language>en</language>
+<lastBuildDate>Tue, 29 Dec 2026 22:20:02 +0000</lastBuildDate>
+<item>
+<title>HaloPSA and MSPbots security incidents expose managed service providers - MSSP Alert</title>
+<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWt0Q1A5N1NidzFKNzlORkFQQUlJSHZzOERXczRmc284aTJZWDhteGRKeUFHSlhDZjA1dFlDWC1Ob2dVcHpKVlZjbmZINUpCTEU1MEpvX1JObVNiYnB5bGtyT0lnWldGR2djN3k1eTAyMVJrSmNYdGpVSFAxRnk5U0JRQ0hNZUxTU2tzc2VQclNjS2NQMG9kTHhXUFM5NkpiSXdMU2Jn?oc=5</link>
+<guid isPermaLink="false">News: PSA and docs:dbc111b004a249e2</guid>
+<pubDate>Tue, 29 Dec 2026 16:20:21 +0000</pubDate>
+<category>News: PSA and docs</category>
+<description>HaloPSA and MSPbots security incidents expose managed service providers MSSP Alert [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
+<link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>
+<guid isPermaLink="false">SecurityWeek:550fe770e7fbe163</guid>
+<pubDate>Tue, 29 Dec 2026 10:25:43 +0000</pubDate>
+<category>SecurityWeek</category>
+<description>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek . [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access - Cyber Press</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnY0QWk4a1B4VDZuTmVtRVlTRy01WGhrTC1NMTFEZ3g3aTh6SUFQclFncVBVelZGZjd3RmZpZzZFT3lwVWNzSWlGNDJDRzI1a1ItZ0JHeE1VU1FtRWZkTjhScTTSAWRBVV95cUxOZ1J2NEFpOGtQeFQ2bk5lbUVZU0ctNVhoa0wtTTExRGd4N2k4eklBUHJRZ3FQVXpWRmY3d0ZmaWc2RU95cFVjc0lpRjQyQ0cyNWtSLWdCR3hNVVNRbUVmZE44UnE0?oc=5</link>
+<guid isPermaLink="false">News: PSA and docs:934afa3a985e45c0</guid>
+<pubDate>Tue, 29 Dec 2026 09:18:26 +0000</pubDate>
+<category>News: PSA and docs</category>
+<description>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access Cyber Press [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>Critical vulnerability in HaloPSA puts IT service providers at risk - Techzine Global</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGE5eENpQ0ZyTkJOYmljQjFNaEZaWmJxWUhxSUlfTjBSMDc2SG9CSDhHcTNYdFZJcGszM0QzX0J2T1AyWS12a2ZDLWN2azQ5LXZzaXktRjNGMHVnRlVlQ1pESEljc3p1YXpZdEtBOWZaNFcxZUNSbnkwWlJOTW5JaDg4UXg1enJ4NGNKekJKcGxsVXVMSklXbDNyaWJrUkJLZzhUMWtWbXZRN1hGRjBqWWtxTUs?oc=5</link>
+<guid isPermaLink="false">News: PSA and docs:05f60707a7ff44c9</guid>
+<pubDate>Tue, 29 Dec 2026 08:43:40 +0000</pubDate>
+<category>News: PSA and docs</category>
+<description>Critical vulnerability in HaloPSA puts IT service providers at risk Techzine Global [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix - Infosecurity Magazine</title>
+<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3hnZFc1VDMxN3UyR0RtMkg5c1VwV0w1aF9Mc3N4c21xQnBqR3ZtSEtuVllET2R3TzBsS1I2dmVEd3ljSTNTSmZKU0xuMWdlR28yQUNFX3NlUTNrakRaamhjcmk5V0RTLUpZZVN3Nk01OFY2VGtsN0l6aUJGU3htazNucXo?oc=5</link>
+<guid isPermaLink="false">News: Microsoft:e3332634b5eaa51b</guid>
+<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+<category>News: Microsoft</category>
+<description>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix Infosecurity Magazine [Matched: ServiceNow]</description>
+</item>
+<item>
+<title>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login - CyberSecurityNews</title>
+<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSnE3LTNNYlNjMWEyVk5Ia0NGcm9FRy1vZVdGSzMxTm5STllSdjJ0S1lVQ3NxMDRBcGZEOENjYjJsWEM1UHlvOHlPNThieXBLdl84cllUclFBV0RBUDIzTkI4MNIBaEFVX3lxTE42Z0sxS0treFNNd1IwcnF0RHlIR0FsUzduTWtsZEdvWFFyR1hIZ3dWNVlyX1FUSkVxa3FTRDU3OUZ1TzhCVC1UdE9CTlhlRTVGcFVyXzMxRnV6eXhHOU5FWTNHM1A1aDZi?oc=5</link>
+<guid isPermaLink="false">News: Microsoft:b5053a9e220a107f</guid>
+<pubDate>Wed, 23 Dec 2026 11:25:13 +0000</pubDate>
+<category>News: Microsoft</category>
+<description>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login CyberSecurityNews [Matched: ServiceNow]</description>
+</item>
+</channel></rss>

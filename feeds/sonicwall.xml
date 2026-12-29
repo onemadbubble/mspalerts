@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>MSP Alerts: SonicWall</title>
+<link>https://msp.justinbuckley.co.uk/</link>
+<atom:link href="https://msp.justinbuckley.co.uk/feeds/sonicwall.xml" rel="self" type="application/rss+xml"/>
+<description>Critical and exploited vulnerabilities and breaches affecting SonicWall.</description>
+<language>en</language>
+<lastBuildDate>Tue, 29 Dec 2026 22:20:02 +0000</lastBuildDate>
+<item>
+<title>CISA adds critical SonicWall flaw to list of exploited vulnerabilities - SC Media</title>
+<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPWW93T1dCaG1CZUVVNTRsUHI1ZVdjRy1UNmNmN1FnQ3dxbzEwYnAweFhkcUdkYmJsVkVVbi11RnRPaUxTNlNNZm9faUZqQ2s2WkRGbWRmeGUwai1ORTEtMWtjZ0I3S1dvY3g5bEwtbGhWaEh2d0Ryb1RiQ3ZSOEplVkVWMlA5X2prV29IOXpjZEVneWJNeEdUd01JSlJQaERo?oc=5</link>
+<guid isPermaLink="false">News: Firewalls and VPN:554436a59dfbb9fd</guid>
+<pubDate>Tue, 29 Dec 2026 19:11:27 +0000</pubDate>
+<category>News: Firewalls and VPN</category>
+<description>CISA adds critical SonicWall flaw to list of exploited vulnerabilities SC Media [Matched: SonicWall]</description>
+</item>
+<item>
+<title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
+<link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+<guid isPermaLink="false">The Hacker News:5c20871dabb9180a</guid>
+<pubDate>Tue, 29 Dec 2026 12:03:05 +0000</pubDate>
+<category>The Hacker News</category>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - [Matched: SonicWall]</description>
+</item>
+<item>
+<title>Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication - Cyber Press</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SRndDTmhMb3ZxYWhvNG9YRVlfU0M5V2RVZzhCN0ZvTmpweGFLWHRWZWw0UFdxaDlKQjNaOWxza1k5ay10RDNvYnRNXzVGZnAxQk1uRzJjUDhHazJfNUJnZHJ1OVJtalXSAWdBVV95cUxNUkZ3Q05oTG92cWFobzRvWEVZX1NDOVdkVWc4QjdGb05qcHhhS1h0VmVsNFBXcWg5SkIzWjlsc2tZOWstdEQzb2J0TV81RmZwMUJNbkcyY1A4R2syXzVCZ2RydTlSbWpV?oc=5</link>
+<guid isPermaLink="false">News: Firewalls and VPN:b81bb9916d7c718b</guid>
+<pubDate>Tue, 29 Dec 2026 11:50:41 +0000</pubDate>
+<category>News: Firewalls and VPN</category>
+<description>Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication Cyber Press [Matched: SonicWall]</description>
+</item>
+<item>
+<title>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi... - Security Affairs</title>
+<link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUgxZ0JBeG1WSmVFU0lxbUlnZmE0YWphUXNqRVEwd1FuOFRvZ1htXzlVSnRMbUNuWWxycE53V0l3cGIwekdKUGZqX2cxRHlUQmVQYlU2ZHFrblphLVR1NGl0eHNMX0hYVTNTdUhqUlB5SVNjOVMwWnp6RWdUVC1uSFk2bVVPZS14aG1QNENnUXJRNTVrUDZ5NGlIR1JrM1ZaUkhKWjBpekpxeF9vYVNhZUcwdTQyekw2aXh6MGVPWHlKWWJZX3RWUEtCOVVqa082Ri1rNzhtZTFOcTMxNFBjQ1FqSmpXTWVFWUhhMFM3dS13MTF6T3ZabHo5NNIBgAJBVV95cUxNOGVBTXFiTU5sQjJHSUdXcF9nTWs0dG9fVTk0ZWpmSVdrY2hPb28tUWhrcFBWZDRMS0tpSHBfeW5xSjJTaGhwakk0RTg1YnZnWFBJMENDZ1Bra2xNMzdKRloxM0Y3ZVprLXNDYm9yalFNUC1BSmhwNlg0YnZadVJCX1JJYzdIM2RTLUVmWS1zbV9hSVA2VFkxWmFzNGdVVEZMZFZOVmlILVl2SEh4WERBNE5SMWVuM1g5NnlmS3VDNHUwSUk2TUEybVh3YkFVT1BLWm5taXRiTU9ITmRhWDRndXJXUmFtVmZsOEtFRzV0Nk9pbzhQbkRUVXdrcE1UX0Vk?oc=5</link>
+<guid isPermaLink="false">News: Firewalls and VPN:f30a37c6697b9789</guid>
+<pubDate>Tue, 29 Dec 2026 10:44:03 +0000</pubDate>
+<category>News: Firewalls and VPN</category>
+<description>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi... Security Affairs [Matched: SonicWall]</description>
+</item>
+<item>
+<title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+</channel></rss>
