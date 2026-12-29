@@ -182,6 +182,25 @@ def write_feed(incidents, cfg):
         f.write("\n".join(parts) + "\n")
 
 
+def title_key(title):
+    t = re.sub(r"\s+[-|–]\s+[^-|–]{2,60}$", "", title)  # drop trailing " - Publisher"
+    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
+
+
+def diversify(items, per_source, exempt=()):
+    """Newest-first list with duplicate stories removed and each source capped."""
+    out, titles, counts = [], set(), {}
+    for i in items:
+        tk = title_key(i["title"])
+        capped = i["source"] not in exempt and counts.get(i["source"], 0) >= per_source
+        if tk in titles or capped:
+            continue
+        titles.add(tk)
+        counts[i["source"]] = counts.get(i["source"], 0) + 1
+        out.append(i)
+    return out
+
+
 def sort_key(i):
     d = i.get("published")
     return (d is not None, d or "", i.get("first_seen", ""))
@@ -244,6 +263,7 @@ def main():
 
     merged = [i for i in incidents + matched_new if age_ok(i)]
     merged.sort(key=sort_key, reverse=True)
+    merged = diversify(merged, cfg.get("max_per_source", 8), cfg.get("always_alert_sources", []))
     merged = merged[: cfg.get("max_web_items", 50)]
 
     seen = seen[-cfg.get("max_seen", 5000):]
