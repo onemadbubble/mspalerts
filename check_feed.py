@@ -299,6 +299,29 @@ def sort_key(i):
     return (d is not None, d or "", i.get("first_seen", ""))
 
 
+def tokens(title, vendors):
+    skip = {w.lower() for v in vendors for w in re.findall(r"[A-Za-z0-9]+", v)}
+    return {w.rstrip("s") for w in re.findall(r"[a-z0-9]{4,}", title.lower()) if w not in skip} - STOP
+
+
+STOP = {"that", "with", "this", "from", "have", "been", "after", "over", "into", "about",
+        "rolls", "roll", "out", "fixes", "fixed", "warns", "warning", "flaw", "flaws", "bug", "bugs"}
+
+
+def same_story(a, b):
+    """True when two news items are about the same vendor event (same vendor, close in time, similar headline)."""
+    if a.get("kev") or b.get("kev") or a.get("source") == b.get("source"):
+        return False
+    if not set(a["matched"]) & set(b["matched"]):
+        return False
+    da, db = parse_date(a.get("published")), parse_date(b.get("published"))
+    if da and db and abs(da - db) > timedelta(days=3):
+        return False
+    ta, tb = tokens(a["title"], a["matched"]), tokens(b["title"], b["matched"])
+    common = ta & tb
+    return len(common) >= 2 and len(common) / max(1, min(len(ta), len(tb))) >= 0.5
+
+
 def item_flags(feed):
     kind = feed.get("type", "rss")
     return {"news": bool(feed.get("news")), "status": kind == "status", "trusted": kind == "nvd",
@@ -380,6 +403,11 @@ def main():
             seen_set.add(cid)
             seen.append(cid)
             if matched is None:
+                continue
+            cand = {"title": it["title"], "matched": matched, "published": iso(it["published"]),
+                    "source": it["source"], "kev": it["kev"]}
+            if not (it.get("trusted") or it.get("status")) and any(
+                    same_story(cand, o) for o in incidents + matched_new):
                 continue
             hits += 1
             matched_new.append({
