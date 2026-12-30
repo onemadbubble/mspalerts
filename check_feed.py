@@ -141,6 +141,16 @@ def passes(item, cfg, kw_re, sec, crit, noise):
     text = f"{item['title']} {item['summary']}".lower()
     if any(n in text for n in noise):
         return None
+    if item.get("news"):
+        # News/blog coverage: the vendor and the incident must both be in the headline,
+        # and advice-style headlines are dropped.
+        title = item["title"].lower()
+        if any(n in title for n in cfg.get("news_noise_terms", [])):
+            return None
+        matched = sorted({m.group(1) for m in kw_re.finditer(item["title"])}, key=str.lower)
+        if not matched or not any(s in title for s in sec) or not any(c in title for c in crit):
+            return None
+        return matched
     matched = sorted({m.group(1) for m in kw_re.finditer(f"{item['title']} {item['summary']}")}, key=str.lower)
     if not matched and not cfg.get("alert_all_vendors", False):
         return None
@@ -262,6 +272,17 @@ def main():
         incidents, updated = stored, None
     known = {i["id"] for i in incidents}
     matched_new = []
+    news_sources = {f["name"] for f in cfg["feeds"] if "news.google.com" in f["url"]}
+    before = len(incidents)
+    # Re-apply the stricter news rules to alerts stored before they existed
+    incidents = [i for i in incidents if i["source"] not in news_sources or passes(
+        {"title": i["title"], "summary": i.get("summary", ""), "source": i["source"], "news": True},
+        cfg, kw_re, sec, crit, noise) is not None]
+    if len(incidents) != before:
+        print(f"Pruned {before - len(incidents)} stored news items that failed the stricter filter")
+        pruned = True
+    else:
+        pruned = False
 
     for feed in cfg["feeds"]:
         name = feed["name"]
@@ -278,6 +299,7 @@ def main():
             continue
         fresh = hits = 0
         for it in items:
+            it["news"] = gnews
             if it["published"] and it["published"] < cutoff:
                 continue
             fresh += 1
@@ -312,7 +334,7 @@ def main():
         save_json("incidents.json", {"updated": iso(now), "items": merged})
     missing_feeds = not all(os.path.exists(path(f"feeds/{slug(n)}.xml"))
                             for names in cfg.get("vendor_groups", {}).values() for n in names)
-    if matched_new or not os.path.exists(path("feed.xml")) or missing_feeds:
+    if matched_new or pruned or not os.path.exists(path("feed.xml")) or missing_feeds:
         write_feed(merged, cfg)
         n = write_filtered_feeds(merged, cfg)
         print(f"feed.xml written ({len(merged)} items) plus {n} filtered feeds")

@@ -109,6 +109,11 @@
     "breach", "breached", "compromised", "security incident", "ransomware", "supply chain attack",
     "unauthorized access"
   ],
+  "news_noise_terms": [
+    "how to", "tips", "best practice", "why ", "what is", "guide", "training", "awareness",
+    "survey", "report finds", "study", "stats", "predictions", "webinar", "opinion", "explained",
+    "lessons", "this week", "stock", "acquires", "acquisition", "partnership", "announces", "launches"
+  ],
   "noise_terms": [
     "webinar", "podcast", "roundup", "round-up", "buyers guide", "buyer's guide", "buyers' guide",
     "sponsored", "patch tuesday", "weekly recap", "week in review", "weekly roundup", "newsletter"
