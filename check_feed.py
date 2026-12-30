@@ -129,15 +129,26 @@ def parse_status(raw, feed):
     return items
 
 
+def cvss_score(cve):
+    best = 0.0
+    for key in ("cvssMetricV31", "cvssMetricV40", "cvssMetricV30"):
+        for m in cve.get("metrics", {}).get(key, []):
+            best = max(best, float(m.get("cvssData", {}).get("baseScore", 0)))
+    return best
+
+
 def parse_nvd(raw, feed):
     out = []
     for v in json.loads(raw).get("vulnerabilities", []):
         c = v.get("cve", {})
         cve = c.get("id", "")
+        score = cvss_score(c)
+        if score < 7.0:
+            continue
         desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
         out.append({
             "id": cve,
-            "title": f"{cve}: {feed['vendor']} - {clean(desc)[:110]}",
+            "title": f"{cve} (CVSS {score}): {feed['vendor']} - {clean(desc)[:110]}",
             "link": f"https://nvd.nist.gov/vuln/detail/{cve}",
             "summary": clean(desc)[:600],
             "published": parse_date(c.get("published")),
@@ -166,8 +177,12 @@ def canonical_id(item):
 
 def passes(item, cfg, kw_re, sec, crit, noise):
     text = f"{item['title']} {item['summary']}".lower()
-    if item.get("trusted"):  # vendor-specific critical CVEs from NVD
-        return item["vendors"]
+    if item.get("trusted"):  # vendor-specific CVEs from NVD: critical, or high with a serious attack type
+        m = re.search(r"CVSS (\d+(?:\.\d)?)", item["title"])
+        score = float(m.group(1)) if m else 10.0
+        if score >= 9.0 or any(t in text for t in cfg.get("nvd_high_terms", [])):
+            return item["vendors"]
+        return None
     if item.get("status"):  # vendor status pages: real outages only, not maintenance
         if "maintenance" in text or "scheduled" in text:
             return None
@@ -296,8 +311,8 @@ def feed_url(feed, now, default_days):
     start = (now - timedelta(days=feed.get("max_age_days", default_days))).strftime("%Y-%m-%dT%H:%M:%S.000")
     end = now.strftime("%Y-%m-%dT%H:%M:%S.000")
     kw = urllib.parse.quote(feed["keyword"])
-    return ("https://services.nvd.nist.gov/rest/json/cves/2.0?cvssV3Severity=CRITICAL"
-            f"&keywordSearch={kw}&pubStartDate={start}&pubEndDate={end}")
+    return ("https://services.nvd.nist.gov/rest/json/cves/2.0?"
+            f"keywordSearch={kw}&pubStartDate={start}&pubEndDate={end}")
 
 
 def main():

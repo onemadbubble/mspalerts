@@ -688,5 +688,19 @@
     " down",
     "not loading",
     "connectivity"
+  ],
+  "nvd_high_terms": [
+    "remote code execution",
+    "unauthenticated",
+    "authentication bypass",
+    "bypass authentication",
+    "without authentication",
+    "command injection",
+    "arbitrary code",
+    "execute arbitrary",
+    "remote attacker",
+    "privilege escalation",
+    "sql injection",
+    "exploited"
   ]
 }
