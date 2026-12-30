@@ -5,15 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/halopsa.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting HaloPSA.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
-<item>
-<title>HaloPSA and MSPbots security incidents expose managed service providers - MSSP Alert</title>
-<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWt0Q1A5N1NidzFKNzlORkFQQUlJSHZzOERXczRmc284aTJZWDhteGRKeUFHSlhDZjA1dFlDWC1Ob2dVcHpKVlZjbmZINUpCTEU1MEpvX1JObVNiYnB5bGtyT0lnWldGR2djN3k1eTAyMVJrSmNYdGpVSFAxRnk5U0JRQ0hNZUxTU2tzc2VQclNjS2NQMG9kTHhXUFM5NkpiSXdMU2Jn?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:dbc111b004a249e2</guid>
-<pubDate>Tue, 29 Dec 2026 16:20:21 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>HaloPSA and MSPbots security incidents expose managed service providers MSSP Alert [Matched: HaloPSA]</description>
-</item>
+<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
 <item>
 <title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
 <link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>
@@ -21,21 +13,5 @@
 <pubDate>Tue, 29 Dec 2026 10:25:43 +0000</pubDate>
 <category>SecurityWeek</category>
 <description>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek . [Matched: HaloPSA]</description>
-</item>
-<item>
-<title>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access - Cyber Press</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnY0QWk4a1B4VDZuTmVtRVlTRy01WGhrTC1NMTFEZ3g3aTh6SUFQclFncVBVelZGZjd3RmZpZzZFT3lwVWNzSWlGNDJDRzI1a1ItZ0JHeE1VU1FtRWZkTjhScTTSAWRBVV95cUxOZ1J2NEFpOGtQeFQ2bk5lbUVZU0ctNVhoa0wtTTExRGd4N2k4eklBUHJRZ3FQVXpWRmY3d0ZmaWc2RU95cFVjc0lpRjQyQ0cyNWtSLWdCR3hNVVNRbUVmZE44UnE0?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:934afa3a985e45c0</guid>
-<pubDate>Tue, 29 Dec 2026 09:18:26 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access Cyber Press [Matched: HaloPSA]</description>
-</item>
-<item>
-<title>Critical vulnerability in HaloPSA puts IT service providers at risk - Techzine Global</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGE5eENpQ0ZyTkJOYmljQjFNaEZaWmJxWUhxSUlfTjBSMDc2SG9CSDhHcTNYdFZJcGszM0QzX0J2T1AyWS12a2ZDLWN2azQ5LXZzaXktRjNGMHVnRlVlQ1pESEljc3p1YXpZdEtBOWZaNFcxZUNSbnkwWlJOTW5JaDg4UXg1enJ4NGNKekJKcGxsVXVMSklXbDNyaWJrUkJLZzhUMWtWbXZRN1hGRjBqWWtxTUs?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:05f60707a7ff44c9</guid>
-<pubDate>Tue, 29 Dec 2026 08:43:40 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>Critical vulnerability in HaloPSA puts IT service providers at risk Techzine Global [Matched: HaloPSA]</description>
 </item>
 </channel></rss>

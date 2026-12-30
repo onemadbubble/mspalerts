@@ -5,29 +5,29 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-rmm-and-remote-support.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: RMM and remote support.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
 <item>
-<title>NITDA Warns of Critical TeamViewer Vulnerability, Urges Users to Update Software - Brand Icon Image</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNNTZTM05WbTQwVFJ6NU1CbGRxRG45emM0RkM2QV9Ec01BMUpwMjdNbzJ2VEx5RHVyMU5NV0JJV09sc0pSNXE0YVdRVmZ4TFBMYkllSDBiUnpIRUNIbjFMSHp4Q3hxQm81dkZpSE85VzdHekw2U09zLUFUQk40TTdYdmgweE8?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:fbbdd3996f81bb91</guid>
-<pubDate>Mon, 28 Dec 2026 22:15:00 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>NITDA Warns of Critical TeamViewer Vulnerability, Urges Users to Update Software Brand Icon Image [Matched: TeamViewer]</description>
+<title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
+<link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>
+<guid isPermaLink="false">Status: Datto:b8738bf68825635b</guid>
+<pubDate>Tue, 29 Dec 2026 22:58:47 +0000</pubDate>
+<category>Status: Datto</category>
+<description>Dec 29 , 17:58 EST Resolved - Kaseya is confident that this issue has been resolved based on partner reports and support verification. We appreciate your patience as we worked with our Vendor Partners. Dec 29 , 16:41 EST Monitoring - After a rollback of recent changes from NMI, Kaseya has confirmed that the portal behavior for adding payment methods is now working as intended and Partners who have reported being affected are being notified. Going forward, future updates from Processing Gateways  [Matched: Datto]</description>
 </item>
 <item>
-<title>NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices - Innovation Village</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFNlSWxqQ3BsVlMtd3BTYkNJbmdFbFloa085YVhZTTAwVENrcXNQUmprV18yb1ZHRV93a0ozZHlzY3lkVDZWR1hmRTJNQ0dyZmNWTmhFNGxMQjdheWlwVjI2bVNmYUxBb3BnSlBTUjVZWDBhSXdOc0hzLUZxaDZTZm1BaGo2NjMxRWU4d3R3am5GNkpFUGxYOFcwYTRIYUpjbEdMZnd5U3lkbTJjS0M3SWJjZW1lTXlYMEFkVklfVDZodmlJX3hKVQ?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:6d26e1d526335983</guid>
-<pubDate>Mon, 28 Dec 2026 18:57:05 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices Innovation Village [Matched: TeamViewer]</description>
+<title>Datto status: Datto Workplace - US Region - Customers unable to login</title>
+<link>https://status.kaseya.com/incidents/fpcdlgmlsflm</link>
+<guid isPermaLink="false">Status: Datto:c09e73eee9f9406f</guid>
+<pubDate>Tue, 29 Dec 2026 18:14:34 +0000</pubDate>
+<category>Status: Datto</category>
+<description>Dec 29 , 13:14 EST Resolved - This incident has been resolved. Dec 29 , 05:08 EST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 15:59 EST Update - Our R&amp;D team has taken steps to mitigate this issue and services have been restored. The team is continuing to investigate the root cause of the issue so that a permanent solution can be implemented. Dec 28 , 15:22 EST Update - We are continuing to work on a fix for this issue. Dec 28 , 14:05 EST Identified - The  [Matched: Datto]</description>
 </item>
 <item>
-<title>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 - Meteora Web</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmpGNGdYa3JLS01zakN2OVV2Y2tRNjNfNno4TlNOLUdFQTVNS0ROT29ZVk1wTDJidDNTNWhKOVFnTEZ1U2JTYVdEMHBvM3V0MW5meGFuQnRZbzRRbUk5dzhyMjNKV1FDazBZQnBKRmsxSloyN2lSMlZIZ1htTHVDa2dIbWZLRFZoZEpTdlE3MVRQUEJucGVYeQ?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:ad08d55fdfa38b47</guid>
-<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 Meteora Web [Matched: TeamViewer]</description>
+<title>NinjaOne status: FedRAMP Moderate: Remote CLI failing to open</title>
+<link>https://status.ninjaone.com/incidents/6xygdlzmxb52</link>
+<guid isPermaLink="false">Status: NinjaOne:1b6fa67855197e9c</guid>
+<pubDate>Mon, 28 Dec 2026 18:10:38 +0000</pubDate>
+<category>Status: NinjaOne</category>
+<description>Dec 28 , 12:10 CST Resolved - This incident has been resolved. Dec 28 , 11:47 CST Update - Remote CLI (Terminal, Command Prompt and PowerShell) is working again for FedRAMP customers. We are continuing to monitor. Dec 28 , 11:11 CST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 10:39 CST Investigating - We are investigating an issue in the FedRAMP Moderate environment where the Remote CLI is unable to open. [Matched: NinjaOne]</description>
 </item>
 </channel></rss>

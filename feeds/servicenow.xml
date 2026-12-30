@@ -5,21 +5,5 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/servicenow.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting ServiceNow.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
-<item>
-<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix - Infosecurity Magazine</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3hnZFc1VDMxN3UyR0RtMkg5c1VwV0w1aF9Mc3N4c21xQnBqR3ZtSEtuVllET2R3TzBsS1I2dmVEd3ljSTNTSmZKU0xuMWdlR28yQUNFX3NlUTNrakRaamhjcmk5V0RTLUpZZVN3Nk01OFY2VGtsN0l6aUJGU3htazNucXo?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:e3332634b5eaa51b</guid>
-<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix Infosecurity Magazine [Matched: ServiceNow]</description>
-</item>
-<item>
-<title>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login - CyberSecurityNews</title>
-<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSnE3LTNNYlNjMWEyVk5Ia0NGcm9FRy1vZVdGSzMxTm5STllSdjJ0S1lVQ3NxMDRBcGZEOENjYjJsWEM1UHlvOHlPNThieXBLdl84cllUclFBV0RBUDIzTkI4MNIBaEFVX3lxTE42Z0sxS0treFNNd1IwcnF0RHlIR0FsUzduTWtsZEdvWFFyR1hIZ3dWNVlyX1FUSkVxa3FTRDU3OUZ1TzhCVC1UdE9CTlhlRTVGcFVyXzMxRnV6eXhHOU5FWTNHM1A1aDZi?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:b5053a9e220a107f</guid>
-<pubDate>Wed, 23 Dec 2026 11:25:13 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login CyberSecurityNews [Matched: ServiceNow]</description>
-</item>
+<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
 </channel></rss>

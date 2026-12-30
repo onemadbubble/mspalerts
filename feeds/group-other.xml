@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-other.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Other.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
 <item>
 <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
@@ -21,21 +21,5 @@
 <pubDate>Tue, 29 Dec 2026 08:42:00 +0000</pubDate>
 <category>SecurityWeek</category>
 <description>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek . [Matched: PaperCut]</description>
-</item>
-<item>
-<title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
-<link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
-<guid isPermaLink="false">The Hacker News:fe77d07c53a15e49</guid>
-<pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
-<category>The Hacker News</category>
-<description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not [Matched: PaperCut]</description>
-</item>
-<item>
-<title>PaperCut print servers hit by AI-built zero-day attacks - 2-Spyware</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEtSa3c3X0dMd3BQaWdSU0M4RFo0RGxVWF9UUzNfdnNqQS1YcFNsR3JqRmpacDVqZk5MMU9jWlh3UVNKd2VPNUFpVWRaTVVTSnBjaDlZZVpVNzZ5WEt3ZVZYUU9CYWdMd3QxM00td19qY2ZRcDRGa0VOdVozcU16S3FmQzZRTGRR?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:c2ea754e50ba1ede</guid>
-<pubDate>Sun, 27 Dec 2026 14:22:53 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>PaperCut print servers hit by AI-built zero-day attacks 2-Spyware [Matched: PaperCut]</description>
 </item>
 </channel></rss>

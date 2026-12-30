@@ -5,7 +5,15 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:42:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
+<item>
+<title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
+<link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>
+<guid isPermaLink="false">Status: Datto:b8738bf68825635b</guid>
+<pubDate>Tue, 29 Dec 2026 22:58:47 +0000</pubDate>
+<category>Status: Datto</category>
+<description>Dec 29 , 17:58 EST Resolved - Kaseya is confident that this issue has been resolved based on partner reports and support verification. We appreciate your patience as we worked with our Vendor Partners. Dec 29 , 16:41 EST Monitoring - After a rollback of recent changes from NMI, Kaseya has confirmed that the portal behavior for adding payment methods is now working as intended and Partners who have reported being affected are being notified. Going forward, future updates from Processing Gateways  [Matched: Datto]</description>
+</item>
 <item>
 <title>PaperCut patches seven flaws exploited in zero-day attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
@@ -15,76 +23,12 @@
 <description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...] [Matched: PaperCut]</description>
 </item>
 <item>
-<title>CISA adds critical SonicWall flaw to list of exploited vulnerabilities - SC Media</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPWW93T1dCaG1CZUVVNTRsUHI1ZVdjRy1UNmNmN1FnQ3dxbzEwYnAweFhkcUdkYmJsVkVVbi11RnRPaUxTNlNNZm9faUZqQ2s2WkRGbWRmeGUwai1ORTEtMWtjZ0I3S1dvY3g5bEwtbGhWaEh2d0Ryb1RiQ3ZSOEplVkVWMlA5X2prV29IOXpjZEVneWJNeEdUd01JSlJQaERo?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:554436a59dfbb9fd</guid>
-<pubDate>Tue, 29 Dec 2026 19:11:27 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>CISA adds critical SonicWall flaw to list of exploited vulnerabilities SC Media [Matched: SonicWall]</description>
-</item>
-<item>
-<title>HaloPSA and MSPbots security incidents expose managed service providers - MSSP Alert</title>
-<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWt0Q1A5N1NidzFKNzlORkFQQUlJSHZzOERXczRmc284aTJZWDhteGRKeUFHSlhDZjA1dFlDWC1Ob2dVcHpKVlZjbmZINUpCTEU1MEpvX1JObVNiYnB5bGtyT0lnWldGR2djN3k1eTAyMVJrSmNYdGpVSFAxRnk5U0JRQ0hNZUxTU2tzc2VQclNjS2NQMG9kTHhXUFM5NkpiSXdMU2Jn?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:dbc111b004a249e2</guid>
-<pubDate>Tue, 29 Dec 2026 16:20:21 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>HaloPSA and MSPbots security incidents expose managed service providers MSSP Alert [Matched: HaloPSA]</description>
-</item>
-<item>
-<title>Hackers breached Citrix’s cloud service for managing work devices - CyberScoop</title>
-<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFJmN0NoSWxfM0thTm1VLWp4RDkzOFlRYkc4UXNMRk1GajhTeEdQNlRMWDZNbG5YLWFMa0thT3NkN05PcG5vMlFpX1dUckNfMHE1c09EV3F4SWVyMG51Z3VnVUUwaUZZMER4QzhTa3VmckQzMVA5amVsNUNOWG4wWlZVNXBmNXNaS2NZeGdvWHRoVzJX?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:0c654b6edd1af1bf</guid>
-<pubDate>Tue, 29 Dec 2026 15:37:29 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Hackers breached Citrix’s cloud service for managing work devices CyberScoop [Matched: Citrix]</description>
-</item>
-<item>
-<title>Citrix cloud breach exposes customer data, triggers widespread credential reset warning - CSO Online</title>
-<link>https://news.google.com/rss/articles/CBMizgFBVV95cUxPYnN6QUlleERwcjdqWTU4TlBfVURDZXpUQU1Kd2doX1RrendhN09RR0Zpd2EzR3NEUlAwbWR1OEtOSVZEbmRxRHJWSWhQcklibE95ajNjLWhPX2JOb3J2amdoU096dk1fS01kTzVyc3ZHWkR3STlZWDA5OER0T2dZTVRCdlExTUZlU0tVR2JtaXNBMnIwaWpUZi01UWRqZUdjZUVueU5Td1VnN2Q1NHBGM1luRWtBRWlPX3hjaUtCOVVGVUJDQy1yRDNjdWtaQQ?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:0b85fba7f8f36f01</guid>
-<pubDate>Tue, 29 Dec 2026 14:54:31 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Citrix cloud breach exposes customer data, triggers widespread credential reset warning CSO Online [Matched: Citrix]</description>
-</item>
-<item>
-<title>Citrix says breach exposed customers’ device management credentials - The Record from Recorded Future News</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZWk54RUNSN2psOU9GMHljZDhDRE5CT2Rtc3VHQjA4ajVacVFKLWszRkREWDA2QUJDeThMN0Qxc21YR013NVZVTzlXd0k0cG9SYUNTVWpBMTg3aHhiTzQ0alFjeTl6UQ?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:e75ca886342da04e</guid>
-<pubDate>Tue, 29 Dec 2026 13:36:15 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Citrix says breach exposed customers’ device management credentials The Record from Recorded Future News [Matched: Citrix]</description>
-</item>
-<item>
-<title>Citrix breach on Christmas Eve used a flaw known since November - The Next Web</title>
-<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3NzdnVBcmpRdF9TblN0dVZHbmsxR3h3cU8weF9lZVE2Zk1PSU0zVEw3cUxKWEcyYzZSdFFmRUV3djNLQWZYTkZONHA3Y3NyZDh1RUNXTTlWUG43V3V0N1FKakZIRHZvODg5VzJMektjdTZxM0xib2NzUFhmZWw1SHNUVDliQQ?oc=5</link>
-<guid isPermaLink="false">News: N-able:a15c77620e09df93</guid>
-<pubDate>Tue, 29 Dec 2026 13:29:45 +0000</pubDate>
-<category>News: N-able</category>
-<description>Citrix breach on Christmas Eve used a flaw known since November The Next Web [Matched: Citrix]</description>
-</item>
-<item>
-<title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
-<link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
-<guid isPermaLink="false">The Hacker News:5c20871dabb9180a</guid>
-<pubDate>Tue, 29 Dec 2026 12:03:05 +0000</pubDate>
-<category>The Hacker News</category>
-<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - [Matched: SonicWall]</description>
-</item>
-<item>
-<title>Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication - Cyber Press</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SRndDTmhMb3ZxYWhvNG9YRVlfU0M5V2RVZzhCN0ZvTmpweGFLWHRWZWw0UFdxaDlKQjNaOWxza1k5ay10RDNvYnRNXzVGZnAxQk1uRzJjUDhHazJfNUJnZHJ1OVJtalXSAWdBVV95cUxNUkZ3Q05oTG92cWFobzRvWEVZX1NDOVdkVWc4QjdGb05qcHhhS1h0VmVsNFBXcWg5SkIzWjlsc2tZOWstdEQzb2J0TV81RmZwMUJNbkcyY1A4R2syXzVCZ2RydTlSbWpV?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:b81bb9916d7c718b</guid>
-<pubDate>Tue, 29 Dec 2026 11:50:41 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Critical SonicWall SMA 1000 Vulnerability Allows Unauthenticated Attackers to Bypass Authentication Cyber Press [Matched: SonicWall]</description>
-</item>
-<item>
-<title>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi... - Security Affairs</title>
-<link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUgxZ0JBeG1WSmVFU0lxbUlnZmE0YWphUXNqRVEwd1FuOFRvZ1htXzlVSnRMbUNuWWxycE53V0l3cGIwekdKUGZqX2cxRHlUQmVQYlU2ZHFrblphLVR1NGl0eHNMX0hYVTNTdUhqUlB5SVNjOVMwWnp6RWdUVC1uSFk2bVVPZS14aG1QNENnUXJRNTVrUDZ5NGlIR1JrM1ZaUkhKWjBpekpxeF9vYVNhZUcwdTQyekw2aXh6MGVPWHlKWWJZX3RWUEtCOVVqa082Ri1rNzhtZTFOcTMxNFBjQ1FqSmpXTWVFWUhhMFM3dS13MTF6T3ZabHo5NNIBgAJBVV95cUxNOGVBTXFiTU5sQjJHSUdXcF9nTWs0dG9fVTk0ZWpmSVdrY2hPb28tUWhrcFBWZDRMS0tpSHBfeW5xSjJTaGhwakk0RTg1YnZnWFBJMENDZ1Bra2xNMzdKRloxM0Y3ZVprLXNDYm9yalFNUC1BSmhwNlg0YnZadVJCX1JJYzdIM2RTLUVmWS1zbV9hSVA2VFkxWmFzNGdVVEZMZFZOVmlILVl2SEh4WERBNE5SMWVuM1g5NnlmS3VDNHUwSUk2TUEybVh3YkFVT1BLWm5taXRiTU9ITmRhWDRndXJXUmFtVmZsOEtFRzV0Nk9pbzhQbkRUVXdrcE1UX0Vk?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:f30a37c6697b9789</guid>
-<pubDate>Tue, 29 Dec 2026 10:44:03 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabi... Security Affairs [Matched: SonicWall]</description>
+<title>Datto status: Datto Workplace - US Region - Customers unable to login</title>
+<link>https://status.kaseya.com/incidents/fpcdlgmlsflm</link>
+<guid isPermaLink="false">Status: Datto:c09e73eee9f9406f</guid>
+<pubDate>Tue, 29 Dec 2026 18:14:34 +0000</pubDate>
+<category>Status: Datto</category>
+<description>Dec 29 , 13:14 EST Resolved - This incident has been resolved. Dec 29 , 05:08 EST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 15:59 EST Update - Our R&amp;D team has taken steps to mitigate this issue and services have been restored. The team is continuing to investigate the root cause of the issue so that a permanent solution can be implemented. Dec 28 , 15:22 EST Update - We are continuing to work on a fix for this issue. Dec 28 , 14:05 EST Identified - The  [Matched: Datto]</description>
 </item>
 <item>
 <title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
@@ -95,22 +39,6 @@
 <description>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek . [Matched: HaloPSA]</description>
 </item>
 <item>
-<title>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access - Cyber Press</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnY0QWk4a1B4VDZuTmVtRVlTRy01WGhrTC1NMTFEZ3g3aTh6SUFQclFncVBVelZGZjd3RmZpZzZFT3lwVWNzSWlGNDJDRzI1a1ItZ0JHeE1VU1FtRWZkTjhScTTSAWRBVV95cUxOZ1J2NEFpOGtQeFQ2bk5lbUVZU0ctNVhoa0wtTTExRGd4N2k4eklBUHJRZ3FQVXpWRmY3d0ZmaWc2RU95cFVjc0lpRjQyQ0cyNWtSLWdCR3hNVVNRbUVmZE44UnE0?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:934afa3a985e45c0</guid>
-<pubDate>Tue, 29 Dec 2026 09:18:26 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access Cyber Press [Matched: HaloPSA]</description>
-</item>
-<item>
-<title>Critical vulnerability in HaloPSA puts IT service providers at risk - Techzine Global</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGE5eENpQ0ZyTkJOYmljQjFNaEZaWmJxWUhxSUlfTjBSMDc2SG9CSDhHcTNYdFZJcGszM0QzX0J2T1AyWS12a2ZDLWN2azQ5LXZzaXktRjNGMHVnRlVlQ1pESEljc3p1YXpZdEtBOWZaNFcxZUNSbnkwWlJOTW5JaDg4UXg1enJ4NGNKekJKcGxsVXVMSklXbDNyaWJrUkJLZzhUMWtWbXZRN1hGRjBqWWtxTUs?oc=5</link>
-<guid isPermaLink="false">News: PSA and docs:05f60707a7ff44c9</guid>
-<pubDate>Tue, 29 Dec 2026 08:43:40 +0000</pubDate>
-<category>News: PSA and docs</category>
-<description>Critical vulnerability in HaloPSA puts IT service providers at risk Techzine Global [Matched: HaloPSA]</description>
-</item>
-<item>
 <title>PaperCut Rolls Out Patches for Exploited Zero-Days</title>
 <link>https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</link>
 <guid isPermaLink="false">SecurityWeek:a6b82adab52e6605</guid>
@@ -119,28 +47,12 @@
 <description>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek . [Matched: PaperCut]</description>
 </item>
 <item>
-<title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
-<link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
-<guid isPermaLink="false">The Hacker News:fe77d07c53a15e49</guid>
-<pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
-<category>The Hacker News</category>
-<description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not [Matched: PaperCut]</description>
-</item>
-<item>
-<title>NITDA Warns of Critical TeamViewer Vulnerability, Urges Users to Update Software - Brand Icon Image</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNNTZTM05WbTQwVFJ6NU1CbGRxRG45emM0RkM2QV9Ec01BMUpwMjdNbzJ2VEx5RHVyMU5NV0JJV09sc0pSNXE0YVdRVmZ4TFBMYkllSDBiUnpIRUNIbjFMSHp4Q3hxQm81dkZpSE85VzdHekw2U09zLUFUQk40TTdYdmgweE8?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:fbbdd3996f81bb91</guid>
-<pubDate>Mon, 28 Dec 2026 22:15:00 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>NITDA Warns of Critical TeamViewer Vulnerability, Urges Users to Update Software Brand Icon Image [Matched: TeamViewer]</description>
-</item>
-<item>
-<title>NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices - Innovation Village</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFNlSWxqQ3BsVlMtd3BTYkNJbmdFbFloa085YVhZTTAwVENrcXNQUmprV18yb1ZHRV93a0ozZHlzY3lkVDZWR1hmRTJNQ0dyZmNWTmhFNGxMQjdheWlwVjI2bVNmYUxBb3BnSlBTUjVZWDBhSXdOc0hzLUZxaDZTZm1BaGo2NjMxRWU4d3R3am5GNkpFUGxYOFcwYTRIYUpjbEdMZnd5U3lkbTJjS0M3SWJjZW1lTXlYMEFkVklfVDZodmlJX3hKVQ?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:6d26e1d526335983</guid>
-<pubDate>Mon, 28 Dec 2026 18:57:05 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>NITDA warns of critical TeamViewer security flaw hackers could exploit to take control of devices Innovation Village [Matched: TeamViewer]</description>
+<title>NinjaOne status: FedRAMP Moderate: Remote CLI failing to open</title>
+<link>https://status.ninjaone.com/incidents/6xygdlzmxb52</link>
+<guid isPermaLink="false">Status: NinjaOne:1b6fa67855197e9c</guid>
+<pubDate>Mon, 28 Dec 2026 18:10:38 +0000</pubDate>
+<category>Status: NinjaOne</category>
+<description>Dec 28 , 12:10 CST Resolved - This incident has been resolved. Dec 28 , 11:47 CST Update - Remote CLI (Terminal, Command Prompt and PowerShell) is working again for FedRAMP customers. We are continuing to monitor. Dec 28 , 11:11 CST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 10:39 CST Investigating - We are investigating an issue in the FedRAMP Moderate environment where the Remote CLI is unable to open. [Matched: NinjaOne]</description>
 </item>
 <item>
 <title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
@@ -149,117 +61,5 @@
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <category>Known exploited</category>
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
-</item>
-<item>
-<title>PaperCut print servers hit by AI-built zero-day attacks - 2-Spyware</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEtSa3c3X0dMd3BQaWdSU0M4RFo0RGxVWF9UUzNfdnNqQS1YcFNsR3JqRmpacDVqZk5MMU9jWlh3UVNKd2VPNUFpVWRaTVVTSnBjaDlZZVpVNzZ5WEt3ZVZYUU9CYWdMd3QxM00td19qY2ZRcDRGa0VOdVozcU16S3FmQzZRTGRR?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:c2ea754e50ba1ede</guid>
-<pubDate>Sun, 27 Dec 2026 14:22:53 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>PaperCut print servers hit by AI-built zero-day attacks 2-Spyware [Matched: PaperCut]</description>
-</item>
-<item>
-<title>1Password Breach Exposes Customer Account Data and Source Code - eSecurity Planet</title>
-<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjd5UjFBcmVFdTlmMUZHVGxTeWpNSEU1cTQ0WVB1WWFNWThrUHJyQmQ3TExLTUQ2dTFmV3RreXA1WjVrdG82eVRNU0pib1RmRmV3RjI5RGNJd05NVDBFUXhxZzBwZF9YVUFnTi1jTkxKcDVSa0RabDBsd1NrVGxRUWcwT1oxdXNjSFZrMVdtTmQ3T2xqb1RlNkZlUQ?oc=5</link>
-<guid isPermaLink="false">News: Identity and passwords:1de5d662b02cdb37</guid>
-<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Identity and passwords</category>
-<description>1Password Breach Exposes Customer Account Data and Source Code eSecurity Planet [Matched: 1Password]</description>
-</item>
-<item>
-<title>1Password Security Incident: Malicious Code Exposed for 24 Minutes Led to Source Code &amp; Customer Data Theft - Company Plans to Phase Out All Linux Computers Over Interview Question-Related Breach - 36Kr</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE52Y0xIUXdCcDJQczFCNlJmX0NMUXViU2s0N2xWR0xscnVhMkxuZUdBOWpfVUxFVnFIWlNCbVpwODFGS3VYLWx5OXdWWC1iZGsxS3JF?oc=5</link>
-<guid isPermaLink="false">News: Identity and passwords:c8c86c6536c9ec86</guid>
-<pubDate>Fri, 25 Dec 2026 11:23:51 +0000</pubDate>
-<category>News: Identity and passwords</category>
-<description>1Password Security Incident: Malicious Code Exposed for 24 Minutes Led to Source Code &amp; Customer Data Theft - Company Plans to Phase Out All Linux Computers Over Interview Question-Related Breach 36Kr [Matched: 1Password]</description>
-</item>
-<item>
-<title>1Password to Get Rid of Linux Work PCs After Its Latest Breach - Mezha</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTE9laWlCeEpmdzA3Z216Um43eUZyclFmQWRSTnZYTWhndTJfMThNc1lDWWtJbzlad2lGRjVNY3JrNGphdUlvMHV1OVFleUZDNmtfNTMyYXlUTlhrbXFwemU1NS1PMThYc0FOSkhGelAtNXcxQdIBd0FVX3lxTFBZaDhuRG1mbzFsUHc1Rl90aUZ0d0pRUk40QXFhb1RmMUF0ZWVhVTc1WVJyRGZac09qTG9zeFNNdlZYbkhaU19WV2hYdEpDRGdPZFhMbGFfNzhmNWNkd3NyMmdJQ2J5aVNPZkthV2ZYejFFX2w2bGhV?oc=5</link>
-<guid isPermaLink="false">News: Identity and passwords:7b238f663f54fa4b</guid>
-<pubDate>Thu, 24 Dec 2026 13:44:00 +0000</pubDate>
-<category>News: Identity and passwords</category>
-<description>1Password to Get Rid of Linux Work PCs After Its Latest Breach Mezha [Matched: 1Password]</description>
-</item>
-<item>
-<title>Hackers Breached 1Password With a Fake Developer Job Interview - Pasquale Pillitteri</title>
-<link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSUtEM2c5ZHRvUll1R2l4M3E5MDVOZ0trbF9pYmtJNnBrTWZjTzFGNFI5N2FDX3VvaVBJU3lUMlg1di1TblVydGJvQlhjNzh3Rk1MLXpmTUVQMkZfdVpRa0U1enRkdF91YVBXckxwZlpLTzRaNE5qNjJnRUN4eUtsZHIxMHVGU2tYU2Yyakp0S2cyZU1HWXNCMlBnbU1haGozTGVhelpfbmpkQQ?oc=5</link>
-<guid isPermaLink="false">News: Identity and passwords:8fce1ab9d3dc53ea</guid>
-<pubDate>Thu, 24 Dec 2026 08:18:08 +0000</pubDate>
-<category>News: Identity and passwords</category>
-<description>Hackers Breached 1Password With a Fake Developer Job Interview Pasquale Pillitteri [Matched: 1Password]</description>
-</item>
-<item>
-<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix - Infosecurity Magazine</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3hnZFc1VDMxN3UyR0RtMkg5c1VwV0w1aF9Mc3N4c21xQnBqR3ZtSEtuVllET2R3TzBsS1I2dmVEd3ljSTNTSmZKU0xuMWdlR28yQUNFX3NlUTNrakRaamhjcmk5V0RTLUpZZVN3Nk01OFY2VGtsN0l6aUJGU3htazNucXo?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:e3332634b5eaa51b</guid>
-<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix Infosecurity Magazine [Matched: ServiceNow]</description>
-</item>
-<item>
-<title>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login - CyberSecurityNews</title>
-<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSnE3LTNNYlNjMWEyVk5Ia0NGcm9FRy1vZVdGSzMxTm5STllSdjJ0S1lVQ3NxMDRBcGZEOENjYjJsWEM1UHlvOHlPNThieXBLdl84cllUclFBV0RBUDIzTkI4MNIBaEFVX3lxTE42Z0sxS0treFNNd1IwcnF0RHlIR0FsUzduTWtsZEdvWFFyR1hIZ3dWNVlyX1FUSkVxa3FTRDU3OUZ1TzhCVC1UdE9CTlhlRTVGcFVyXzMxRnV6eXhHOU5FWTNHM1A1aDZi?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:b5053a9e220a107f</guid>
-<pubDate>Wed, 23 Dec 2026 11:25:13 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login CyberSecurityNews [Matched: ServiceNow]</description>
-</item>
-<item>
-<title>Microsoft Warns: Windows Zero-Day ‘YellowKey’ Can Bypass BitLocker - TechRepublic</title>
-<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1pDUUxRZmxwVm1TYW5TTW9SRmVjMWNZTzNQZmppU0V2MXpZeG1CUmt4OGdpM1hKdF9FZkNXZmJpcW5hY1JnOUhBLTNuNWpKRHZ4ZTVDdV9QOU80VVlqSHNFZk9neHFrdlBUOG5SRFpBTnRwYm5CVWtuVktIOWY2aU8xcUNtMTIzT1lkbU1hRDlIRUM5UFVTbkczRQ?oc=5</link>
-<guid isPermaLink="false">News: Microsoft:7bdcd8ba16b3188d</guid>
-<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Microsoft</category>
-<description>Microsoft Warns: Windows Zero-Day ‘YellowKey’ Can Bypass BitLocker TechRepublic [Matched: Microsoft]</description>
-</item>
-<item>
-<title>Mission Signal | Ivanti cloud stays offline after credential breach | Dec 22 - Buttondown</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9FYkQ5YXMzel9IUzNzY3BfX0hibjZJR05YS1RIcFEtR2JlM3ppNVd1SExDVnNJZm5fejVsZU4wUVZ1NWFsOG56aU5fNExrZmFodXBpRVZYM2tzN3pjamtLWl8wUmVISFZTb2RINVZLOVlpZjJ2UHJmTHkxOA?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:ffab9cfdcd1b0dd0</guid>
-<pubDate>Wed, 23 Dec 2026 01:57:26 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Mission Signal | Ivanti cloud stays offline after credential breach | Dec 22 Buttondown [Matched: Ivanti]</description>
-</item>
-<item>
-<title>Fortinet confirms critical FortiManager auth bypass is being exploited - MLQ.ai</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOWHJ1YUJkdGk2VHh6bEpZMU1JOXBpSGRfU3NsWHRsR0Y3SlBIclNzRlBRREFwSzBoUkpERUs5endGeVowTmxnbU84dlhqcE51SE93ZE5PNG5FRDZjQ3lPMHV1ay0zMWpBaXlIRGk0U29GUWI3MEZyc3NrbWYyOFRSVnBpQ1cyUFlwU2lkY0hwbkxsN2I1Y2tQY05SUjN5LXB3TmhPc01TWnFFUngwajBR?oc=5</link>
-<guid isPermaLink="false">News: Firewalls and VPN:4d11f754bc3af404</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Firewalls and VPN</category>
-<description>Fortinet confirms critical FortiManager auth bypass is being exploited MLQ.ai [Matched: Fortinet]</description>
-</item>
-<item>
-<title>Report: Ransomware Attacks Rose by Nearly 40% in Q3 2026 - KnowBe4 Blog</title>
-<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFlONGVCSWJSMW1BcTZXTUFUbWx2OW9PYjEzM0UtanNHYXJGN2NfYVBDMlh0bUFqWU9rbFNwTWc5ZDlfTmdMQUxrNnRhYmE4ZjZMVjlxQlNOTWtMQmxheV9WM1NVLXdaNFY0T3NEV3VkOFFvVVhmalNfVGVzYjBiUXN4cTJUUQ?oc=5</link>
-<guid isPermaLink="false">News: Security awareness and DMARC:679d037bc369b79f</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Security awareness and DMARC</category>
-<description>Report: Ransomware Attacks Rose by Nearly 40% in Q3 2026 KnowBe4 Blog [Matched: KnowBe4]</description>
-</item>
-<item>
-<title>Acronis outlines five defensive layers for MSPs against zero-day attacks - TechGig</title>
-<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3ZEX01vZTJYcEZoR0hNRmlGTl9kVUFWbDd6cUMxS1VyMEMzd3ZSWXNDeE1fdWhzSklhQ0RRY0t4UkIxRGUwaV9IZkViMmlmZDVUZU1pR2RKRUZDdzQzazFGYnZUSXBtUzRLWnR0b1haVjZ4bjNxVnlzaWVXSk1WNl9DMkxieXd2TW1kbkFQdEJ0OWNNSjFoQm9oZ3M1WEJKeUR2cGdONEQwdGg0VEMyRGlaRmlfSnNaSi1LNzhR0gHDAUFVX3lxTE5DNlJ4RXA1bXFmMHl1UVh5LUk3X1hMVzA1bU1oRENyWllXZGNOcDVHZWtqbDFxM0ZKQnpDWEFkVzJ6VFB1bG9jdFFuajdoQnRMTlc5OHFEWTFycGhQV2pEcmNCTTlfbVpFcG9XWHcxTGhPTllyRkxyVjlDRDBIVm5ac0hGRzZoamhFelI5a3lOeXE2Nk90MGZfN0dLWVBvWl9NUnJ3M0VVSTVmdFNHR1V2VU1fckVlZ3BUUkM4cXVrSEVMVQ?oc=5</link>
-<guid isPermaLink="false">News: Backup:00f4da894d2f88fb</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Backup</category>
-<description>Acronis outlines five defensive layers for MSPs against zero-day attacks TechGig [Matched: Acronis]</description>
-</item>
-<item>
-<title>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 - Meteora Web</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmpGNGdYa3JLS01zakN2OVV2Y2tRNjNfNno4TlNOLUdFQTVNS0ROT29ZVk1wTDJidDNTNWhKOVFnTEZ1U2JTYVdEMHBvM3V0MW5meGFuQnRZbzRRbUk5dzhyMjNKV1FDazBZQnBKRmsxSloyN2lSMlZIZ1htTHVDa2dIbWZLRFZoZEpTdlE3MVRQUEJucGVYeQ?oc=5</link>
-<guid isPermaLink="false">News: TeamViewer:ad08d55fdfa38b47</guid>
-<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: TeamViewer</category>
-<description>TeamViewer, critical flaw CVE-2026-125690 with CVSS 10.0 and patch to 15.84.7 Meteora Web [Matched: TeamViewer]</description>
-</item>
-<item>
-<title>Combatting ransomware? Download the free toolset from KnowBe4 - WINMAG Pro</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWxtNmlESVlsZGhmMF9pUEdPWkFCanI5OVdEVi1sOWR3WloxQ0I4SDFIZEJVelJfTWphZzE3UWhTODMwNnczU0cxeGhsaHp3bkMwb3ljVmU0eUVfSTNRTHBrUHFfTlBnQS0zYVdyRlZ4MFhPRHJQeTZ0V01mTFdGSGROSzZPblJEVG0yQkV6SGF2QQ?oc=5</link>
-<guid isPermaLink="false">News: Security awareness and DMARC:7b772ac749c10ca9</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>News: Security awareness and DMARC</category>
-<description>Combatting ransomware? Download the free toolset from KnowBe4 WINMAG Pro [Matched: KnowBe4]</description>
 </item>
 </channel></rss>
