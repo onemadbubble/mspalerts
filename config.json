@@ -276,6 +276,54 @@
       "keyword": "TeamViewer",
       "url": "https://nvd.nist.gov/",
       "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: Apache HTTP Server",
+      "type": "nvd",
+      "vendor": "Apache HTTP Server",
+      "cpe": "cpe:2.3:a:apache:http_server",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "NVD critical: PHP",
+      "type": "nvd",
+      "vendor": "PHP",
+      "cpe": "cpe:2.3:a:php:php",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "NVD critical: nginx",
+      "type": "nvd",
+      "vendor": "nginx",
+      "cpe": "cpe:2.3:a:f5:nginx_open_source",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "NVD critical: OpenSSL",
+      "type": "nvd",
+      "vendor": "OpenSSL",
+      "cpe": "cpe:2.3:a:openssl:openssl",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "NVD critical: WordPress",
+      "type": "nvd",
+      "vendor": "WordPress",
+      "cpe": "cpe:2.3:a:wordpress:wordpress",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "NVD critical: Exchange Server",
+      "type": "nvd",
+      "vendor": "Microsoft",
+      "cpe": "cpe:2.3:a:microsoft:exchange_server",
+      "max_age_days": 30,
+      "url": "https://nvd.nist.gov/"
     }
   ],
   "vendor_domains": {
@@ -376,7 +424,12 @@
     "Factorial HR": "factorialhr.com",
     "Sage": "sage.com",
     "ScalePad": "scalepad.com",
-    "Backup Radar": "backupradar.com"
+    "Backup Radar": "backupradar.com",
+    "Apache HTTP Server": "httpd.apache.org",
+    "PHP": "php.net",
+    "nginx": "nginx.org",
+    "OpenSSL": "openssl.org",
+    "WordPress": "wordpress.org"
   },
   "vendor_groups": {
     "Microsoft": [
@@ -494,6 +547,13 @@
       "Atlassian",
       "Factorial HR",
       "Sage"
+    ],
+    "Web and server software": [
+      "Apache HTTP Server",
+      "PHP",
+      "nginx",
+      "OpenSSL",
+      "WordPress"
     ]
   },
   "keywords": [
@@ -595,7 +655,12 @@
     "Factorial HR",
     "Sage",
     "ScalePad",
-    "Backup Radar"
+    "Backup Radar",
+    "Apache HTTP Server",
+    "PHP",
+    "nginx",
+    "OpenSSL",
+    "WordPress"
   ],
   "security_terms": [
     "vulnerability",

@@ -310,9 +310,11 @@ def feed_url(feed, now, default_days):
         return feed["url"]
     start = (now - timedelta(days=feed.get("max_age_days", default_days))).strftime("%Y-%m-%dT%H:%M:%S.000")
     end = now.strftime("%Y-%m-%dT%H:%M:%S.000")
-    kw = urllib.parse.quote(feed["keyword"])
+    kw = urllib.parse.quote(feed["keyword"]) if feed.get("keyword") else ""
+    query = (f"virtualMatchString={urllib.parse.quote(feed['cpe'])}" if feed.get("cpe")
+             else f"keywordSearch={kw}")
     return ("https://services.nvd.nist.gov/rest/json/cves/2.0?"
-            f"keywordSearch={kw}&pubStartDate={start}&pubEndDate={end}")
+            f"{query}&pubStartDate={start}&pubEndDate={end}")
 
 
 def main():
