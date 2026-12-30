@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
 <item>
 <title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
 <link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>
@@ -61,5 +61,13 @@
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <category>Known exploited</category>
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+<item>
+<title>CVE-2026-148704: N-able - System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148704</link>
+<guid isPermaLink="false">CVE-2026-148704</guid>
+<pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
+<category>NVD critical: N-able</category>
+<description>System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number. An attacker who can modify the stored setting can execute arbitrary operating system commands as root on the N-central server. [Matched: N-able]</description>
 </item>
 </channel></rss>

@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-psa-documentation-and-monitoring.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: PSA, documentation and monitoring.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
 <item>
 <title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
 <link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>

@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/n-able.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting N-able.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:31:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-148704: N-able - System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148704</link>
+<guid isPermaLink="false">CVE-2026-148704</guid>
+<pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
+<category>NVD critical: N-able</category>
+<description>System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number. An attacker who can modify the stored setting can execute arbitrary operating system commands as root on the N-central server. [Matched: N-able]</description>
+</item>
 </channel></rss>

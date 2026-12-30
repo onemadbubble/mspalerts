@@ -3268,5 +3268,6 @@
   "Help Net Security:d0d849513e1c0837",
   "Help Net Security:3af47c438b8a2d8b",
   "Help Net Security:c2792f85f8b80288",
-  "Status: SonicWall:e91bc697ecfc3f12"
+  "Status: SonicWall:e91bc697ecfc3f12",
+  "CVE-2026-148704"
 ]
