@@ -168,7 +168,7 @@ def kw_pattern(words):
 
 
 def canonical_id(item):
-    m = CVE_RE.search(item["id"]) or (CVE_RE.search(item["title"]) if item["kev"] else None)
+    m = CVE_RE.search(item["id"]) or CVE_RE.search(item["title"])
     if m:
         return m.group(0).upper()
     base = item["id"] or item["link"] or item["title"]
