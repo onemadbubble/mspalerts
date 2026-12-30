@@ -7,6 +7,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -121,7 +122,33 @@ def parse_rss_atom(raw, feed):
     return out
 
 
-PARSERS = {"kev": parse_kev, "rss": parse_rss_atom, "atom": parse_rss_atom}
+def parse_status(raw, feed):
+    items = parse_rss_atom(raw, feed)
+    for it in items:
+        it["title"] = f"{feed['vendor']} status: {it['title']}"
+    return items
+
+
+def parse_nvd(raw, feed):
+    out = []
+    for v in json.loads(raw).get("vulnerabilities", []):
+        c = v.get("cve", {})
+        cve = c.get("id", "")
+        desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
+        out.append({
+            "id": cve,
+            "title": f"{cve}: {feed['vendor']} - {clean(desc)[:110]}",
+            "link": f"https://nvd.nist.gov/vuln/detail/{cve}",
+            "summary": clean(desc)[:600],
+            "published": parse_date(c.get("published")),
+            "source": feed["name"],
+            "kev": False,
+        })
+    return out
+
+
+PARSERS = {"kev": parse_kev, "rss": parse_rss_atom, "atom": parse_rss_atom,
+           "status": parse_status, "nvd": parse_nvd}
 
 
 # ---------- filtering ----------
@@ -139,14 +166,22 @@ def canonical_id(item):
 
 def passes(item, cfg, kw_re, sec, crit, noise):
     text = f"{item['title']} {item['summary']}".lower()
+    if item.get("trusted"):  # vendor-specific critical CVEs from NVD
+        return item["vendors"]
+    if item.get("status"):  # vendor status pages: real outages only, not maintenance
+        if "maintenance" in text or "scheduled" in text:
+            return None
+        if not any(t in text for t in cfg.get("status_terms", [])):
+            return None
+        return item["vendors"]
     if any(n in text for n in noise):
         return None
+    always = item["source"] in cfg.get("always_alert_sources", [])
+    title = item["title"].lower()
+    if not always and any(n in title for n in cfg.get("news_noise_terms", [])):
+        return None
     if item.get("news"):
-        # News/blog coverage: the vendor and the incident must both be in the headline,
-        # and advice-style headlines are dropped.
-        title = item["title"].lower()
-        if any(n in title for n in cfg.get("news_noise_terms", [])):
-            return None
+        # News sites: the vendor and the incident must both be in the headline.
         matched = sorted({m.group(1) for m in kw_re.finditer(item["title"])}, key=str.lower)
         if not matched or not any(s in title for s in sec) or not any(c in title for c in crit):
             return None
@@ -154,7 +189,6 @@ def passes(item, cfg, kw_re, sec, crit, noise):
     matched = sorted({m.group(1) for m in kw_re.finditer(f"{item['title']} {item['summary']}")}, key=str.lower)
     if not matched and not cfg.get("alert_all_vendors", False):
         return None
-    always = item["source"] in cfg.get("always_alert_sources", [])
     if always:
         return matched
     if not any(s in text for s in sec):
@@ -250,6 +284,22 @@ def sort_key(i):
     return (d is not None, d or "", i.get("first_seen", ""))
 
 
+def item_flags(feed):
+    kind = feed.get("type", "rss")
+    return {"news": bool(feed.get("news")), "status": kind == "status", "trusted": kind == "nvd",
+            "vendors": [feed["vendor"]] if feed.get("vendor") else []}
+
+
+def feed_url(feed, now, default_days):
+    if feed.get("type") != "nvd":
+        return feed["url"]
+    start = (now - timedelta(days=feed.get("max_age_days", default_days))).strftime("%Y-%m-%dT%H:%M:%S.000")
+    end = now.strftime("%Y-%m-%dT%H:%M:%S.000")
+    kw = urllib.parse.quote(feed["keyword"])
+    return ("https://services.nvd.nist.gov/rest/json/cves/2.0?cvssV3Severity=CRITICAL"
+            f"&keywordSearch={kw}&pubStartDate={start}&pubEndDate={end}")
+
+
 def main():
     cfg = load_json("config.json", None)
     if not cfg:
@@ -272,35 +322,38 @@ def main():
         incidents, updated = stored, None
     known = {i["id"] for i in incidents}
     matched_new = []
-    news_sources = {f["name"] for f in cfg["feeds"] if "news.google.com" in f["url"]}
+    news_sources = {f["name"] for f in cfg["feeds"] if f.get("news")}
+    by_name = {f["name"]: f for f in cfg["feeds"]}
     before = len(incidents)
-    # Re-apply the stricter news rules to alerts stored before they existed
-    incidents = [i for i in incidents if i["source"] not in news_sources or passes(
-        {"title": i["title"], "summary": i.get("summary", ""), "source": i["source"], "news": True},
-        cfg, kw_re, sec, crit, noise) is not None]
-    if len(incidents) != before:
-        print(f"Pruned {before - len(incidents)} stored news items that failed the stricter filter")
-        pruned = True
-    else:
-        pruned = False
+    # Re-apply the current rules to stored alerts and drop ones that no longer qualify
+    def still_ok(i):
+        f = by_name.get(i["source"])
+        if f is None:
+            return False  # feed has been removed from config
+        if f.get("type") == "kev":
+            return True
+        probe = {"title": i["title"], "summary": i.get("summary", ""), "source": i["source"], **item_flags(f)}
+        return passes(probe, cfg, kw_re, sec, crit, noise) is not None
+    incidents = [i for i in incidents if still_ok(i)]
+    pruned = len(incidents) != before
+    if pruned:
+        print(f"Pruned {before - len(incidents)} stored items that failed the current filter")
 
     for feed in cfg["feeds"]:
         name = feed["name"]
         try:
-            gnews = "news.google.com" in feed["url"]
-            if gnews:
-                time.sleep(cfg.get("news_delay_seconds", 3))
-            items = PARSERS[feed.get("type", "rss")](fetch(feed["url"], timeout), feed)
-            if gnews and not items:  # Google silently returns empty pages when throttled
-                time.sleep(8)
-                items = PARSERS[feed.get("type", "rss")](fetch(feed["url"], timeout), feed)
+            if feed.get("type") == "nvd":
+                time.sleep(7)  # NVD allows 5 unauthenticated requests per 30 s
+            items = PARSERS[feed.get("type", "rss")](fetch(feed_url(feed, now, cfg.get("max_age_days", 30)), timeout), feed)
         except Exception as e:  # one broken feed must not stop the others
             print(f"[{name}] Error: {type(e).__name__}: {e}")
             continue
         fresh = hits = 0
+        flags = item_flags(feed)
+        feed_cutoff = now - timedelta(days=feed.get("max_age_days", cfg.get("max_age_days", 30)))
         for it in items:
-            it["news"] = gnews
-            if it["published"] and it["published"] < cutoff:
+            it.update(flags)
+            if it["published"] and it["published"] < feed_cutoff:
                 continue
             fresh += 1
             cid = canonical_id(it)
