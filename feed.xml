@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:00:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:50:14 +0000</lastBuildDate>
 <item>
 <title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
 <link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>

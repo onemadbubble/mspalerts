@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-backup-and-storage.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Backup and storage.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:00:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 14:50:14 +0000</lastBuildDate>
 <item>
 <title>CVE-2026-13136 (CVSS 10.0): Synology - An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-3166</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13136</link>
