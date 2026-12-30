@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-rmm-and-remote-support.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: RMM and remote support.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:55 +0000</lastBuildDate>
 <item>
 <title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
 <link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>
@@ -31,11 +31,67 @@
 <description>Dec 28 , 12:10 CST Resolved - This incident has been resolved. Dec 28 , 11:47 CST Update - Remote CLI (Terminal, Command Prompt and PowerShell) is working again for FedRAMP customers. We are continuing to monitor. Dec 28 , 11:11 CST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 10:39 CST Investigating - We are investigating an issue in the FedRAMP Moderate environment where the Remote CLI is unable to open. [Matched: NinjaOne]</description>
 </item>
 <item>
-<title>CVE-2026-148704: N-able - System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148704</link>
-<guid isPermaLink="false">CVE-2026-148704</guid>
+<title>CVE-2026-146956 (CVSS 7.5): TeamViewer - Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior ver</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-146956</link>
+<guid isPermaLink="false">CVE-2026-146956</guid>
+<pubDate>Tue, 15 Dec 2026 16:18:19 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior version 15.85 allows a remote attacker controlling a connected endpoint to write files outside the intended destination directory. Successful exploitation requires an active TeamViewer session with clipboard synchronization enabled and the victim to paste specially crafted clipboard content into a local folder. The resulting file writes occur with the privileges of the logged-in user. [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-148703 (CVSS 8.8): N-able - The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column name</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148703</link>
+<guid isPermaLink="false">CVE-2026-148703</guid>
 <pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
 <category>NVD critical: N-able</category>
-<description>System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number. An attacker who can modify the stored setting can execute arbitrary operating system commands as root on the N-central server. [Matched: N-able]</description>
+<description>The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column names against the set of known filter fields before using them in database queries. An authenticated attacker with low privileges can import a crafted filter to execute arbitrary SQL statements against the N-central database. [Matched: N-able]</description>
+</item>
+<item>
+<title>CVE-2026-148705 (CVSS 8.8): N-able - Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding c</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148705</link>
+<guid isPermaLink="false">CVE-2026-148705</guid>
+<pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
+<category>NVD critical: N-able</category>
+<description>Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding custom text and report category handling, evaluate user-supplied text as OGNL expressions. An authenticated attacker can use this to write files to the server and execute arbitrary code as the N-central service account. [Matched: N-able]</description>
+</item>
+<item>
+<title>CVE-2026-148706 (CVSS 8.8): N-able - N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, a</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148706</link>
+<guid isPermaLink="false">CVE-2026-148706</guid>
+<pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
+<category>NVD critical: N-able</category>
+<description>N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to change that value type. An authenticated attacker with low privileges can cause the server to load a class of their choosing and execute arbitrary code as the N-central service account. [Matched: N-able]</description>
+</item>
+<item>
+<title>CVE-2026-148707 (CVSS 8.8): N-able - The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS s</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-148707</link>
+<guid isPermaLink="false">CVE-2026-148707</guid>
+<pubDate>Wed, 09 Dec 2026 15:18:59 +0000</pubDate>
+<category>NVD critical: N-able</category>
+<description>The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS stylesheet compiler without validation. An authenticated attacker who can edit branding settings can inject LESS directives, including plugin directives, to execute arbitrary code on the N-central server. [Matched: N-able]</description>
+</item>
+<item>
+<title>CVE-2026-125690 (CVSS 10.0): TeamViewer - Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and </title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-125690</link>
+<guid isPermaLink="false">CVE-2026-125690</guid>
+<pubDate>Mon, 07 Dec 2026 10:17:23 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and memory corruption vulnerabilities, could be exploited in combination by an unauthenticated remote attacker. An attacker with knowledge of a target device&#x27;s TeamViewer ID could exploit the vulnerability chain to bypass authentication checks and achieve remote code execution without requiring user interaction or approval of a remote session. On affected systems, successful exploitation cou [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-92373 (CVSS 7.5): TeamViewer - Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Manageme</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-92373</link>
+<guid isPermaLink="false">CVE-2026-92373</guid>
+<pubDate>Thu, 03 Dec 2026 09:18:30 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in loca [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-125686 (CVSS 7.8): TeamViewer - Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel dri</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-125686</link>
+<guid isPermaLink="false">CVE-2026-125686</guid>
+<pubDate>Thu, 03 Dec 2026 09:18:27 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\SYSTEM. [Matched: TeamViewer]</description>
 </item>
 </channel></rss>

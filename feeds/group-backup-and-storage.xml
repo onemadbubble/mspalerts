@@ -5,5 +5,21 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-backup-and-storage.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Backup and storage.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:55 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-13136 (CVSS 10.0): Synology - An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-3166</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-13136</link>
+<guid isPermaLink="false">CVE-2026-13136</guid>
+<pubDate>Thu, 03 Dec 2026 02:18:53 +0000</pubDate>
+<category>NVD critical: Synology</category>
+<description>An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM. [Matched: Synology]</description>
+</item>
+<item>
+<title>CVE-2025-15660 (CVSS 9.6): Synology - A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2025-15660</link>
+<guid isPermaLink="false">CVE-2025-15660</guid>
+<pubDate>Thu, 03 Dec 2026 02:18:49 +0000</pubDate>
+<category>NVD critical: Synology</category>
+<description>A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM. [Matched: Synology]</description>
+</item>
 </channel></rss>

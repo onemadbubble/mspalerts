@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:01:58Z",
+  "updated": "2026-12-30T11:58:58Z",
   "items": [
     {
       "id": "Status: Datto:b8738bf68825635b",
@@ -86,16 +86,124 @@
       "first_seen": "2026-12-29T21:17:44Z"
     },
     {
-      "id": "CVE-2026-148704",
-      "title": "CVE-2026-148704: N-able - System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148704",
-      "summary": "System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number. An attacker who can modify the stored setting can execute arbitrary operating system commands as root on the N-central server.",
+      "id": "CVE-2026-146956",
+      "title": "CVE-2026-146956 (CVSS 7.5): TeamViewer - Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior ver",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146956",
+      "summary": "Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior version 15.85 allows a remote attacker controlling a connected endpoint to write files outside the intended destination directory. Successful exploitation requires an active TeamViewer session with clipboard synchronization enabled and the victim to paste specially crafted clipboard content into a local folder. The resulting file writes occur with the privileges of the logged-in user.",
+      "source": "NVD critical: TeamViewer",
+      "matched": [
+        "TeamViewer"
+      ],
+      "published": "2026-12-15T16:18:19Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-148703",
+      "title": "CVE-2026-148703 (CVSS 8.8): N-able - The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column name",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148703",
+      "summary": "The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column names against the set of known filter fields before using them in database queries. An authenticated attacker with low privileges can import a crafted filter to execute arbitrary SQL statements against the N-central database.",
       "source": "NVD critical: N-able",
       "matched": [
         "N-able"
       ],
       "published": "2026-12-09T15:18:59Z",
-      "first_seen": "2026-12-30T11:01:58Z"
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-148705",
+      "title": "CVE-2026-148705 (CVSS 8.8): N-able - Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding c",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148705",
+      "summary": "Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding custom text and report category handling, evaluate user-supplied text as OGNL expressions. An authenticated attacker can use this to write files to the server and execute arbitrary code as the N-central service account.",
+      "source": "NVD critical: N-able",
+      "matched": [
+        "N-able"
+      ],
+      "published": "2026-12-09T15:18:59Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-148706",
+      "title": "CVE-2026-148706 (CVSS 8.8): N-able - N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, a",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148706",
+      "summary": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to change that value type. An authenticated attacker with low privileges can cause the server to load a class of their choosing and execute arbitrary code as the N-central service account.",
+      "source": "NVD critical: N-able",
+      "matched": [
+        "N-able"
+      ],
+      "published": "2026-12-09T15:18:59Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-148707",
+      "title": "CVE-2026-148707 (CVSS 8.8): N-able - The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS s",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148707",
+      "summary": "The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS stylesheet compiler without validation. An authenticated attacker who can edit branding settings can inject LESS directives, including plugin directives, to execute arbitrary code on the N-central server.",
+      "source": "NVD critical: N-able",
+      "matched": [
+        "N-able"
+      ],
+      "published": "2026-12-09T15:18:59Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-125690",
+      "title": "CVE-2026-125690 (CVSS 10.0): TeamViewer - Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and ",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
+      "summary": "Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and memory corruption vulnerabilities, could be exploited in combination by an unauthenticated remote attacker. An attacker with knowledge of a target device's TeamViewer ID could exploit the vulnerability chain to bypass authentication checks and achieve remote code execution without requiring user interaction or approval of a remote session. On affected systems, successful exploitation cou",
+      "source": "NVD critical: TeamViewer",
+      "matched": [
+        "TeamViewer"
+      ],
+      "published": "2026-12-07T10:17:23Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-92373",
+      "title": "CVE-2026-92373 (CVSS 7.5): TeamViewer - Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Manageme",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-92373",
+      "summary": "Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in loca",
+      "source": "NVD critical: TeamViewer",
+      "matched": [
+        "TeamViewer"
+      ],
+      "published": "2026-12-03T09:18:30Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-125686",
+      "title": "CVE-2026-125686 (CVSS 7.8): TeamViewer - Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel dri",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125686",
+      "summary": "Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\\SYSTEM.",
+      "source": "NVD critical: TeamViewer",
+      "matched": [
+        "TeamViewer"
+      ],
+      "published": "2026-12-03T09:18:27Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2026-13136",
+      "title": "CVE-2026-13136 (CVSS 10.0): Synology - An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-3166",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
+      "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "source": "NVD critical: Synology",
+      "matched": [
+        "Synology"
+      ],
+      "published": "2026-12-03T02:18:53Z",
+      "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "CVE-2025-15660",
+      "title": "CVE-2025-15660 (CVSS 9.6): Synology - A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
+      "summary": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "source": "NVD critical: Synology",
+      "matched": [
+        "Synology"
+      ],
+      "published": "2026-12-03T02:18:49Z",
+      "first_seen": "2026-12-30T11:58:58Z"
     }
   ]
 }

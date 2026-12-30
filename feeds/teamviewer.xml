@@ -5,5 +5,37 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/teamviewer.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting TeamViewer.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 11:04:28 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 12:00:55 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-146956 (CVSS 7.5): TeamViewer - Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior ver</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-146956</link>
+<guid isPermaLink="false">CVE-2026-146956</guid>
+<pubDate>Tue, 15 Dec 2026 16:18:19 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior version 15.85 allows a remote attacker controlling a connected endpoint to write files outside the intended destination directory. Successful exploitation requires an active TeamViewer session with clipboard synchronization enabled and the victim to paste specially crafted clipboard content into a local folder. The resulting file writes occur with the privileges of the logged-in user. [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-125690 (CVSS 10.0): TeamViewer - Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and </title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-125690</link>
+<guid isPermaLink="false">CVE-2026-125690</guid>
+<pubDate>Mon, 07 Dec 2026 10:17:23 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and memory corruption vulnerabilities, could be exploited in combination by an unauthenticated remote attacker. An attacker with knowledge of a target device&#x27;s TeamViewer ID could exploit the vulnerability chain to bypass authentication checks and achieve remote code execution without requiring user interaction or approval of a remote session. On affected systems, successful exploitation cou [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-92373 (CVSS 7.5): TeamViewer - Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Manageme</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-92373</link>
+<guid isPermaLink="false">CVE-2026-92373</guid>
+<pubDate>Thu, 03 Dec 2026 09:18:30 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in loca [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>CVE-2026-125686 (CVSS 7.8): TeamViewer - Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel dri</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-125686</link>
+<guid isPermaLink="false">CVE-2026-125686</guid>
+<pubDate>Thu, 03 Dec 2026 09:18:27 +0000</pubDate>
+<category>NVD critical: TeamViewer</category>
+<description>Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\SYSTEM. [Matched: TeamViewer]</description>
+</item>
 </channel></rss>
