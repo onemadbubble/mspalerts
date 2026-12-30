@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:40:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
 <item>
 <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
 <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
@@ -21,6 +21,14 @@
 <pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
 <category>The Hacker News</category>
 <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the [Matched: Ubiquiti]</description>
+</item>
+<item>
+<title>CISA Adds Eight Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">CISA Advisories:6afd598de6eb82e6</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<category>CISA Advisories</category>
+<description>CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware v [Matched: PaperCut, VMware]</description>
 </item>
 <item>
 <title>CVE-2026-149566: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability</title>
@@ -101,6 +109,14 @@
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <category>Known exploited</category>
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+<item>
+<title>CVE-2026-98432 Impact Statement</title>
+<link>https://www.veeam.com/kb4966</link>
+<guid isPermaLink="false">CVE-2026-98432</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Veeam KB</category>
+<description>CVE-2026-98432 is a use-after-free vulnerability in Linux kernel TCP/IPv4 connection setup (CVSS 9.8) that affects Veeam components that include a Linux kernel. This article lists the affected components and how the patched kernel is delivered. [Matched: Veeam]</description>
 </item>
 <item>
 <title>CVE-2026-146956 (CVSS 7.5): TeamViewer - Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior ver</title>

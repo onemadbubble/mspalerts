@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:37:10Z",
+  "updated": "2026-12-30T21:36:53Z",
   "items": [
     {
       "id": "The Hacker News:88041659ff8a19bd",
@@ -24,6 +24,19 @@
       ],
       "published": "2026-12-30T15:07:26Z",
       "first_seen": "2026-12-30T17:37:10Z"
+    },
+    {
+      "id": "CISA Advisories:6afd598de6eb82e6",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware v",
+      "source": "CISA Advisories",
+      "matched": [
+        "PaperCut",
+        "VMware"
+      ],
+      "published": "2026-12-30T12:00:00Z",
+      "first_seen": "2026-12-30T21:36:53Z"
     },
     {
       "id": "CVE-2026-149566",
@@ -144,6 +157,18 @@
       ],
       "published": "2026-12-28T00:00:00Z",
       "first_seen": "2026-12-29T21:17:44Z"
+    },
+    {
+      "id": "CVE-2026-98432",
+      "title": "CVE-2026-98432 Impact Statement",
+      "link": "https://www.veeam.com/kb4966",
+      "summary": "CVE-2026-98432 is a use-after-free vulnerability in Linux kernel TCP/IPv4 connection setup (CVSS 9.8) that affects Veeam components that include a Linux kernel. This article lists the affected components and how the patched kernel is delivered.",
+      "source": "Veeam KB",
+      "matched": [
+        "Veeam"
+      ],
+      "published": "2026-12-16T00:00:00Z",
+      "first_seen": "2026-12-30T21:36:53Z"
     },
     {
       "id": "CVE-2026-146956",

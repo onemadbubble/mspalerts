@@ -5,7 +5,15 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-backup-and-storage.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Backup and storage.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:40:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-98432 Impact Statement</title>
+<link>https://www.veeam.com/kb4966</link>
+<guid isPermaLink="false">CVE-2026-98432</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Veeam KB</category>
+<description>CVE-2026-98432 is a use-after-free vulnerability in Linux kernel TCP/IPv4 connection setup (CVSS 9.8) that affects Veeam components that include a Linux kernel. This article lists the affected components and how the patched kernel is delivered. [Matched: Veeam]</description>
+</item>
 <item>
 <title>CVE-2026-13136 (CVSS 10.0): Synology - An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-3166</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-13136</link>

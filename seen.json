@@ -3311,5 +3311,10 @@
   "BleepingComputer:4002a00eb67f5a86",
   "The Hacker News:88041659ff8a19bd",
   "The Hacker News:d134f9abde12c7ea",
-  "SecurityWeek:5004fc12430176bb"
+  "SecurityWeek:5004fc12430176bb",
+  "CISA Advisories:6afd598de6eb82e6",
+  "CVE-2026-126983",
+  "CVE-2026-123158",
+  "CVE-2026-98432",
+  "CVE-2026-113805"
 ]

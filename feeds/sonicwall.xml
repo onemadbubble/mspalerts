@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/sonicwall.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting SonicWall.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:40:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
 <item>
 <title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
