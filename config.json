@@ -179,7 +179,7 @@
       "vendor": "Synology",
       "keyword": "Synology",
       "url": "https://nvd.nist.gov/",
-      "max_age_days": 14
+      "max_age_days": 30
     },
     {
       "name": "NVD critical: QNAP",
@@ -187,7 +187,7 @@
       "vendor": "QNAP",
       "keyword": "QNAP",
       "url": "https://nvd.nist.gov/",
-      "max_age_days": 14
+      "max_age_days": 30
     },
     {
       "name": "NVD critical: Ubiquiti",
@@ -195,7 +195,7 @@
       "vendor": "Ubiquiti",
       "keyword": "Ubiquiti",
       "url": "https://nvd.nist.gov/",
-      "max_age_days": 14
+      "max_age_days": 30
     },
     {
       "name": "NVD critical: Vaultwarden",
@@ -203,7 +203,7 @@
       "vendor": "Vaultwarden",
       "keyword": "Vaultwarden",
       "url": "https://nvd.nist.gov/",
-      "max_age_days": 14
+      "max_age_days": 30
     },
     {
       "name": "NVD critical: Bitwarden",
@@ -211,7 +211,71 @@
       "vendor": "Bitwarden",
       "keyword": "Bitwarden",
       "url": "https://nvd.nist.gov/",
-      "max_age_days": 14
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: N-able",
+      "type": "nvd",
+      "vendor": "N-able",
+      "keyword": "N-able",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: N-able Passportal",
+      "type": "nvd",
+      "vendor": "N-able",
+      "keyword": "Passportal",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: ConnectWise",
+      "type": "nvd",
+      "vendor": "ConnectWise",
+      "keyword": "ConnectWise",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: Kaseya",
+      "type": "nvd",
+      "vendor": "Kaseya",
+      "keyword": "Kaseya",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: Datto",
+      "type": "nvd",
+      "vendor": "Datto",
+      "keyword": "Datto",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: NinjaOne",
+      "type": "nvd",
+      "vendor": "NinjaOne",
+      "keyword": "NinjaOne",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: SentinelOne",
+      "type": "nvd",
+      "vendor": "SentinelOne",
+      "keyword": "SentinelOne",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
+    },
+    {
+      "name": "NVD critical: TeamViewer",
+      "type": "nvd",
+      "vendor": "TeamViewer",
+      "keyword": "TeamViewer",
+      "url": "https://nvd.nist.gov/",
+      "max_age_days": 30
     }
   ],
   "vendor_domains": {
