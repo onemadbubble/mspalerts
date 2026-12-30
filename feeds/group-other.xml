@@ -5,21 +5,37 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-other.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Other.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:50:14 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:40:11 +0000</lastBuildDate>
 <item>
-<title>PaperCut patches seven flaws exploited in zero-day attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
-<guid isPermaLink="false">BleepingComputer:d93ab8ba10c8b081</guid>
-<pubDate>Tue, 29 Dec 2026 20:36:45 +0000</pubDate>
-<category>BleepingComputer</category>
-<description>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...] [Matched: PaperCut]</description>
+<title>CVE-2026-94182: PaperCut PaperCut NG/MF - PaperCut NG/MF Weak Authentication Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-94182</link>
+<guid isPermaLink="false">CVE-2026-94182</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow [Matched: PaperCut]</description>
 </item>
 <item>
-<title>PaperCut Rolls Out Patches for Exploited Zero-Days</title>
-<link>https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</link>
-<guid isPermaLink="false">SecurityWeek:a6b82adab52e6605</guid>
-<pubDate>Tue, 29 Dec 2026 08:42:00 +0000</pubDate>
-<category>SecurityWeek</category>
-<description>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek . [Matched: PaperCut]</description>
+<title>CVE-2026-160616: PaperCut PaperCut NG/MF - PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160616</link>
+<guid isPermaLink="false">CVE-2026-160616</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidanc [Matched: PaperCut]</description>
+</item>
+<item>
+<title>CVE-2026-160618: PaperCut NG/MF - PaperCut MF External Control of File Name or Path Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160618</link>
+<guid isPermaLink="false">CVE-2026-160618</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for  [Matched: PaperCut]</description>
+</item>
+<item>
+<title>CVE-2026-160619: PaperCut MF - PaperCut MF Deserialization of Untrusted Data Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-160619</link>
+<guid isPermaLink="false">CVE-2026-160619</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidanc [Matched: PaperCut]</description>
 </item>
 </channel></rss>

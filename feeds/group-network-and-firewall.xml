@@ -5,7 +5,31 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-network-and-firewall.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Network and firewall.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 14:50:14 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:40:11 +0000</lastBuildDate>
+<item>
+<title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
+<link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
+<guid isPermaLink="false">The Hacker News:88041659ff8a19bd</guid>
+<pubDate>Wed, 30 Dec 2026 15:18:58 +0000</pubDate>
+<category>The Hacker News</category>
+<description>A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by [Matched: Citrix]</description>
+</item>
+<item>
+<title>Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</title>
+<link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
+<guid isPermaLink="false">The Hacker News:d134f9abde12c7ea</guid>
+<pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
+<category>The Hacker News</category>
+<description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the [Matched: Ubiquiti]</description>
+</item>
+<item>
+<title>CVE-2026-149566: Broadcom VMware vCenter - Broadcom VMware vCenter OS Command Injection Vulnerability</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-149566</link>
+<guid isPermaLink="false">CVE-2026-149566</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<category>Known exploited</category>
+<description>Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD  [Matched: VMware]</description>
+</item>
 <item>
 <title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
