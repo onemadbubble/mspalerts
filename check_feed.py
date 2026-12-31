@@ -379,6 +379,21 @@ def main():
     if pruned:
         print(f"Pruned {before - len(incidents)} stored items that failed the current filter")
 
+    src_prev = {s["name"]: s for s in load_json("sources.json", {}).get("sources", [])}
+    src_stats = []
+    today = now.strftime("%Y-%m-%d")
+
+    def record(feed, ok, hits=0, err=""):
+        p = src_prev.get(feed["name"], {})
+        src_stats.append({
+            "name": feed["name"], "type": feed.get("type", "rss"), "news": bool(feed.get("news")),
+            "url": feed["url"] if feed.get("type") != "nvd" else feed_url(feed, now, 30).split("&pubStart")[0],
+            "status": "ok" if ok else "error", "error": err[:120],
+            "last_ok": today if ok else p.get("last_ok"),
+            "last_match": today if hits else p.get("last_match"),
+            "matches": p.get("matches", 0) + hits,
+        })
+
     for feed in cfg["feeds"]:
         name = feed["name"]
         try:
@@ -387,6 +402,7 @@ def main():
             items = PARSERS[feed.get("type", "rss")](fetch(feed_url(feed, now, cfg.get("max_age_days", 30)), timeout), feed)
         except Exception as e:  # one broken feed must not stop the others
             print(f"[{name}] Error: {type(e).__name__}: {e}")
+            record(feed, False, err=f"{type(e).__name__}: {e}")
             continue
         fresh = hits = 0
         flags = item_flags(feed)
@@ -416,6 +432,10 @@ def main():
                 "first_seen": iso(now),
             })
         print(f"[{name}] parsed={len(items)} within_age={fresh} new_matched={hits}")
+        record(feed, True, hits)
+
+    if src_stats != list(src_prev.values()):
+        save_json("sources.json", {"sources": src_stats})
 
     def age_ok(i):
         d = parse_date(i.get("published")) or parse_date(i.get("first_seen"))

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources | MSP Vendor Security Tracker</title>
+<meta name="description" content="Every feed and data source the tracker checks, and whether each one is working.">
+<link rel="canonical" href="https://msp.justinbuckley.co.uk/sources.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.src{display:grid;grid-template-columns:14px 1fr auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line,#8884)}
+.src .dot{width:10px;height:10px;border-radius:50%;background:#3fb950}
+.src .dot.bad{background:#f85149}
+.src small{color:var(--muted);grid-column:2/4}
+.src .meta{color:var(--muted);font-size:.85rem;text-align:right}
+.src a{color:var(--fg);word-break:break-all}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <b><a href="./"><img class="brand" src="assets/favicon.svg" alt="" width="28" height="28"> MSP Vendor Security Tracker</a></b>
+    <span><a href="./">Alerts</a><a href="vendors.html">Vendors</a><a href="feeds.html">Customise feeds</a><a class="on" href="sources.html">Sources</a>
+      <button id="theme" type="button" style="margin-left:16px">Light / Dark</button></span>
+  </nav>
+  <header class="hero">
+    <h1>Where Alerts Come From</h1>
+    <p class="lead">Every source the tracker checks every 15 minutes. A green dot means the last check worked. A red dot means that source is failing and may be missing alerts.</p>
+  </header>
+  <main>
+    <section id="summary"></section>
+    <div id="list"><div class="empty">Loading…</div></div>
+  </main>
+  <footer>"Alerts" counts items that passed the filters since this page started tracking. Quiet sources are normal, since most checks find nothing.</footer>
+</div>
+<script src="assets/site.js"></script>
+<script>
+const OFFICIAL=/PSIRT|MSRC|CISA|Known exploited|Veeam KB/;
+function groupOf(s){
+  if(s.type==="status")return["Vendor status pages","Outages only, last 3 days. Maintenance is ignored."];
+  if(s.type==="nvd")return["Vulnerability database (NVD)","Critical CVEs, plus high severity when the flaw is remote or code-execution."];
+  if(s.news)return["News sites","A tracked vendor and an incident word must both be in the headline."];
+  if(OFFICIAL.test(s.name))return["Official advisories","Government and vendor security advisories."];
+  return["Vendor research and bulletins","Security teams publishing bulletins and research."];
+}
+function host(u){try{return new URL(u).hostname}catch{return u}}
+(async()=>{
+  let d;
+  try{d=await (await fetch("sources.json",{cache:"no-store"})).json()}catch{$("list").innerHTML='<div class="empty">Source data is not available yet. It appears after the next poll.</div>';return}
+  const src=d.sources||[],groups=new Map();
+  for(const s of src){const[g,n]=groupOf(s);if(!groups.has(g))groups.set(g,{note:n,rows:[]});groups.get(g).rows.push(s)}
+  const bad=src.filter(s=>s.status!=="ok").length;
+  $("summary").innerHTML=`<p><b>${src.length}</b> sources, <b>${src.length-bad}</b> working${bad?`, <b style="color:#f85149">${bad} failing</b>`:""}.</p>`;
+  $("list").innerHTML=[...groups].map(([g,v])=>`<section><h2>${esc(g)}</h2><p class="note">${esc(v.note)}</p>`+
+    v.rows.map(s=>`<div class="src"><span class="dot ${s.status==="ok"?"":"bad"}" title="${s.status==="ok"?"Working":"Failing"}"></span>
+      <span><b>${esc(s.name)}</b> · <a href="${esc(safe(s.url))}" target="_blank" rel="noopener">${esc(host(s.url))}</a></span>
+      <span class="meta">${s.matches||0} alerts${s.last_match?` · last ${esc(fmt(s.last_match))}`:""}</span>
+      <small>${s.status==="ok"?`Last successful check ${esc(fmt(s.last_ok))}`:`Failing: ${esc(s.error||"unknown error")}`}</small></div>`).join("")+`</section>`).join("");
+})();
+</script>
+</body>
+</html>
