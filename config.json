@@ -324,6 +324,48 @@
       "cpe": "cpe:2.3:a:microsoft:exchange_server",
       "max_age_days": 30,
       "url": "https://nvd.nist.gov/"
+    },
+    {
+      "name": "The Record",
+      "type": "rss",
+      "url": "https://therecord.media/feed",
+      "news": true
+    },
+    {
+      "name": "Security Affairs",
+      "type": "rss",
+      "url": "https://securityaffairs.com/feed",
+      "news": true
+    },
+    {
+      "name": "Infosecurity Magazine",
+      "type": "rss",
+      "url": "https://www.infosecurity-magazine.com/rss/news/",
+      "news": true
+    },
+    {
+      "name": "CSO Online",
+      "type": "rss",
+      "url": "https://www.csoonline.com/feed/",
+      "news": true
+    },
+    {
+      "name": "Cybersecurity Dive",
+      "type": "rss",
+      "url": "https://www.cybersecuritydive.com/feeds/news/",
+      "news": true
+    },
+    {
+      "name": "ChannelPro",
+      "type": "rss",
+      "url": "https://www.channelpronetwork.com/feed/",
+      "news": true
+    },
+    {
+      "name": "ITPro",
+      "type": "rss",
+      "url": "https://www.itpro.com/feeds/articletype/news",
+      "news": true
     }
   ],
   "vendor_domains": {
@@ -482,7 +524,8 @@
       "SolarWinds",
       "LogicMonitor",
       "Paessler",
-      "Zabbix"
+      "Zabbix",
+      "MSPBots"
     ],
     "Endpoint and email security": [
       "SentinelOne",
@@ -660,7 +703,8 @@
     "PHP",
     "nginx",
     "OpenSSL",
-    "WordPress"
+    "WordPress",
+    "MSPBots"
   ],
   "security_terms": [
     "vulnerability",
@@ -680,7 +724,14 @@
     "security incident",
     "ransomware",
     "supply chain attack",
-    "unauthorized access"
+    "unauthorized access",
+    "cyberattack",
+    "cyber attack",
+    "hacked",
+    "intrusion",
+    "data leak",
+    "stolen credentials",
+    "unauthorised access"
   ],
   "critical_terms": [
     "critical",
@@ -700,7 +751,14 @@
     "security incident",
     "ransomware",
     "supply chain attack",
-    "unauthorized access"
+    "unauthorized access",
+    "cyberattack",
+    "cyber attack",
+    "hacked",
+    "intrusion",
+    "data leak",
+    "stolen credentials",
+    "unauthorised access"
   ],
   "news_noise_terms": [
     "how to",
