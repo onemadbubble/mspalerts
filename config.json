@@ -366,6 +366,11 @@
       "type": "rss",
       "url": "https://www.itpro.com/feeds/articletype/news",
       "news": true
+    },
+    {
+      "name": "Arctic Wolf Security Bulletins",
+      "type": "rss",
+      "url": "https://arcticwolf.com/resources/tag/security-bulletins/feed/"
     }
   ],
   "vendor_domains": {
