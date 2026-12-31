@@ -181,8 +181,8 @@
       "type": "rss",
       "news": true,
       "url": "https://www.theregister.com/security/headlines.atom",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "last_ok": "2026-12-31",
       "last_match": null,
       "matches": 0

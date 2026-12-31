@@ -5,13 +5,5 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/ninjaone.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting NinjaOne.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:53:57 +0000</lastBuildDate>
-<item>
-<title>NinjaOne status: FedRAMP Moderate: Remote CLI failing to open</title>
-<link>https://status.ninjaone.com/incidents/6xygdlzmxb52</link>
-<guid isPermaLink="false">Status: NinjaOne:1b6fa67855197e9c</guid>
-<pubDate>Mon, 28 Dec 2026 18:10:38 +0000</pubDate>
-<category>Status: NinjaOne</category>
-<description>Dec 28 , 12:10 CST Resolved - This incident has been resolved. Dec 28 , 11:47 CST Update - Remote CLI (Terminal, Command Prompt and PowerShell) is working again for FedRAMP customers. We are continuing to monitor. Dec 28 , 11:11 CST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 10:39 CST Investigating - We are investigating an issue in the FedRAMP Moderate environment where the Remote CLI is unable to open. [Matched: NinjaOne]</description>
-</item>
+<lastBuildDate>Thu, 31 Dec 2026 09:53:52 +0000</lastBuildDate>
 </channel></rss>

@@ -5,21 +5,5 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/datto.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Datto.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:53:57 +0000</lastBuildDate>
-<item>
-<title>Datto status: ConnectBooster - Partners Unable to Add New Payment Methods</title>
-<link>https://status.kaseya.com/incidents/7nwql7th4h2y</link>
-<guid isPermaLink="false">Status: Datto:b8738bf68825635b</guid>
-<pubDate>Tue, 29 Dec 2026 22:58:47 +0000</pubDate>
-<category>Status: Datto</category>
-<description>Dec 29 , 17:58 EST Resolved - Kaseya is confident that this issue has been resolved based on partner reports and support verification. We appreciate your patience as we worked with our Vendor Partners. Dec 29 , 16:41 EST Monitoring - After a rollback of recent changes from NMI, Kaseya has confirmed that the portal behavior for adding payment methods is now working as intended and Partners who have reported being affected are being notified. Going forward, future updates from Processing Gateways  [Matched: Datto]</description>
-</item>
-<item>
-<title>Datto status: Datto Workplace - US Region - Customers unable to login</title>
-<link>https://status.kaseya.com/incidents/fpcdlgmlsflm</link>
-<guid isPermaLink="false">Status: Datto:c09e73eee9f9406f</guid>
-<pubDate>Tue, 29 Dec 2026 18:14:34 +0000</pubDate>
-<category>Status: Datto</category>
-<description>Dec 29 , 13:14 EST Resolved - This incident has been resolved. Dec 29 , 05:08 EST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 15:59 EST Update - Our R&amp;D team has taken steps to mitigate this issue and services have been restored. The team is continuing to investigate the root cause of the issue so that a permanent solution can be implemented. Dec 28 , 15:22 EST Update - We are continuing to work on a fix for this issue. Dec 28 , 14:05 EST Identified - The  [Matched: Datto]</description>
-</item>
+<lastBuildDate>Thu, 31 Dec 2026 09:53:52 +0000</lastBuildDate>
 </channel></rss>

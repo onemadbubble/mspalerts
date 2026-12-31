@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:51:28Z",
+  "updated": "2026-12-31T09:51:09Z",
   "items": [
     {
       "id": "Arctic Wolf Security Bulletins:f683b7e64c2d9ba6",
@@ -11,7 +11,8 @@
         "PaperCut"
       ],
       "published": "2026-12-30T18:54:15Z",
-      "first_seen": "2026-12-31T08:51:28Z"
+      "first_seen": "2026-12-31T08:51:28Z",
+      "outage_only": false
     },
     {
       "id": "Arctic Wolf Security Bulletins:51d10f5a9fe8859f",
@@ -23,7 +24,8 @@
         "Ubiquiti"
       ],
       "published": "2026-12-30T18:32:32Z",
-      "first_seen": "2026-12-31T08:51:28Z"
+      "first_seen": "2026-12-31T08:51:28Z",
+      "outage_only": false
     },
     {
       "id": "The Hacker News:88041659ff8a19bd",
@@ -35,7 +37,8 @@
         "Citrix"
       ],
       "published": "2026-12-30T15:18:58Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "The Hacker News:d134f9abde12c7ea",
@@ -47,7 +50,8 @@
         "Ubiquiti"
       ],
       "published": "2026-12-30T15:07:26Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "CISA Advisories:6afd598de6eb82e6",
@@ -60,7 +64,8 @@
         "VMware"
       ],
       "published": "2026-12-30T12:00:00Z",
-      "first_seen": "2026-12-30T21:36:53Z"
+      "first_seen": "2026-12-30T21:36:53Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-149566",
@@ -72,7 +77,8 @@
         "VMware"
       ],
       "published": "2026-12-30T00:00:00Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-94182",
@@ -84,7 +90,8 @@
         "PaperCut"
       ],
       "published": "2026-12-30T00:00:00Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-160616",
@@ -96,7 +103,8 @@
         "PaperCut"
       ],
       "published": "2026-12-30T00:00:00Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-160618",
@@ -108,7 +116,8 @@
         "PaperCut"
       ],
       "published": "2026-12-30T00:00:00Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-160619",
@@ -120,7 +129,8 @@
         "PaperCut"
       ],
       "published": "2026-12-30T00:00:00Z",
-      "first_seen": "2026-12-30T17:37:10Z"
+      "first_seen": "2026-12-30T17:37:10Z",
+      "outage_only": false
     },
     {
       "id": "Status: Datto:b8738bf68825635b",
@@ -132,7 +142,8 @@
         "Datto"
       ],
       "published": "2026-12-29T22:58:47Z",
-      "first_seen": "2026-12-30T00:30:37Z"
+      "first_seen": "2026-12-30T00:30:37Z",
+      "outage_only": true
     },
     {
       "id": "Status: Datto:c09e73eee9f9406f",
@@ -144,7 +155,8 @@
         "Datto"
       ],
       "published": "2026-12-29T18:14:34Z",
-      "first_seen": "2026-12-30T00:30:37Z"
+      "first_seen": "2026-12-30T00:30:37Z",
+      "outage_only": true
     },
     {
       "id": "CSO Online:6cb1f1df1c0bdd67",
@@ -156,7 +168,8 @@
         "Citrix"
       ],
       "published": "2026-12-29T14:52:32Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "SecurityWeek:550fe770e7fbe163",
@@ -168,7 +181,8 @@
         "HaloPSA"
       ],
       "published": "2026-12-29T10:25:43Z",
-      "first_seen": "2026-12-29T22:00:04Z"
+      "first_seen": "2026-12-29T22:00:04Z",
+      "outage_only": false
     },
     {
       "id": "Security Affairs:d45ed2af24098eb6",
@@ -180,7 +194,8 @@
         "SonicWall"
       ],
       "published": "2026-12-29T10:17:24Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "Status: NinjaOne:1b6fa67855197e9c",
@@ -192,7 +207,8 @@
         "NinjaOne"
       ],
       "published": "2026-12-28T18:10:38Z",
-      "first_seen": "2026-12-30T00:30:37Z"
+      "first_seen": "2026-12-30T00:30:37Z",
+      "outage_only": true
     },
     {
       "id": "CVE-2026-152654",
@@ -204,7 +220,8 @@
         "SonicWall"
       ],
       "published": "2026-12-28T00:00:00Z",
-      "first_seen": "2026-12-29T21:17:44Z"
+      "first_seen": "2026-12-29T21:17:44Z",
+      "outage_only": false
     },
     {
       "id": "Infosecurity Magazine:b75fc4cc58400706",
@@ -216,7 +233,8 @@
         "ServiceNow"
       ],
       "published": "2026-12-23T14:00:00Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "Cybersecurity Dive:dc796a2e7179d4fc",
@@ -228,7 +246,8 @@
         "SonicWall"
       ],
       "published": "2026-12-21T15:36:08Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "Infosecurity Magazine:776ffbdb8e0c07f6",
@@ -240,7 +259,8 @@
         "Cisco"
       ],
       "published": "2026-12-18T13:15:00Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "Infosecurity Magazine:f4b5158ae10b7913",
@@ -252,7 +272,8 @@
         "PHP"
       ],
       "published": "2026-12-17T15:05:00Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "Infosecurity Magazine:8745427e6d88006b",
@@ -264,7 +285,8 @@
         "Trend Micro"
       ],
       "published": "2026-12-16T12:16:00Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-98432",
@@ -276,7 +298,8 @@
         "Veeam"
       ],
       "published": "2026-12-16T00:00:00Z",
-      "first_seen": "2026-12-30T21:36:53Z"
+      "first_seen": "2026-12-30T21:36:53Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-146956",
@@ -288,7 +311,8 @@
         "TeamViewer"
       ],
       "published": "2026-12-15T16:18:19Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "Infosecurity Magazine:725357d27b94d633",
@@ -300,7 +324,8 @@
         "Microsoft"
       ],
       "published": "2026-12-11T11:20:00Z",
-      "first_seen": "2026-12-31T08:40:20Z"
+      "first_seen": "2026-12-31T08:40:20Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-148703",
@@ -312,7 +337,8 @@
         "N-able"
       ],
       "published": "2026-12-09T15:18:59Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-148705",
@@ -324,7 +350,8 @@
         "N-able"
       ],
       "published": "2026-12-09T15:18:59Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-148706",
@@ -336,7 +363,8 @@
         "N-able"
       ],
       "published": "2026-12-09T15:18:59Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-148707",
@@ -348,7 +376,8 @@
         "N-able"
       ],
       "published": "2026-12-09T15:18:59Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-125690",
@@ -360,7 +389,8 @@
         "TeamViewer"
       ],
       "published": "2026-12-07T10:17:23Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-92373",
@@ -372,7 +402,8 @@
         "TeamViewer"
       ],
       "published": "2026-12-03T09:18:30Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-125686",
@@ -384,7 +415,8 @@
         "TeamViewer"
       ],
       "published": "2026-12-03T09:18:27Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2026-13136",
@@ -396,7 +428,8 @@
         "Synology"
       ],
       "published": "2026-12-03T02:18:53Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     },
     {
       "id": "CVE-2025-15660",
@@ -408,7 +441,8 @@
         "Synology"
       ],
       "published": "2026-12-03T02:18:49Z",
-      "first_seen": "2026-12-30T11:58:58Z"
+      "first_seen": "2026-12-30T11:58:58Z",
+      "outage_only": false
     }
   ]
 }
