@@ -830,5 +830,15 @@
     "privilege escalation",
     "sql injection",
     "exploited"
+  ],
+  "broad_vendors": [
+    "Microsoft",
+    "Cisco",
+    "Fortinet",
+    "Citrix",
+    "Palo Alto",
+    "Apache HTTP Server",
+    "PHP",
+    "WordPress"
   ]
 }

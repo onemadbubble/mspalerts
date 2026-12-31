@@ -308,19 +308,25 @@ STOP = {"that", "with", "this", "from", "have", "been", "after", "over", "into",
         "rolls", "roll", "out", "fixes", "fixed", "warns", "warning", "flaw", "flaws", "bug", "bugs"}
 
 
-def same_story(a, b):
-    """True when two news items are about the same vendor event (same vendor, close in time, similar headline)."""
-    if a.get("kev") or b.get("kev") or a.get("source") == b.get("source"):
+def same_story(a, b, broad=()):
+    """True when a news/bulletin item repeats an event already reported (same vendor, close in time).
+
+    `b` may be any stored item, including KEV. A single shared vendor within 2 days is enough,
+    except for broad vendors (many unrelated products) which need a similar headline as well."""
+    if a.get("source") == b.get("source"):
         return False
-    if not set(a["matched"]) & set(b["matched"]):
+    shared = set(a["matched"]) & set(b["matched"])
+    if not shared:
         return False
     da, db = parse_date(a.get("published")), parse_date(b.get("published"))
     if da and db and abs(da - db) > timedelta(days=3):
         return False
+    narrow = {v for v in shared if v.lower() not in broad}
+    if narrow and da and db and abs(da - db) <= timedelta(days=2):
+        return True
     ta, tb = tokens(a["title"], a["matched"]), tokens(b["title"], b["matched"])
     common = ta & tb
     return len(common) >= 2 and len(common) / max(1, min(len(ta), len(tb))) >= 0.5
-
 
 def item_flags(feed):
     kind = feed.get("type", "rss")
@@ -379,6 +385,8 @@ def main():
     if pruned:
         print(f"Pruned {before - len(incidents)} stored items that failed the current filter")
 
+    broad = {v.lower() for v in cfg.get("broad_vendors", [])}
+    merged_dupes = 0
     src_prev = {s["name"]: s for s in load_json("sources.json", {}).get("sources", [])}
     src_stats = []
     today = now.strftime("%Y-%m-%d")
@@ -422,8 +430,12 @@ def main():
                 continue
             cand = {"title": it["title"], "matched": matched, "published": iso(it["published"]),
                     "source": it["source"], "kev": it["kev"]}
-            if not (it.get("trusted") or it.get("status")) and any(
-                    same_story(cand, o) for o in incidents + matched_new):
+            dup = None
+            if not (it.get("trusted") or it.get("status") or it.get("kev")):
+                dup = next((o for o in incidents + matched_new if same_story(cand, o, broad)), None)
+            if dup:
+                merged_dupes += 1
+                print(f"[{name}] Merged duplicate: '{it['title'][:80]}' ~ '{dup['title'][:80]}' ({dup['source']})")
                 continue
             hits += 1
             matched_new.append({
@@ -436,6 +448,8 @@ def main():
 
     if src_stats != list(src_prev.values()):
         save_json("sources.json", {"sources": src_stats})
+
+    print(f"Merged {merged_dupes} duplicate alerts this run")
 
     def age_ok(i):
         d = parse_date(i.get("published")) or parse_date(i.get("first_seen"))
