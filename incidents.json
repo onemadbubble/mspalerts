@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-31T08:40:20Z",
+  "updated": "2026-12-31T08:51:28Z",
   "items": [
+    {
+      "id": "Arctic Wolf Security Bulletins:f683b7e64c2d9ba6",
+      "title": "Multiple Vulnerabilities in PaperCut NG and PaperCut MF",
+      "link": "https://arcticwolf.com/resources/blog/multiple-vulnerabilities-in-papercut-ng-and-papercut-mf/",
+      "summary": "Summary On December 29, 2026, PaperCut disclosed seven vulnerabilities in its self-hosted PaperCut NG and PaperCut MF print management platforms on Windows, Linux, and macOS. Two are critical, three are high severity, and two are medium severity. PaperCut Hive, PaperCut Pocket, Mobility Print, and Print Deploy are not affected. PaperCut reported targeted exploitation against internet-facing ... Multiple Vulnerabilities in PaperCut NG and PaperCut MF",
+      "source": "Arctic Wolf Security Bulletins",
+      "matched": [
+        "PaperCut"
+      ],
+      "published": "2026-12-30T18:54:15Z",
+      "first_seen": "2026-12-31T08:51:28Z"
+    },
+    {
+      "id": "Arctic Wolf Security Bulletins:51d10f5a9fe8859f",
+      "title": "Multiple Critical and High-Severity Vulnerabilities in Ubiquiti UniFi OS",
+      "link": "https://arcticwolf.com/resources/blog/multiple-critical-and-high-severity-vulnerabilities-in-ubiquiti-unifi-os/",
+      "summary": "On December 30, 2026, Ubiquiti published a security advisory addressing ten vulnerabilities impacting UniFi OS. UniFi OS provides the core operating system and centralized management platform for Ubiquiti networking consoles, gateways, storage systems, and video recording appliances. A threat actor could exploit these vulnerabilities to bypass authentication, escalate privileges, expose sensitive data, modify external directory ... Multiple Critical and High-Severity Vulnerabilities in Ubiquiti ",
+      "source": "Arctic Wolf Security Bulletins",
+      "matched": [
+        "Ubiquiti"
+      ],
+      "published": "2026-12-30T18:32:32Z",
+      "first_seen": "2026-12-31T08:51:28Z"
+    },
     {
       "id": "The Hacker News:88041659ff8a19bd",
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
