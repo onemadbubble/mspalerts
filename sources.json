@@ -8,8 +8,8 @@
       "status": "ok",
       "error": "",
       "last_ok": "2026-12-31",
-      "last_match": null,
-      "matches": 0
+      "last_match": "2026-12-31",
+      "matches": 1
     },
     {
       "name": "CISA Advisories",
@@ -140,8 +140,8 @@
       "status": "ok",
       "error": "",
       "last_ok": "2026-12-31",
-      "last_match": null,
-      "matches": 0
+      "last_match": "2026-12-31",
+      "matches": 1
     },
     {
       "name": "SecurityWeek",
@@ -467,8 +467,8 @@
       "type": "nvd",
       "news": false,
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Af5%3Anginx_open_source",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "TimeoutError: The read operation timed out",
       "last_ok": "2026-12-31",
       "last_match": null,
       "matches": 0

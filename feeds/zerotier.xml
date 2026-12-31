@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/zerotier.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting ZeroTier.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 09:53:52 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:08:23 +0000</lastBuildDate>
+<item>
+<title>ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</title>
+<link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+<guid isPermaLink="false">The Hacker News:96396d344e9c6004</guid>
+<pubDate>Thu, 31 Dec 2026 15:17:26 +0000</pubDate>
+<category>The Hacker News</category>
+<description>ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In [Matched: ZeroTier]</description>
+</item>
 </channel></rss>

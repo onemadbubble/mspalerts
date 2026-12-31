@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-31T09:51:09Z",
+  "updated": "2026-12-31T19:05:29Z",
   "items": [
+    {
+      "id": "The Hacker News:96396d344e9c6004",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "source": "The Hacker News",
+      "matched": [
+        "ZeroTier"
+      ],
+      "published": "2026-12-31T15:17:26Z",
+      "first_seen": "2026-12-31T19:05:29Z",
+      "outage_only": false
+    },
+    {
+      "id": "CVE-2026-160777",
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets. Required action: Apply mitigations in accordance with vendor instructions, ensuri",
+      "source": "Known exploited",
+      "matched": [
+        "HaloPSA"
+      ],
+      "published": "2026-12-31T00:00:00Z",
+      "first_seen": "2026-12-31T19:05:29Z",
+      "outage_only": false
+    },
     {
       "id": "Arctic Wolf Security Bulletins:f683b7e64c2d9ba6",
       "title": "Multiple Vulnerabilities in PaperCut NG and PaperCut MF",
