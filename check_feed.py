@@ -469,16 +469,20 @@ def main():
     merged = diversify(merged, cfg.get("max_per_source", 8), cfg.get("always_alert_sources", []), cfg.get("max_per_vendor", 4))
     merged = merged[: cfg.get("max_web_items", 50)]
     status_names = {f["name"] for f in cfg["feeds"] if f.get("type") == "status"}
+    flags_changed = False
     for i in merged:
-        i["outage_only"] = outage_only(i, cfg, status_names)
+        flag = outage_only(i, cfg, status_names)
+        flags_changed |= i.get("outage_only") != flag
+        i["outage_only"] = flag
 
     seen = seen[-cfg.get("max_seen", 5000):]
     save_json("seen.json", seen)
-    if matched_new or merged != incidents or updated is None:
+    if matched_new or merged != incidents or updated is None or flags_changed:
         save_json("incidents.json", {"updated": iso(now), "items": merged})
     missing_feeds = not all(os.path.exists(path(f"feeds/{slug(n)}.xml"))
                             for names in cfg.get("vendor_groups", {}).values() for n in names)
-    if matched_new or pruned or not os.path.exists(path("feed.xml")) or missing_feeds:
+    if (matched_new or pruned or flags_changed or not os.path.exists(path("feed.xml")) or missing_feeds
+            or not os.path.exists(path("feeds/status.xml"))):
         main_items = [i for i in merged if not i["outage_only"]]
         write_feed(main_items, cfg)
         n = write_filtered_feeds(main_items, cfg)
