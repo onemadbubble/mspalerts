@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-psa-documentation-and-monitoring.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: PSA, documentation and monitoring.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
 <item>
 <title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
 <link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>
@@ -13,5 +13,13 @@
 <pubDate>Tue, 29 Dec 2026 10:25:43 +0000</pubDate>
 <category>SecurityWeek</category>
 <description>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek . [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</title>
+<link>https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</link>
+<guid isPermaLink="false">Infosecurity Magazine:b75fc4cc58400706</guid>
+<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Agencies must fix the critical flaw by December 25 and check whether attackers got in first [Matched: ServiceNow]</description>
 </item>
 </channel></rss>

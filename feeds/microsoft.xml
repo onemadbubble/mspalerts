@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/microsoft.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Microsoft.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
+<item>
+<title>Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw</title>
+<link>https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/</link>
+<guid isPermaLink="false">Infosecurity Magazine:725357d27b94d633</guid>
+<pubDate>Fri, 11 Dec 2026 11:20:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS [Matched: Microsoft]</description>
+</item>
 </channel></rss>

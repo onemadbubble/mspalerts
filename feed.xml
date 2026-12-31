@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and actively exploited vulnerabilities affecting the MSP and remote-support stack.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
 <item>
 <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
 <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
@@ -87,12 +87,28 @@
 <description>Dec 29 , 13:14 EST Resolved - This incident has been resolved. Dec 29 , 05:08 EST Monitoring - A fix has been implemented and we are monitoring the results. Dec 28 , 15:59 EST Update - Our R&amp;D team has taken steps to mitigate this issue and services have been restored. The team is continuing to investigate the root cause of the issue so that a permanent solution can be implemented. Dec 28 , 15:22 EST Update - We are continuing to work on a fix for this issue. Dec 28 , 14:05 EST Identified - The  [Matched: Datto]</description>
 </item>
 <item>
+<title>Citrix cloud breach exposes customer data, triggers widespread credential reset warning</title>
+<link>https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html</link>
+<guid isPermaLink="false">CSO Online:6cb1f1df1c0bdd67</guid>
+<pubDate>Tue, 29 Dec 2026 14:52:32 +0000</pubDate>
+<category>CSO Online</category>
+<description>Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited CVE-2026-90436 , a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, s [Matched: Citrix]</description>
+</item>
+<item>
 <title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
 <link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>
 <guid isPermaLink="false">SecurityWeek:550fe770e7fbe163</guid>
 <pubDate>Tue, 29 Dec 2026 10:25:43 +0000</pubDate>
 <category>SecurityWeek</category>
 <description>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek . [Matched: HaloPSA]</description>
+</item>
+<item>
+<title>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog</title>
+<link>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+<guid isPermaLink="false">Security Affairs:d45ed2af24098eb6</guid>
+<pubDate>Tue, 29 Dec 2026 10:17:24 +0000</pubDate>
+<category>Security Affairs</category>
+<description>U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication […] [Matched: SonicWall]</description>
 </item>
 <item>
 <title>NinjaOne status: FedRAMP Moderate: Remote CLI failing to open</title>
@@ -111,6 +127,46 @@
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
 </item>
 <item>
+<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</title>
+<link>https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</link>
+<guid isPermaLink="false">Infosecurity Magazine:b75fc4cc58400706</guid>
+<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Agencies must fix the critical flaw by December 25 and check whether attackers got in first [Matched: ServiceNow]</description>
+</item>
+<item>
+<title>SonicWall flags attempted exploitation of critical SMA 1000 flaw</title>
+<link>https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/</link>
+<guid isPermaLink="false">Cybersecurity Dive:dc796a2e7179d4fc</guid>
+<pubDate>Mon, 21 Dec 2026 15:36:08 +0000</pubDate>
+<category>Cybersecurity Dive</category>
+<description>Exploitation, which hasn’t been confirmed in customer environments, can allow attackers to read configurations and change security settings. [Matched: SonicWall]</description>
+</item>
+<item>
+<title>Critical Cisco Vulnerability Under Active Exploitation</title>
+<link>https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/</link>
+<guid isPermaLink="false">Infosecurity Magazine:776ffbdb8e0c07f6</guid>
+<pubDate>Fri, 18 Dec 2026 13:15:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>A maximum-severity bug in Cisco products has been exploited for days before patches were made available [Matched: Cisco]</description>
+</item>
+<item>
+<title>PHP Releases Patches Fixing New Series of Critical Vulnerabilities</title>
+<link>https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</link>
+<guid isPermaLink="false">Infosecurity Magazine:f4b5158ae10b7913</guid>
+<pubDate>Thu, 17 Dec 2026 15:05:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language [Matched: PHP]</description>
+</item>
+<item>
+<title>Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked</title>
+<link>https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/</link>
+<guid isPermaLink="false">Infosecurity Magazine:8745427e6d88006b</guid>
+<pubDate>Wed, 16 Dec 2026 12:16:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack [Matched: Trend Micro]</description>
+</item>
+<item>
 <title>CVE-2026-98432 Impact Statement</title>
 <link>https://www.veeam.com/kb4966</link>
 <guid isPermaLink="false">CVE-2026-98432</guid>
@@ -125,6 +181,14 @@
 <pubDate>Tue, 15 Dec 2026 16:18:19 +0000</pubDate>
 <category>NVD critical: TeamViewer</category>
 <description>Improper symbolic link handling in the clipboard file transfer functionality of TeamViewer for macOS prior version 15.85 allows a remote attacker controlling a connected endpoint to write files outside the intended destination directory. Successful exploitation requires an active TeamViewer session with clipboard synchronization enabled and the victim to paste specially crafted clipboard content into a local folder. The resulting file writes occur with the privileges of the logged-in user. [Matched: TeamViewer]</description>
+</item>
+<item>
+<title>Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw</title>
+<link>https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/</link>
+<guid isPermaLink="false">Infosecurity Magazine:725357d27b94d633</guid>
+<pubDate>Fri, 11 Dec 2026 11:20:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS [Matched: Microsoft]</description>
 </item>
 <item>
 <title>CVE-2026-148703 (CVSS 8.8): N-able - The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column name</title>

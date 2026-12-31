@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-network-and-firewall.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Network and firewall.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
 <item>
 <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
 <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
@@ -39,11 +39,43 @@
 <description>Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD  [Matched: VMware]</description>
 </item>
 <item>
+<title>Citrix cloud breach exposes customer data, triggers widespread credential reset warning</title>
+<link>https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html</link>
+<guid isPermaLink="false">CSO Online:6cb1f1df1c0bdd67</guid>
+<pubDate>Tue, 29 Dec 2026 14:52:32 +0000</pubDate>
+<category>CSO Online</category>
+<description>Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited CVE-2026-90436 , a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, s [Matched: Citrix]</description>
+</item>
+<item>
+<title>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog</title>
+<link>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+<guid isPermaLink="false">Security Affairs:d45ed2af24098eb6</guid>
+<pubDate>Tue, 29 Dec 2026 10:17:24 +0000</pubDate>
+<category>Security Affairs</category>
+<description>U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication […] [Matched: SonicWall]</description>
+</item>
+<item>
 <title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
 <guid isPermaLink="false">CVE-2026-152654</guid>
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <category>Known exploited</category>
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+<item>
+<title>SonicWall flags attempted exploitation of critical SMA 1000 flaw</title>
+<link>https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/</link>
+<guid isPermaLink="false">Cybersecurity Dive:dc796a2e7179d4fc</guid>
+<pubDate>Mon, 21 Dec 2026 15:36:08 +0000</pubDate>
+<category>Cybersecurity Dive</category>
+<description>Exploitation, which hasn’t been confirmed in customer environments, can allow attackers to read configurations and change security settings. [Matched: SonicWall]</description>
+</item>
+<item>
+<title>Critical Cisco Vulnerability Under Active Exploitation</title>
+<link>https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/</link>
+<guid isPermaLink="false">Infosecurity Magazine:776ffbdb8e0c07f6</guid>
+<pubDate>Fri, 18 Dec 2026 13:15:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>A maximum-severity bug in Cisco products has been exploited for days before patches were made available [Matched: Cisco]</description>
 </item>
 </channel></rss>

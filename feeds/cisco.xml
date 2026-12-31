@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/cisco.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Cisco.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
+<item>
+<title>Critical Cisco Vulnerability Under Active Exploitation</title>
+<link>https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/</link>
+<guid isPermaLink="false">Infosecurity Magazine:776ffbdb8e0c07f6</guid>
+<pubDate>Fri, 18 Dec 2026 13:15:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>A maximum-severity bug in Cisco products has been exploited for days before patches were made available [Matched: Cisco]</description>
+</item>
 </channel></rss>

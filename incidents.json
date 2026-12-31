@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:36:53Z",
+  "updated": "2026-12-31T08:40:20Z",
   "items": [
     {
       "id": "The Hacker News:88041659ff8a19bd",
@@ -123,6 +123,18 @@
       "first_seen": "2026-12-30T00:30:37Z"
     },
     {
+      "id": "CSO Online:6cb1f1df1c0bdd67",
+      "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+      "link": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+      "summary": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited CVE-2026-90436 , a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, s",
+      "source": "CSO Online",
+      "matched": [
+        "Citrix"
+      ],
+      "published": "2026-12-29T14:52:32Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
       "id": "SecurityWeek:550fe770e7fbe163",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
@@ -133,6 +145,18 @@
       ],
       "published": "2026-12-29T10:25:43Z",
       "first_seen": "2026-12-29T22:00:04Z"
+    },
+    {
+      "id": "Security Affairs:d45ed2af24098eb6",
+      "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+      "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication […]",
+      "source": "Security Affairs",
+      "matched": [
+        "SonicWall"
+      ],
+      "published": "2026-12-29T10:17:24Z",
+      "first_seen": "2026-12-31T08:40:20Z"
     },
     {
       "id": "Status: NinjaOne:1b6fa67855197e9c",
@@ -159,6 +183,66 @@
       "first_seen": "2026-12-29T21:17:44Z"
     },
     {
+      "id": "Infosecurity Magazine:b75fc4cc58400706",
+      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+      "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+      "summary": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+      "source": "Infosecurity Magazine",
+      "matched": [
+        "ServiceNow"
+      ],
+      "published": "2026-12-23T14:00:00Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
+      "id": "Cybersecurity Dive:dc796a2e7179d4fc",
+      "title": "SonicWall flags attempted exploitation of critical SMA 1000 flaw",
+      "link": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/",
+      "summary": "Exploitation, which hasn’t been confirmed in customer environments, can allow attackers to read configurations and change security settings.",
+      "source": "Cybersecurity Dive",
+      "matched": [
+        "SonicWall"
+      ],
+      "published": "2026-12-21T15:36:08Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
+      "id": "Infosecurity Magazine:776ffbdb8e0c07f6",
+      "title": "Critical Cisco Vulnerability Under Active Exploitation",
+      "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+      "summary": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
+      "source": "Infosecurity Magazine",
+      "matched": [
+        "Cisco"
+      ],
+      "published": "2026-12-18T13:15:00Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
+      "id": "Infosecurity Magazine:f4b5158ae10b7913",
+      "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+      "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+      "summary": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
+      "source": "Infosecurity Magazine",
+      "matched": [
+        "PHP"
+      ],
+      "published": "2026-12-17T15:05:00Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
+      "id": "Infosecurity Magazine:8745427e6d88006b",
+      "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+      "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+      "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+      "source": "Infosecurity Magazine",
+      "matched": [
+        "Trend Micro"
+      ],
+      "published": "2026-12-16T12:16:00Z",
+      "first_seen": "2026-12-31T08:40:20Z"
+    },
+    {
       "id": "CVE-2026-98432",
       "title": "CVE-2026-98432 Impact Statement",
       "link": "https://www.veeam.com/kb4966",
@@ -181,6 +265,18 @@
       ],
       "published": "2026-12-15T16:18:19Z",
       "first_seen": "2026-12-30T11:58:58Z"
+    },
+    {
+      "id": "Infosecurity Magazine:725357d27b94d633",
+      "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
+      "link": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
+      "summary": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
+      "source": "Infosecurity Magazine",
+      "matched": [
+        "Microsoft"
+      ],
+      "published": "2026-12-11T11:20:00Z",
+      "first_seen": "2026-12-31T08:40:20Z"
     },
     {
       "id": "CVE-2026-148703",

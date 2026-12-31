@@ -5,7 +5,15 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/sonicwall.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting SonicWall.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
+<item>
+<title>U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog</title>
+<link>https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html</link>
+<guid isPermaLink="false">Security Affairs:d45ed2af24098eb6</guid>
+<pubDate>Tue, 29 Dec 2026 10:17:24 +0000</pubDate>
+<category>Security Affairs</category>
+<description>U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication […] [Matched: SonicWall]</description>
+</item>
 <item>
 <title>CVE-2026-152654: SonicWall SMA1000 Appliances - SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152654</link>
@@ -13,5 +21,13 @@
 <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 <category>Known exploited</category>
 <description>SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0 [Matched: SonicWall]</description>
+</item>
+<item>
+<title>SonicWall flags attempted exploitation of critical SMA 1000 flaw</title>
+<link>https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/</link>
+<guid isPermaLink="false">Cybersecurity Dive:dc796a2e7179d4fc</guid>
+<pubDate>Mon, 21 Dec 2026 15:36:08 +0000</pubDate>
+<category>Cybersecurity Dive</category>
+<description>Exploitation, which hasn’t been confirmed in customer environments, can allow attackers to read configurations and change security settings. [Matched: SonicWall]</description>
 </item>
 </channel></rss>

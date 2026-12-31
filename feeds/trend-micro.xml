@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/trend-micro.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Trend Micro.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
+<item>
+<title>Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked</title>
+<link>https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/</link>
+<guid isPermaLink="false">Infosecurity Magazine:8745427e6d88006b</guid>
+<pubDate>Wed, 16 Dec 2026 12:16:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack [Matched: Trend Micro]</description>
+</item>
 </channel></rss>

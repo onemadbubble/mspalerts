@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/servicenow.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting ServiceNow.</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 21:39:43 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:42:54 +0000</lastBuildDate>
+<item>
+<title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</title>
+<link>https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</link>
+<guid isPermaLink="false">Infosecurity Magazine:b75fc4cc58400706</guid>
+<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+<category>Infosecurity Magazine</category>
+<description>Agencies must fix the critical flaw by December 25 and check whether attackers got in first [Matched: ServiceNow]</description>
+</item>
 </channel></rss>
