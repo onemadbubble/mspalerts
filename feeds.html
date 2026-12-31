@@ -36,6 +36,7 @@
     <ul>
       <li><b>Everything:</b> <code>/feed.xml</code></li>
       <li><b>Actively exploited only (quietest):</b> <code>/feeds/exploited.xml</code></li>
+      <li><b>Vendor outages (not security):</b> <code>/feeds/status.xml</code>, service outages from vendor status pages. These never appear in the main feed unless the incident is security related.</li>
       <li><b>One vendor:</b> <code>/feeds/&lt;vendor&gt;.xml</code>, for example <code>/feeds/teamviewer.xml</code> or <code>/feeds/n-able.xml</code></li>
       <li><b>One category:</b> <code>/feeds/group-&lt;category&gt;.xml</code>, for example <code>/feeds/group-rmm-and-remote-support.xml</code></li>
     </ul>
@@ -60,7 +61,8 @@ let feeds=[],domains={};
 function build(cfg){
   domains=cfg.vendor_domains||{};
   feeds=[{label:"Everything (all vendors)",file:"feed.xml",group:"General"},
-         {label:"Actively exploited only",file:"feeds/exploited.xml",group:"General"}];
+         {label:"Actively exploited only",file:"feeds/exploited.xml",group:"General"},
+         {label:"Vendor outages (not security)",file:"feeds/status.xml",group:"General"}];
   for(const[g,names]of Object.entries(cfg.vendor_groups||{})){
     feeds.push({label:g+" (whole category)",file:groupFeed(g),group:"Categories"});
     for(const n of names)feeds.push({label:n,file:vendorFeed(n),group:g,vendor:n});

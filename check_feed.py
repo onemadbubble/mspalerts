@@ -249,6 +249,15 @@ def write_feed(incidents, cfg, filename="feed.xml", title="MSP Vendor Security A
         f.write("\n".join(parts) + "\n")
 
 
+def is_security_text(text, cfg):
+    return any(re.search(r"\b" + re.escape(t.lower()) + r"\b", text.lower()) for t in cfg.get("status_security_terms", []))
+
+
+def outage_only(i, cfg, status_names):
+    """Vendor status items stay out of the main feed unless the incident text is security related."""
+    return i["source"] in status_names and not is_security_text(f"{i['title']} {i.get('summary', '')}", cfg)
+
+
 def write_filtered_feeds(incidents, cfg):
     """Static per-vendor, per-category and exploited-only feeds so subscribers can pick what they receive."""
     def has(item, names):
@@ -459,6 +468,9 @@ def main():
     merged.sort(key=sort_key, reverse=True)
     merged = diversify(merged, cfg.get("max_per_source", 8), cfg.get("always_alert_sources", []), cfg.get("max_per_vendor", 4))
     merged = merged[: cfg.get("max_web_items", 50)]
+    status_names = {f["name"] for f in cfg["feeds"] if f.get("type") == "status"}
+    for i in merged:
+        i["outage_only"] = outage_only(i, cfg, status_names)
 
     seen = seen[-cfg.get("max_seen", 5000):]
     save_json("seen.json", seen)
@@ -467,8 +479,12 @@ def main():
     missing_feeds = not all(os.path.exists(path(f"feeds/{slug(n)}.xml"))
                             for names in cfg.get("vendor_groups", {}).values() for n in names)
     if matched_new or pruned or not os.path.exists(path("feed.xml")) or missing_feeds:
-        write_feed(merged, cfg)
-        n = write_filtered_feeds(merged, cfg)
+        main_items = [i for i in merged if not i["outage_only"]]
+        write_feed(main_items, cfg)
+        n = write_filtered_feeds(main_items, cfg)
+        write_feed([i for i in merged if i["source"] in status_names], cfg, "feeds/status.xml",
+                   "MSP Alerts: vendor status incidents",
+                   "Service outages from vendor status pages. Not security alerts unless the text says so.")
         print(f"feed.xml written ({len(merged)} items) plus {n} filtered feeds")
     else:
         print("Quiet run: no new matches, feed.xml unchanged")

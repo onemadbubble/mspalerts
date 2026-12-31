@@ -49,5 +49,5 @@ function loadData(){
   return Promise.all([
     fetch("incidents.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({items:[]})),
     fetch("config.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({}))
-  ]).then(([d,cfg])=>({items:Array.isArray(d)?d:(d.items||[]),updated:Array.isArray(d)?null:d.updated,cfg}));
+  ]).then(([d,cfg])=>({items:(Array.isArray(d)?d:(d.items||[])).filter(i=>!i.outage_only),updated:Array.isArray(d)?null:d.updated,cfg}));
 }

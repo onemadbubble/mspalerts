@@ -840,5 +840,30 @@
     "Apache HTTP Server",
     "PHP",
     "WordPress"
+  ],
+  "status_security_terms": [
+    "breach",
+    "breached",
+    "security incident",
+    "unauthorized access",
+    "unauthorised access",
+    "compromise",
+    "compromised",
+    "credential",
+    "credentials",
+    "ransomware",
+    "cyberattack",
+    "cyber attack",
+    "vulnerability",
+    "rce",
+    "remote code execution",
+    "exploit",
+    "exploited",
+    "malicious",
+    "phishing",
+    "data exposure",
+    "data leak",
+    "intrusion",
+    "hacked"
   ]
 }
