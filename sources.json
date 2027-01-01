@@ -140,8 +140,8 @@
       "status": "ok",
       "error": "",
       "last_ok": "2027-01-01",
-      "last_match": "2026-12-31",
-      "matches": 1
+      "last_match": "2027-01-01",
+      "matches": 2
     },
     {
       "name": "SecurityWeek",

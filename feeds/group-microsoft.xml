@@ -5,7 +5,15 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/group-microsoft.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities for: Microsoft.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:51:20 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:06:37 +0000</lastBuildDate>
+<item>
+<title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+<link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+<guid isPermaLink="false">The Hacker News:e11e4fb4ad53867b</guid>
+<pubDate>Fri, 01 Jan 2027 07:02:29 +0000</pubDate>
+<category>The Hacker News</category>
+<description>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. &quot;Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,&quot; the company said in an advisory. [Matched: Microsoft]</description>
+</item>
 <item>
 <title>Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw</title>
 <link>https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/</link>

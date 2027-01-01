@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-01T00:48:51Z",
+  "updated": "2027-01-01T08:03:46Z",
   "items": [
+    {
+      "id": "The Hacker News:e11e4fb4ad53867b",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "source": "The Hacker News",
+      "matched": [
+        "Microsoft"
+      ],
+      "published": "2027-01-01T07:02:29Z",
+      "first_seen": "2027-01-01T08:03:46Z",
+      "outage_only": false
+    },
     {
       "id": "Status: Datto:11973167637fde36",
       "title": "Datto status: Security Advisory: Cloud Radial Third-Party Integration",

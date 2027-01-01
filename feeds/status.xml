@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/status.xml" rel="self" type="application/rss+xml"/>
 <description>Service outages from vendor status pages. Not security alerts unless the text says so.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:51:20 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 08:06:37 +0000</lastBuildDate>
 <item>
 <title>Datto status: Security Advisory: Cloud Radial Third-Party Integration</title>
 <link>https://status.kaseya.com/incidents/s00kc9qcksgx</link>
