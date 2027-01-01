@@ -5,5 +5,13 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/datto.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting Datto.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:08:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:51:20 +0000</lastBuildDate>
+<item>
+<title>Datto status: Security Advisory: Cloud Radial Third-Party Integration</title>
+<link>https://status.kaseya.com/incidents/s00kc9qcksgx</link>
+<guid isPermaLink="false">Status: Datto:11973167637fde36</guid>
+<pubDate>Thu, 31 Dec 2026 23:05:05 +0000</pubDate>
+<category>Status: Datto</category>
+<description>Dec 31 , 18:05 EST Investigating - We are aware of a security incident involving CloudRadial, a third-party service provider that integrates with certain Kaseya products and services. At this time, there is no evidence indicating that Kaseya systems, customer environments, or downstream integrations have been compromised as a result of this incident. As a precautionary security measure, Kaseya is temporarily disabling its integration with CloudRadial while the investigation remains ongoing. We a [Matched: Datto]</description>
+</item>
 </channel></rss>

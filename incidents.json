@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-31T19:05:29Z",
+  "updated": "2027-01-01T00:48:51Z",
   "items": [
+    {
+      "id": "Status: Datto:11973167637fde36",
+      "title": "Datto status: Security Advisory: Cloud Radial Third-Party Integration",
+      "link": "https://status.kaseya.com/incidents/s00kc9qcksgx",
+      "summary": "Dec 31 , 18:05 EST Investigating - We are aware of a security incident involving CloudRadial, a third-party service provider that integrates with certain Kaseya products and services. At this time, there is no evidence indicating that Kaseya systems, customer environments, or downstream integrations have been compromised as a result of this incident. As a precautionary security measure, Kaseya is temporarily disabling its integration with CloudRadial while the investigation remains ongoing. We a",
+      "source": "Status: Datto",
+      "matched": [
+        "Datto"
+      ],
+      "published": "2026-12-31T23:05:05Z",
+      "first_seen": "2027-01-01T00:48:51Z",
+      "outage_only": false
+    },
     {
       "id": "The Hacker News:96396d344e9c6004",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",

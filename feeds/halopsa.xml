@@ -5,7 +5,7 @@
 <atom:link href="https://msp.justinbuckley.co.uk/feeds/halopsa.xml" rel="self" type="application/rss+xml"/>
 <description>Critical and exploited vulnerabilities and breaches affecting HaloPSA.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 19:08:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:51:20 +0000</lastBuildDate>
 <item>
 <title>CVE-2026-160777: Halo Service Solutions HaloPSA - Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
 <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160777</link>
