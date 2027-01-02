@@ -181,9 +181,9 @@
       "type": "rss",
       "news": true,
       "url": "https://www.theregister.com/security/headlines.atom",
-      "status": "error",
-      "error": "ParseError: not well-formed (invalid token): line 7, column 22",
-      "last_ok": "2027-01-01",
+      "status": "ok",
+      "error": "",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -258,8 +258,8 @@
       "type": "status",
       "news": false,
       "url": "https://status.ubnt.com/history.rss",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
       "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0

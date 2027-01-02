@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:57:29Z",
+  "updated": "2027-01-02T10:10:18Z",
   "items": [
     {
       "id": "The Hacker News:e11e4fb4ad53867b",
@@ -441,32 +441,6 @@
         "TeamViewer"
       ],
       "published": "2026-12-07T10:17:23Z",
-      "first_seen": "2026-12-30T11:58:58Z",
-      "outage_only": false
-    },
-    {
-      "id": "CVE-2026-92373",
-      "title": "CVE-2026-92373 (CVSS 7.5): TeamViewer - Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Manageme",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-92373",
-      "summary": "Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in loca",
-      "source": "NVD critical: TeamViewer",
-      "matched": [
-        "TeamViewer"
-      ],
-      "published": "2026-12-03T09:18:30Z",
-      "first_seen": "2026-12-30T11:58:58Z",
-      "outage_only": false
-    },
-    {
-      "id": "CVE-2026-125686",
-      "title": "CVE-2026-125686 (CVSS 7.8): TeamViewer - Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel dri",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125686",
-      "summary": "Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\\SYSTEM.",
-      "source": "NVD critical: TeamViewer",
-      "matched": [
-        "TeamViewer"
-      ],
-      "published": "2026-12-03T09:18:27Z",
       "first_seen": "2026-12-30T11:58:58Z",
       "outage_only": false
     }
