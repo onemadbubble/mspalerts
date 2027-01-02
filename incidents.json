@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:03:46Z",
+  "updated": "2027-01-02T02:57:29Z",
   "items": [
     {
       "id": "The Hacker News:e11e4fb4ad53867b",
@@ -467,32 +467,6 @@
         "TeamViewer"
       ],
       "published": "2026-12-03T09:18:27Z",
-      "first_seen": "2026-12-30T11:58:58Z",
-      "outage_only": false
-    },
-    {
-      "id": "CVE-2026-13136",
-      "title": "CVE-2026-13136 (CVSS 10.0): Synology - An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-3166",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
-      "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "source": "NVD critical: Synology",
-      "matched": [
-        "Synology"
-      ],
-      "published": "2026-12-03T02:18:53Z",
-      "first_seen": "2026-12-30T11:58:58Z",
-      "outage_only": false
-    },
-    {
-      "id": "CVE-2025-15660",
-      "title": "CVE-2025-15660 (CVSS 9.6): Synology - A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
-      "summary": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "source": "NVD critical: Synology",
-      "matched": [
-        "Synology"
-      ],
-      "published": "2026-12-03T02:18:49Z",
       "first_seen": "2026-12-30T11:58:58Z",
       "outage_only": false
     }

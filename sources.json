@@ -7,7 +7,7 @@
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": "2026-12-31",
       "matches": 1
     },
@@ -18,7 +18,7 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -29,7 +29,7 @@
       "url": "https://api.msrc.microsoft.com/update-guide/rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -40,7 +40,7 @@
       "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -51,7 +51,7 @@
       "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -62,7 +62,7 @@
       "url": "https://security.paloaltonetworks.com/rss.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -73,7 +73,7 @@
       "url": "https://www.veeam.com/kb_rss.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -84,7 +84,7 @@
       "url": "https://www.sentinelone.com/labs/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -95,7 +95,7 @@
       "url": "https://www.huntress.com/blog/rss.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -106,7 +106,7 @@
       "url": "https://www.rapid7.com/blog/rss/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -117,7 +117,7 @@
       "url": "https://blog.talosintelligence.com/rss/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -128,7 +128,7 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -139,7 +139,7 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": "2027-01-01",
       "matches": 2
     },
@@ -150,7 +150,7 @@
       "url": "https://www.securityweek.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -161,7 +161,7 @@
       "url": "https://www.helpnetsecurity.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -172,7 +172,7 @@
       "url": "https://www.darkreading.com/rss.xml",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -181,8 +181,8 @@
       "type": "rss",
       "news": true,
       "url": "https://www.theregister.com/security/headlines.atom",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "ParseError: not well-formed (invalid token): line 7, column 22",
       "last_ok": "2027-01-01",
       "last_match": null,
       "matches": 0
@@ -194,7 +194,7 @@
       "url": "https://krebsonsecurity.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -205,7 +205,7 @@
       "url": "https://status.ninjaone.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -216,7 +216,7 @@
       "url": "https://status.teamviewer.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -227,7 +227,7 @@
       "url": "https://status.datto.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": "2027-01-01",
       "matches": 1
     },
@@ -238,7 +238,7 @@
       "url": "https://status.knowbe4.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -249,7 +249,7 @@
       "url": "https://status.duo.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -260,7 +260,7 @@
       "url": "https://status.ubnt.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -271,7 +271,7 @@
       "url": "https://status.scalepad.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -282,7 +282,7 @@
       "url": "https://status.sonicwall.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -293,7 +293,7 @@
       "url": "https://status.atlassian.com/history.rss",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -304,7 +304,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Synology",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -315,7 +315,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=QNAP",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -326,7 +326,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Ubiquiti",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -337,7 +337,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Vaultwarden",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -348,7 +348,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Bitwarden",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -359,7 +359,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=N-able",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -370,7 +370,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Passportal",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -381,7 +381,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=ConnectWise",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -392,7 +392,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Kaseya",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -403,7 +403,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=Datto",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -414,7 +414,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=NinjaOne",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -425,7 +425,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=SentinelOne",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -436,7 +436,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=TeamViewer",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -447,7 +447,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Aapache%3Ahttp_server",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -458,7 +458,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Aphp%3Aphp",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -469,7 +469,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Af5%3Anginx_open_source",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -480,7 +480,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Aopenssl%3Aopenssl",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -491,7 +491,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Awordpress%3Awordpress",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -502,7 +502,7 @@
       "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?virtualMatchString=cpe%3A2.3%3Aa%3Amicrosoft%3Aexchange_server",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -513,7 +513,7 @@
       "url": "https://therecord.media/feed",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -524,7 +524,7 @@
       "url": "https://securityaffairs.com/feed",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -535,7 +535,7 @@
       "url": "https://www.infosecurity-magazine.com/rss/news/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -546,7 +546,7 @@
       "url": "https://www.csoonline.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -557,7 +557,7 @@
       "url": "https://www.cybersecuritydive.com/feeds/news/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -568,7 +568,7 @@
       "url": "https://www.channelpronetwork.com/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -579,7 +579,7 @@
       "url": "https://www.itpro.com/feeds/articletype/news",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     },
@@ -590,7 +590,7 @@
       "url": "https://arcticwolf.com/resources/tag/security-bulletins/feed/",
       "status": "ok",
       "error": "",
-      "last_ok": "2027-01-01",
+      "last_ok": "2027-01-02",
       "last_match": null,
       "matches": 0
     }
